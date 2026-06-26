@@ -1,13 +1,13 @@
-# Páginas e Rotas
+# Páginas e rotas
 
-| Rota | Descrição |
+O site usa a pasta `public/` como raiz de publicação no GitHub Pages.
+
+| Página | Função |
 |---|---|
-| `/` | Página inicial. |
-| `/institucional.html` | Missão, visão, valores e compromissos. |
-| `/servicos.html` | Serviços técnicos. |
-| `/solucoes.html` | Soluções por perfil de máquina. |
-| `/metodologia.html` | Processo de atendimento e checklist. |
-| `/portfolio.html` | Portfólio filtrável. |
-| `/produtos.html` | Curadoria técnica de produtos. |
-| `/sobre.html` | Posicionamento da CFSJ TECH. |
-| `/contato.html` | Contato e geração de mensagem técnica. |
+| `index.html` | Home orientada a conversão |
+| `servicos.html` | Serviços por objetivo do cliente |
+| `diagnostico.html` | Diagnóstico guiado por sintoma |
+| `solucoes.html` | Desktops e workstations |
+| `portfolio.html` | Exemplos de serviços reconhecíveis pelo cliente |
+| `sobre.html` | Posicionamento técnico |
+| `contato.html` | Solicitação de atendimento via WhatsApp |

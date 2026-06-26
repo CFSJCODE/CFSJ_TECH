@@ -4,39 +4,32 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
 REQUIRED = [
-    "index.html",
-    "institucional.html",
-    "servicos.html",
-    "solucoes.html",
-    "metodologia.html",
-    "portfolio.html",
-    "produtos.html",
-    "sobre.html",
-    "contato.html",
-    "assets/css/site.css",
-    "assets/js/site.js",
+    "index.html", "institucional.html", "metodologia.html", "servicos.html",
+    "solucoes.html", "portfolio.html", "produtos.html", "sobre.html", "contato.html", "diagnostico.html",
+    "assets/css/site.css", "assets/js/site.js", ".nojekyll"
 ]
 
 errors = []
-for rel in REQUIRED:
-    if not (PUBLIC / rel).exists():
-        errors.append(f"Arquivo ausente: public/{rel}")
+for item in REQUIRED:
+    if not (PUBLIC / item).exists():
+        errors.append(f"Arquivo ausente: public/{item}")
 
-for html in PUBLIC.glob("*.html"):
-    text = html.read_text(encoding="utf-8", errors="ignore")
+for html_file in PUBLIC.glob("*.html"):
+    text = html_file.read_text(encoding="utf-8")
     if "<title>" not in text:
-        errors.append(f"Sem <title>: {html.name}")
+        errors.append(f"Sem title: {html_file.name}")
     if 'name="description"' not in text:
-        errors.append(f"Sem meta description: {html.name}")
-    for attr in re.findall(r'(?:href|src)="([^"]+)"', text):
-        if attr.startswith(("http://", "https://", "mailto:", "tel:", "#")):
+        errors.append(f"Sem meta description: {html_file.name}")
+    for match in re.findall(r'(?:href|src)="([^"#]+)"', text):
+        if match.startswith(("http://", "https://", "mailto:", "tel:")):
             continue
-        target = (html.parent / attr.split("#")[0]).resolve()
-        if attr and not target.exists():
-            errors.append(f"Referência inexistente em {html.name}: {attr}")
+        local_match = match.split("?", 1)[0]
+        target = (html_file.parent / local_match).resolve()
+        if not target.exists():
+            errors.append(f"Referência inválida em {html_file.name}: {match}")
 
 if errors:
-    print("Falhas de validação:")
+    print("Falhas encontradas:")
     for error in errors:
         print(f"- {error}")
     raise SystemExit(1)

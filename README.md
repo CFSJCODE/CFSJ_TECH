@@ -1,89 +1,40 @@
-# CFSJ TECH — Site Institucional
+# CFSJ TECH — Site institucional orientado a conversão
 
-Site institucional estático da **CFSJ TECH**, estruturado para GitHub Pages via GitHub Actions.
+Site estático da CFSJ TECH publicado via GitHub Pages, com foco em conversão de visitantes em solicitações de atendimento técnico.
 
-## Objetivo
+## Posicionamento
 
-Apresentar a CFSJ TECH como operação técnica de hardware, infraestrutura e performance, comunicando serviços, soluções, metodologia, portfólio, curadoria de produtos, identidade institucional e contato.
+A CFSJ TECH atua de forma especializada em:
+
+- montagem de desktops;
+- upgrades de desktops;
+- manutenção preventiva e corretiva;
+- limpeza técnica;
+- troca de pasta térmica;
+- substituição de hardware;
+- reparos simples em hardware;
+- desoxidação de contatos de memória RAM, SSD e outros conectores;
+- diagnóstico avançado de hardware com ferramentas adequadas, como multímetro e osciloscópio;
+- atendimento a workstations, incluindo plataformas como HP Z230.
 
 ## Estrutura
 
 ```text
-CFSJ_TECH/
-├── .github/workflows/pages.yml
-├── docs/
-├── public/
-│   ├── assets/
-│   │   ├── css/site.css
-│   │   ├── js/site.js
-│   │   └── images/
-│   ├── index.html
-│   ├── institucional.html
-│   ├── servicos.html
-│   ├── solucoes.html
-│   ├── metodologia.html
-│   ├── portfolio.html
-│   ├── produtos.html
-│   ├── sobre.html
-│   └── contato.html
-├── scripts/validate_site.py
-├── README.md
-├── LICENSE
-├── NOTICE.md
-├── CHANGELOG.md
-├── CONTRIBUTING.md
-└── SECURITY.md
-```
-
-## Páginas
-
-| Página | Função |
-|---|---|
-| `index.html` | Apresentação principal, diferenciais, missão/visão/valores e CTA. |
-| `institucional.html` | Missão, visão, valores, princípios e compromissos. |
-| `servicos.html` | Catálogo de serviços técnicos. |
-| `solucoes.html` | Soluções por perfil de máquina e matriz de decisão. |
-| `metodologia.html` | Processo de atendimento em fases e checklist técnico. |
-| `portfolio.html` | Casos visuais com filtro por categoria. |
-| `produtos.html` | Curadoria de componentes, acessórios e infraestrutura. |
-| `sobre.html` | Posicionamento e diferenciais da empresa. |
-| `contato.html` | Checklist de contato e geração de mensagem para WhatsApp. |
-
-## Execução local
-
-```bash
-cd public
-python -m http.server 8000
-```
-
-Acesse:
-
-```text
-http://localhost:8000
+public/
+├── index.html
+├── servicos.html
+├── diagnostico.html
+├── solucoes.html
+├── portfolio.html
+├── sobre.html
+├── contato.html
+└── assets/
 ```
 
 ## Deploy
 
-O deploy é realizado por GitHub Actions, publicando o conteúdo da pasta `public/` no GitHub Pages.
+O deploy é realizado por GitHub Actions usando `.github/workflows/pages.yml`.
 
-No GitHub, configure:
+## Objetivo de UX
 
-```text
-Settings → Pages → Build and deployment → Source → GitHub Actions
-```
-
-## Design
-
-Diretrizes aplicadas:
-
-- estética dark high-tech;
-- grid técnico e fundos com profundidade;
-- cards com bordas translúcidas e hierarquia visual forte;
-- navegação multipágina;
-- microinterações leves;
-- layout responsivo;
-- foco em clareza institucional e conversão por diagnóstico.
-
-## Licença
-
-Consulte `LICENSE` e `NOTICE.md`.
+A interface foi organizada para o visitante identificar rapidamente o problema, entender o tipo de serviço e iniciar contato via WhatsApp com uma mensagem estruturada.

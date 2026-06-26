@@ -2,8 +2,11 @@
 
 ## 2026-06-25
 
-- Reorganiza o site para publicação via GitHub Pages a partir de `public/`.
-- Adiciona workflow `.github/workflows/pages.yml`.
-- Moderniza o visual com estética dark high-tech, cards, grids e microinterações.
-- Adiciona páginas `institucional.html` e `metodologia.html`.
-- Adiciona seções de missão, visão, valores, princípios, processo técnico e checklist de contato.
+### Alterado
+
+- Reposicionamento do site para comunicação direta com o público.
+- Home orientada a conversão e contato via WhatsApp.
+- Criação da página `diagnostico.html` para guiar o cliente pelo sintoma.
+- Reescrita das páginas para foco exclusivo em desktops e workstations.
+- Inclusão de formulário de contato que gera mensagem estruturada para WhatsApp.
+- Ajustes visuais no tema dark para clareza, consistência e hierarquia de conversão.

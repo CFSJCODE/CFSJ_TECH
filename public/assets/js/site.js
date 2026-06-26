@@ -1,116 +1,85 @@
 
 (function () {
-    "use strict";
-    const header = document.querySelector("[data-header]");
-    const menuToggle = document.querySelector("[data-menu-toggle]");
-    const mobileNav = document.querySelector("[data-mobile-nav]");
-    const filterButtons = document.querySelectorAll("[data-filter]");
-    const portfolioCards = document.querySelectorAll(".portfolio-card");
-    const accordion = document.querySelector("[data-accordion]");
-    const diagnosticForm = document.querySelector("[data-diagnostic-form]");
-    const whatsappNumber = "5531997697561";
+  const WHATSAPP_PHONE = '5531997697561';
+  const toggle = document.querySelector('[data-nav-toggle]');
+  const nav = document.querySelector('[data-nav]');
 
-    const setHeaderState = () => {
-        if (!header) return;
-        header.classList.toggle("is-scrolled", window.scrollY > 20);
-    };
-
-    const closeMenu = () => {
-        if (!menuToggle || !mobileNav || !header) return;
-        menuToggle.classList.remove("is-open");
-        mobileNav.classList.remove("is-open");
-        header.classList.remove("is-open");
-        menuToggle.setAttribute("aria-expanded", "false");
-    };
-
-    const setupMenu = () => {
-        if (!menuToggle || !mobileNav || !header) return;
-        menuToggle.addEventListener("click", () => {
-            const isOpen = mobileNav.classList.toggle("is-open");
-            menuToggle.classList.toggle("is-open", isOpen);
-            header.classList.toggle("is-open", isOpen);
-            menuToggle.setAttribute("aria-expanded", String(isOpen));
-        });
-        mobileNav.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
-    };
-
-    const setupActiveNav = () => {
-        const current = window.location.pathname.split("/").pop() || "index.html";
-        document.querySelectorAll("[data-nav]").forEach((link) => {
-            const href = link.getAttribute("href");
-            const target = href ? href.split("/").pop() : "";
-            link.classList.toggle("active", target === current);
-        });
-    };
-
-    const setupReveal = () => {
-        const items = document.querySelectorAll(".reveal");
-        if (!items.length) return;
-        if (!("IntersectionObserver" in window)) {
-            items.forEach((item) => item.classList.add("is-visible"));
-            return;
-        }
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add("is-visible");
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.12, rootMargin: "0px 0px -48px 0px" });
-        items.forEach((item) => observer.observe(item));
-    };
-
-    const setupPortfolioFilters = () => {
-        if (!filterButtons.length || !portfolioCards.length) return;
-        filterButtons.forEach((button) => {
-            button.addEventListener("click", () => {
-                const filter = button.dataset.filter;
-                filterButtons.forEach((item) => item.classList.toggle("active", item === button));
-                portfolioCards.forEach((card) => {
-                    const shouldShow = filter === "all" || card.dataset.category === filter;
-                    card.classList.toggle("is-hidden", !shouldShow);
-                });
-            });
-        });
-    };
-
-    const setupAccordion = () => {
-        if (!accordion) return;
-        accordion.querySelectorAll(".accordion-item > button").forEach((button) => {
-            button.addEventListener("click", () => {
-                const item = button.closest(".accordion-item");
-                if (!item) return;
-                item.classList.toggle("is-open");
-            });
-        });
-    };
-
-    const setupDiagnosticForm = () => {
-        if (!diagnosticForm) return;
-        diagnosticForm.addEventListener("submit", (event) => {
-            event.preventDefault();
-            const data = new FormData(diagnosticForm);
-            const message = [
-                "Olá, CFSJ TECH. Solicito diagnóstico técnico.",
-                `Nome/identificação: ${data.get("nome") || "não informado"}`,
-                `Equipamento: ${data.get("equipamento") || "não informado"}`,
-                `Sintoma/objetivo: ${data.get("sintoma") || "não informado"}`,
-                `Urgência: ${data.get("urgencia") || "não informada"}`
-            ].join("\n");
-            window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
-        });
-    };
-
-    window.addEventListener("scroll", setHeaderState, { passive: true });
-    window.addEventListener("resize", () => {
-        if (window.innerWidth > 1120) closeMenu();
+  if (toggle && nav) {
+    toggle.addEventListener('click', () => {
+      const isOpen = nav.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', String(isOpen));
     });
-    setHeaderState();
-    setupMenu();
-    setupActiveNav();
-    setupReveal();
-    setupPortfolioFilters();
-    setupAccordion();
-    setupDiagnosticForm();
+    nav.addEventListener('click', (event) => {
+      if (event.target.matches('a')) {
+        nav.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  const revealTargets = document.querySelectorAll('.service-card, .value-card, .compact-card, .solution-card, .product-card, .portfolio-card, .timeline article, .image-card, .feature-panel, .diagnostic-card, .conversion-panel, .message-example');
+  revealTargets.forEach((node) => node.setAttribute('data-reveal', ''));
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14 });
+    revealTargets.forEach((node) => observer.observe(node));
+  } else {
+    revealTargets.forEach((node) => node.classList.add('is-visible'));
+  }
+
+  const filterGroup = document.querySelector('[data-filter-group]');
+  const portfolioItems = document.querySelectorAll('[data-category]');
+  if (filterGroup && portfolioItems.length) {
+    filterGroup.addEventListener('click', (event) => {
+      const button = event.target.closest('[data-filter]');
+      if (!button) return;
+      const filter = button.dataset.filter;
+      filterGroup.querySelectorAll('[data-filter]').forEach((item) => item.classList.remove('is-active'));
+      button.classList.add('is-active');
+      portfolioItems.forEach((item) => {
+        const visible = filter === 'all' || item.dataset.category === filter;
+        item.hidden = !visible;
+      });
+    });
+  }
+
+  const params = new URLSearchParams(window.location.search);
+  const tipoParam = params.get('tipo');
+  const tipoSelect = document.querySelector('select[name="tipo"]');
+  if (tipoParam && tipoSelect) {
+    [...tipoSelect.options].forEach((option) => {
+      if (option.textContent.trim().toLowerCase() === tipoParam.trim().toLowerCase()) {
+        option.selected = true;
+      }
+    });
+  }
+
+  const form = document.querySelector('[data-contact-form]');
+  if (form) {
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const data = new FormData(form);
+      const nome = data.get('nome') || '';
+      const tipo = data.get('tipo') || '';
+      const equipamento = data.get('equipamento') || '';
+      const mensagem = data.get('mensagem') || '';
+      const urgencia = data.get('urgencia') || '';
+      const texto = [
+        'Olá, CFSJ TECH.',
+        `Meu nome é ${nome}.`,
+        `Tipo de atendimento: ${tipo}.`,
+        `Equipamento: ${equipamento}.`,
+        `Sintoma ou objetivo: ${mensagem}.`,
+        `Urgência: ${urgencia}.`
+      ].join(' ');
+      const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(texto)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+  }
 })();
