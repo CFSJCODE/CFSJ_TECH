@@ -920,3 +920,70 @@ input::placeholder, textarea::placeholder { color: var(--subtle); }
     flex-direction: column;
   }
 }
+
+/* ============================================================
+   Justificação visual de textos corridos
+   ------------------------------------------------------------
+   Objetivo: aplicar alinhamento justificado no sentido editorial,
+   semelhante ao Word, apenas em textos corridos. Elementos de UI
+   como botões, menu, labels, chips, títulos e links permanecem
+   centralizados/alinhados conforme o layout original.
+   ============================================================ */
+main :where(
+  .hero-lead,
+  .page-hero p,
+  .split-heading p,
+  .section-heading p,
+  .feature-panel p,
+  .proof-content p,
+  .contact-panel p,
+  .service-card p,
+  .value-card p,
+  .compact-card p,
+  .solution-card p,
+  .product-card p,
+  .diagnostic-card p,
+  .portfolio-card p,
+  .message-example p,
+  .principle-list p,
+  .service-list p,
+  .check-list li,
+  .solution-card li
+),
+.site-footer :where(.footer-copy) {
+  text-align: justify;
+  text-justify: inter-word;
+  text-align-last: left;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+/* Preserva a leitura natural de elementos curtos e interativos. */
+:where(
+  h1, h2, h3,
+  .eyebrow,
+  .btn,
+  .header-cta,
+  .floating-whatsapp,
+  .nav-link,
+  .footer-links,
+  .footer-cta,
+  .brand-text,
+  .card-number,
+  .tag,
+  .filter-button,
+  .badge-row span,
+  label,
+  input,
+  select,
+  textarea
+) {
+  text-align: initial;
+  text-align-last: auto;
+}
+
+/* Em textos centralizados, mantém o bloco visual central, mas justifica o parágrafo. */
+.section-heading.centered p {
+  margin-inline: auto;
+}
+
