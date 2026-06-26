@@ -1136,3 +1136,62 @@ main :where(
   }
 }
 
+
+
+/* ============================================================
+   Ajuste fino — Card do certificado QNAP
+   Evita card esticado, recorte do certificado e texto hifenizado.
+   ============================================================ */
+.qnap-service-grid {
+  align-items: start;
+}
+
+.qnap-service-grid .certificate-card {
+  align-self: start;
+  height: auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.qnap-service-grid .certificate-card img {
+  aspect-ratio: 16 / 11;
+  width: 100%;
+  height: auto;
+  max-height: clamp(260px, 34vw, 420px);
+  object-fit: contain;
+  object-position: center;
+  background: #ffffff;
+}
+
+.qnap-service-grid .certificate-card figcaption {
+  flex: 0 0 auto;
+  min-height: 0;
+  padding: var(--space-5, 24px);
+}
+
+.qnap-service-grid .certificate-card figcaption span {
+  text-align: left;
+  text-align-last: auto;
+  hyphens: none;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+@media (max-width: 980px) {
+  .qnap-service-grid .certificate-card img {
+    aspect-ratio: 16 / 11;
+    max-height: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .qnap-service-grid .certificate-card figcaption {
+    padding: var(--space-5, 24px);
+  }
+
+  .qnap-service-grid .certificate-card img {
+    aspect-ratio: 16 / 11;
+    object-fit: contain;
+  }
+}
