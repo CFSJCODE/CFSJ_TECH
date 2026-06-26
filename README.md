@@ -38,3 +38,8 @@ O deploy é realizado por GitHub Actions usando `.github/workflows/pages.yml`.
 ## Objetivo de UX
 
 A interface foi organizada para o visitante identificar rapidamente o problema, entender o tipo de serviço e iniciar contato via WhatsApp com uma mensagem estruturada.
+
+
+## Serviço NAS QNAP
+
+A plataforma inclui uma página dedicada a serviços de NAS QNAP, contemplando instalação, configuração, ativação, gerenciamento, manutenção, backup e armazenamento em rede. A seção utiliza o certificado QNAP Brasil fornecido pelo mantenedor do projeto.
