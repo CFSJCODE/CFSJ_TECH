@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">CFSJ TECH</title>
+  <desc id="desc">Monograma CFSJ em prata e azul sobre fundo azul-marinho</desc>
+  <defs>
+    <linearGradient id="frame" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1368e8"/>
+      <stop offset="0.52" stop-color="#14c8ff"/>
+      <stop offset="1" stop-color="#1559cf"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="8" y1="10" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="0.48" stop-color="#aab8cc"/>
+      <stop offset="1" stop-color="#f1f5fb"/>
+    </linearGradient>
+    <linearGradient id="electric" x1="10" y1="35" x2="35" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1eb8ff"/>
+      <stop offset="1" stop-color="#145ee8"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#020916"/>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="12" fill="none" stroke="url(#frame)" stroke-width="3"/>
+  <path fill="url(#metal)" d="M29 11H18C11.3 11 8 15 8 22s3.3 11 10 11h11v-6H19c-3.2 0-4.8-1.6-4.8-5s1.6-5 4.8-5h10z"/>
+  <path fill="url(#metal)" d="M32 11h22v6H39v3h12v6H39v7h-7z"/>
+  <path fill="url(#electric)" d="M31 36H15c-4.6 0-7 2.6-7 7s2.4 7 7 7h11c1 0 1.5.3 1.5 1s-.5 1-1.5 1H9v6h17c5.4 0 8-2.6 8-7s-2.6-7-8-7H15c-.8 0-1.2-.3-1.2-1s.4-1 1.2-1h11z"/>
+  <path fill="url(#metal)" d="M38 36h18v14c0 5.3-2.8 8-8 8H36v-6h11c1.5 0 2-1 2-2v-8H38z"/>
+  <path d="M42 7h8l4 4" fill="none" stroke="#18bfff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="41" cy="7" r="1.8" fill="#020916" stroke="#18bfff" stroke-width="1.2"/>
+</svg>

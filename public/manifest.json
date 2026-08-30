@@ -1,0 +1,21 @@
+{
+  "name": "CFSJ TECH",
+  "short_name": "CFSJ TECH",
+  "description": "Montagem, upgrade, manutenção e diagnóstico de desktops, workstations e NAS QNAP.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070b12",
+  "theme_color": "#070b12",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -6,7 +6,8 @@ PUBLIC = ROOT / "public"
 REQUIRED = [
     "index.html", "institucional.html", "metodologia.html", "servicos.html",
     "solucoes.html", "portfolio.html", "produtos.html", "sobre.html", "contato.html", "diagnostico.html",
-    "assets/css/site.css", "assets/js/site.js", ".nojekyll"
+    "assets/css/site.css", "assets/js/site.js", ".nojekyll",
+    "llms.txt", "llms-full.txt", "manifest.json", "favicon.svg", "robots.txt", "sitemap.xml"
 ]
 
 errors = []

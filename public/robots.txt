@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cfsjcode.github.io/CFSJ_TECH/sitemap.xml
