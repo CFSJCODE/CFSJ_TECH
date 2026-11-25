@@ -118,5 +118,5 @@ Ver `docs/OBSERVABILIDADE.md`. Prioridade: Search Console (já verificado), Bing
 
 ## 12. Hospedagem e domínio
 
-Ver `docs/DEPLOY_VERCEL.md`. Em 25/11/2026, a consulta RDAP do Registro.br não encontrou registro para cfsjtech.com.br, cfsjtech-informatica.com.br e cfsjtech-assistenciatecnica-informatica.com.br. Recomendado: **cfsjtech.com.br** (mais curto).
-**Você:** registrar o domínio, aprovar o projeto na Vercel e o apontamento de DNS. O deploy do GitHub Pages continua ativo até a Vercel estar no ar.
+Decisão do Cláudio: endereço **gratuito**. Recomendado: `cfsjtech.vercel.app` (parecia livre em 25/11/2026). Como o plano gratuito da Vercel é para uso não comercial, a alternativa gratuita com uso comercial permitido é o Cloudflare Pages (`cfsjtech.pages.dev`), já preparado com `public/_headers` e `public/_redirects`. Passos em `docs/DEPLOY_VERCEL.md`.
+**Você:** escolher a plataforma e aprovar a criação do projeto. O deploy do GitHub Pages continua ativo até lá.

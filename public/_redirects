@@ -1,0 +1,4 @@
+# Redirecionamentos para Cloudflare Pages ou Netlify
+/portfolio.html /servicos.html 301
+/portfolio /servicos 301
+/CFSJ_TECH/* /:splat 301
