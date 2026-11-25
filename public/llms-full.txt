@@ -2041,6 +2041,8 @@ Responsável técnico da CFSJ TECH
 
 - Conteúdo técnicoPublica explicações sobre diagnóstico, manutenção, armazenamento e redes no Instagram @cfsj.tech.
 
+Ver portfólio acadêmico e profissional
+
 O certificado QNAP é de conclusão de curso, não de parceria comercial com o fabricante.
 
 Compromissos
@@ -2081,6 +2083,178 @@ Belo Horizonte e região metropolitana.
 A avaliação técnica é o primeiro passo.
 
 Solicitar avaliação técnica
+
+---
+
+Fonte: https://cfsjtech.vercel.app/claudio-francisco-dos-santos-junior
+
+Portfólio acadêmico e profissional
+
+# Cláudio Francisco dos Santos Júnior
+
+Graduando em Engenharia de Computação pela PUC Minas, fundador e responsável técnico da CFSJ TECH e pesquisador de Iniciação Tecnológica em Inteligência Artificial e Visão Computacional.
+
+- Infraestrutura de TI
+- Hardware, servidores e workstations
+- Sistemas embarcados e IoT
+- Visão computacional
+- Robótica educacional
+
+Apresentação
+
+## Perfil
+
+Cláudio Francisco dos Santos Júnior é graduando em Engenharia de Computação pela Pontifícia Universidade Católica de Minas Gerais (PUC Minas), com conclusão prevista para 2031, e fundador da CFSJ TECH, empresa de tecnologia sediada em Belo Horizonte. Atua na área de Tecnologia da Informação desde 2018, com experiência em infraestrutura de TI, hardware, suporte técnico, sistemas embarcados, Internet das Coisas e desenvolvimento de soluções computacionais.
+
+Sua trajetória articula prática profissional, formação acadêmica e pesquisa aplicada. Na CFSJ TECH, conduz o projeto, a montagem, a configuração e a validação de workstations e servidores, além de consultorias em redes residenciais e corporativas, organização de ativos tecnológicos e suporte a usuários e pequenas organizações. Na universidade, dedica-se à pesquisa em Inteligência Artificial e Visão Computacional aplicadas à inspeção de infraestruturas industriais.
+
+Seus principais interesses técnicos envolvem sistemas embarcados, IoT, Inteligência Artificial, Edge AI, robótica e integração hardware-software.
+
+Formação
+## Formação acadêmica
+
+-
+
+fev. 2025 – dez. 2031 (previsão)
+
+### Bacharelado em Engenharia de Computação
+
+Pontifícia Universidade Católica de Minas Gerais (PUC Minas)
+
+Formação que integra computação, matemática aplicada, eletrônica, arquitetura de computadores e desenvolvimento de software, com ênfase de interesse em Inteligência Artificial, sistemas embarcados, IoT, robótica e infraestrutura de TI.
+
+-
+
+2018 – 2024
+
+### Ensino Médio com itinerário formativo BETA
+
+Escola SESI Barreiro General Onésimo Becker de Araújo
+
+Formação com ênfase técnica em Ciências Exatas e Tecnologia, voltada ao raciocínio analítico, ao pensamento computacional e à modelagem de soluções para problemas complexos.
+
+Distinções: Aluno Destaque e Destaque Trajetória Escolar (2024). Certificações nas Olimpíadas de Astronomia (2018 e 2023) e de Biotecnologia.
+
+Atuação profissional
+## Experiência
+
+-
+
+mar. 2024 – atual · Belo Horizonte, MG
+
+### Fundador e responsável técnico
+
+CFSJ TECH
+
+Direção técnica de microempresa individual de serviços de tecnologia para pessoas físicas, profissionais autônomos e pequenas e médias empresas. O trabalho parte do diagnóstico técnico, com o objetivo de identificar a causa dos problemas antes de propor soluções seguras, eficientes e adequadas a cada cliente.
+
+- Projeto, montagem, configuração e validação de workstations e servidores, com foco em seleção de componentes, compatibilidade, gerenciamento térmico e testes de estabilidade.
+
+- Suporte técnico e infraestrutura de TI: falhas de hardware, software, sistemas operacionais, periféricos e recursos de infraestrutura.
+
+- Manutenção preventiva e corretiva de desktops, notebooks e workstations, incluindo diagnóstico, limpeza técnica, substituição de componentes e otimização de desempenho.
+
+- Instalação e configuração de sistemas operacionais, programas, drivers, ferramentas de segurança, impressoras e demais recursos.
+
+- Consultoria em TI e em redes residenciais e corporativas: análise de necessidades, recomendação e dimensionamento de equipamentos e planejamento de melhorias.
+
+- Administração de NAS QNAP: usuários, permissões, volumes, RAID, compartilhamento de arquivos, rotinas de backup, acesso remoto e boas práticas de segurança.
+
+-
+
+jan. 2022 – dez. 2024 · Belo Horizonte, MG
+
+### Aprendiz em Infraestrutura de TI e trainee voluntário de Tecnologias Educacionais
+
+SESI – Serviço Social da Indústria · Escola SESI General Onésimo Becker de Araújo
+
+Atuação em colaboração com as equipes de Tecnologias Educacionais e de Suporte de Informática da instituição.
+
+- Gestão de ativos e de hardware, incluindo a gestão de ciclos de carga com foco em eficiência energética e longevidade do parque computacional.
+
+- Manutenção preventiva e corretiva em ativos de hardware e software.
+
+- Suporte à integração de sistemas em laboratórios e assistência técnica à equipe de robótica Teen Wolf na FIRST LEGO League (FLL).
+
+-
+
+out. 2022 – jul. 2023 · Contagem, MG
+
+### Auxiliar de tutor (estágio)
+
+codeBuddy (atual SuperGeeks)
+
+Mediação técnico-pedagógica em programa de iniciação tecnológica para jovens de 8 a 15 anos, abrangendo lógica de programação em ambiente visual (Scratch) e introdução a sistemas embarcados e microcontroladores (Arduino). Emprego de metodologias ativas baseadas em projetos, com adaptação da complexidade dos módulos às faixas etárias e aos níveis de proficiência dos participantes.
+
+Pesquisa e desenvolvimento
+
+## Iniciação Tecnológica em Inteligência Artificial e Visão Computacional
+
+PUC Minas · Programa de Iniciação Tecnológica (PUCTEC) · out. 2026 – atual · remoto
+
+Pesquisa e desenvolvimento em colaboração com a startup DRONECAMP, com foco em soluções de Inteligência Artificial e Visão Computacional aplicadas à inspeção de infraestruturas industriais. O projeto visa desenvolver uma solução computacional capaz de identificar, classificar e analisar não conformidades estruturais a partir de imagens obtidas por drones, contribuindo para a automação de inspeções, a manutenção preventiva e a gestão de ativos industriais.
+
+### Frentes de trabalho
+
+- Pesquisa e implementação de técnicas de Deep Learning e Visão Computacional para detecção e classificação de anomalias estruturais.
+
+- Estudo e avaliação de arquiteturas de redes neurais, incluindo YOLO e modelos baseados em Transformers.
+
+- Desenvolvimento e otimização de pipelines de treinamento, validação e inferência.
+
+- Aplicação de Transfer Learning e Fine-Tuning em conjuntos de imagens industriais.
+
+- Investigação de métodos de processamento e análise de imagens para apoiar a identificação de patologias e não conformidades.
+
+Projeto: DRONECAMP — Plataforma Inteligente de Inspeção Industrial com IA.
+
+Projetos
+## Projetos em destaque
+
+Educação e IA
+### MistakeMap
+
+Plataforma educacional com recursos de Inteligência Artificial, exemplo da conexão entre teoria e prática que orienta seus projetos.
+
+Visão computacional
+### DRONECAMP
+
+Visão computacional e aprendizado profundo para detectar, segmentar e classificar anomalias em coberturas industriais, no âmbito da Iniciação Tecnológica da PUC Minas.
+
+Competências
+## Competências técnicas
+
+### Infraestrutura e hardware
+
+Suporte técnico, diagnóstico, servidores e workstations, gerenciamento térmico, testes de estabilidade, redes e NAS QNAP.
+
+### Sistemas embarcados e IoT
+
+ESP32, Arduino, Raspberry Pi, FreeRTOS, C/C++, sensores, comunicação sem fio e arquiteturas de sistemas ciberfísicos.
+
+### Inteligência Artificial e software
+
+Python, OpenCV, PyTorch, YOLO, FastAPI, Deep Learning, Transfer Learning e pipelines de treinamento e inferência.
+
+Em aprofundamentoFirmware para ESP32, sistemas em tempo real, fusão sensorial, LiDAR, navegação autônoma, EKF-SLAM, visão computacional e computação de alto desempenho.
+
+Extensão e liderança
+## Atividades de extensão
+
+- CREA Jr-MG, Núcleo Belo Horizonte: integrante da equipe de Projetos e Eventos.
+
+- PUC Minas: participação em projetos de extensão, como o Hub de Extensão (HUB PROEX) e o ImersãoTec.
+
+- Robótica educacional: suporte técnico à equipe Teen Wolf na FIRST LEGO League (FLL).
+
+- Formação complementar: curso Certificação Técnica QNAP, QNAP Brasil, concluído em 16/03/2025 (12 horas). Ver certificado.
+
+## Precisa de suporte técnico ou infraestrutura de TI?
+
+A CFSJ TECH atende empresas, profissionais e residências em Belo Horizonte e região, sempre a partir do diagnóstico.
+
+Solicitar avaliação técnica
+Conhecer a CFSJ TECH
 
 ---
 

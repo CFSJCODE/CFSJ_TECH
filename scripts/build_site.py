@@ -144,6 +144,15 @@ PAGES: dict[str, dict] = {
         "nav": "sobre.html",
         "page_type": "AboutPage",
     },
+    "claudio-francisco-dos-santos-junior.html": {
+        "title": "Cláudio Francisco dos Santos Júnior | Portfólio acadêmico e profissional",
+        "description": "Graduando em Engenharia de Computação pela PUC Minas, fundador da CFSJ TECH e pesquisador em IA e Visão Computacional. Formação, experiência e competências.",
+        "crumb": "Cláudio Francisco dos Santos Júnior",
+        "parent": "sobre.html",
+        "wa": "Olá, CFSJ TECH. Vi o portfólio do Cláudio e quero uma avaliação técnica.",
+        "nav": "sobre.html",
+        "page_type": "ProfilePage",
+    },
     "contato.html": {
         "title": "Solicitar avaliação técnica | CFSJ TECH",
         "description": "Peça uma avaliação técnica pelo formulário, pelo WhatsApp (31) 99769-7561 ou pelo Direct do @cfsj.tech. Atendimento em Belo Horizonte e região.",
@@ -308,7 +317,10 @@ def founder() -> dict:
         "@type": "Person",
         "@id": FOUNDER_ID,
         "name": "Cláudio Francisco dos Santos Júnior",
-        "jobTitle": "Responsável técnico",
+        "jobTitle": "Fundador e responsável técnico",
+        "url": url_of("claudio-francisco-dos-santos-junior.html"),
+        "affiliation": {"@type": "CollegeOrUniversity", "name": "Pontifícia Universidade Católica de Minas Gerais (PUC Minas)"},
+        "knowsAbout": ["Infraestrutura de TI", "Suporte técnico", "Hardware, servidores e workstations", "Sistemas embarcados", "Internet das Coisas", "Visão computacional", "Inteligência Artificial", "Robótica educacional"],
         "image": BASE + "assets/images/claudio-responsavel-tecnico-480.webp",
         "worksFor": {"@id": ORG_ID},
         "hasCredential": {
@@ -382,6 +394,9 @@ def json_ld(name: str, body: str) -> str:
             "datePublished": "2026-11-25", "dateModified": TODAY, "image": OG_IMAGE,
             "mainEntityOfPage": {"@id": page_url + "#pagina"},
         })
+        graph.append(founder())
+    if cfg.get("page_type") == "ProfilePage":
+        page["mainEntity"] = {"@id": FOUNDER_ID}
         graph.append(founder())
     if name == "qnap-nas.html":
         graph.append(founder())
@@ -940,7 +955,7 @@ def main_text(name: str) -> str:
 
 LLMS_ORDER = (
     ["index.html", "solucoes.html"] + [s["slug"] + ".html" for s in SOLUTIONS]
-    + ["qnap-nas.html", "para-empresas.html", "para-residencias.html", "projetos.html", "sobre.html",
+    + ["qnap-nas.html", "para-empresas.html", "para-residencias.html", "projetos.html", "sobre.html", "claudio-francisco-dos-santos-junior.html",
        "perguntas-frequentes.html", "diagnostico.html", "conhecimento.html"]
     + [a["slug"] + ".html" for a in ARTICLES]
     + ["contato.html", "privacidade.html", "termos-de-uso.html"]
