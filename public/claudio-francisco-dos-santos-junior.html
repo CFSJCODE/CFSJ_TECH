@@ -335,9 +335,10 @@
 <section class="section" aria-labelledby="projetos">
   <div class="container">
     <div class="section-head"><span class="eyebrow">Projetos</span><h2 id="projetos">Projetos em destaque</h2></div>
-    <div class="grid grid-3">
+    <div class="grid grid-2">
       <article class="card"><span class="card-tag">Educação e IA</span><h3>MistakeMap</h3><p>Plataforma educacional com recursos de Inteligência Artificial, exemplo da conexão entre teoria e prática que orienta seus projetos.</p></article>
       <article class="card"><span class="card-tag">Visão computacional</span><h3>DRONECAMP</h3><p>Visão computacional e aprendizado profundo para detectar, segmentar e classificar anomalias em coberturas industriais, no âmbito da Iniciação Tecnológica da PUC Minas.</p></article>
+      <article class="card"><span class="card-tag">Robótica e IoT</span><h3>Prowl</h3><p>UGV acadêmico da classe AMR com navegação baseada em LiDAR e telemetria ambiental via MQTT. <a href="#ugv">Ver detalhes</a>.</p></article>
       <article class="card"><span class="card-tag">Hackathon</span><h3>STARASO</h3><p>Projeto desenvolvido na participação no NASA International Space Apps Challenge 2026, em Belo Horizonte (14 e 15 de novembro, 20 horas), hackathon internacional promovido pela NASA com organização local do Colégio Santa Maria Minas e da PUC Minas, envolvendo pesquisa científica, desenvolvimento de software e colaboração interdisciplinar.</p></article>
     </div>
   </div>
@@ -345,9 +346,9 @@
 
 <section class="section section-alt" aria-labelledby="ugv">
   <div class="container">
-    <div class="section-head"><span class="eyebrow">Projeto em desenvolvimento</span><h2 id="ugv">Veículo Terrestre Não Tripulado (UGV) da classe AMR</h2><p>Plataforma robótica móvel da classe AMR (Autonomous Mobile Robot), concebida para o estudo de robótica móvel, sensoriamento e integração hardware-software.</p></div>
+    <div class="section-head"><span class="eyebrow">Projeto acadêmico · PUC Minas</span><h2 id="ugv">Prowl: Veículo Terrestre Não Tripulado (UGV) da classe AMR</h2><p>Protótipo de UGV acadêmico, desenvolvido na disciplina Internet das Coisas I do curso de Engenharia de Computação da PUC Minas, que integra robótica móvel, navegação baseada em LiDAR e monitoramento ambiental com telemetria IoT.</p></div>
     <div class="ugv-grid">
-      <figure class="figure"><img src="assets/images/ugv-amr-perspectiva.webp" alt="UGV com chassi esteirado, sensor LiDAR rotativo sobre suporte, placa controladora e porta-baterias, em vista de perspectiva" width="439" height="880" loading="lazy" decoding="async"><figcaption>Vista em perspectiva.</figcaption></figure>
+      <figure class="figure"><img src="assets/images/ugv-amr-perspectiva.webp" alt="UGV com chassi esteirado, sensor LiDAR rotativo sobre suporte, placa controladora e porta-baterias, em vista de perspectiva" width="439" height="880" loading="lazy" decoding="async"><figcaption>Vista em perspectiva: LiDAR LD14P na torre impressa em 3D.</figcaption></figure>
       <figure class="figure"><img src="assets/images/ugv-amr-lateral.webp" alt="UGV em vista lateral, mostrando as esteiras, o porta-baterias com células 18650 e o LiDAR no topo" width="439" height="700" loading="lazy" decoding="async"><figcaption>Vista lateral.</figcaption></figure>
       <figure class="figure"><img src="assets/images/ugv-amr-superior.webp" alt="UGV em vista superior, com a placa controladora Robocore Vespa e o porta-baterias" width="535" height="580" loading="lazy" decoding="async"><figcaption>Vista superior, sem o LiDAR.</figcaption></figure>
     </div>
@@ -357,11 +358,20 @@
         <ul class="checklist">
           <li><strong>Plataforma de locomoção:</strong> chassi esteirado Rocket Tank, da Robocore Tecnologia (aproximadamente 175 × 152 mm e 405 g, segundo o desenho técnico do fabricante).</li>
           <li><strong>Controle:</strong> placa Robocore Vespa, baseada no microcontrolador ESP32.</li>
-          <li><strong>Percepção:</strong> sensor LiDAR rotativo, montado em suporte elevado sobre o chassi, e um módulo de sensor adicional.</li>
+          <li><strong>Percepção:</strong> LiDAR rotativo LD14P, montado em torre projetada pelo autor e impressa em 3D (modelo em OpenSCAD), e sensor ambiental Bosch BME688 (temperatura, umidade, pressão e gases).</li>
           <li><strong>Energia:</strong> porta-baterias para células de íon de lítio no formato 18650.</li>
         </ul>
       </div>
-      <div class="note"><strong>Em desenvolvimento</strong>O projeto está em fase de desenvolvimento. Objetivos, software embarcado, algoritmos e resultados serão descritos nesta página conforme forem documentados.</div>
+      <div class="stack">
+        <h3>Arquitetura de software</h3>
+        <ul class="checklist">
+          <li><strong>Firmware embarcado:</strong> sketches Arduino para ESP32 que controlam motores, leitura do BME688, leitura do LiDAR e a integração BME688 + LD14P, com uma versão do firmware do LiDAR estruturada em tarefas FreeRTOS.</li>
+          <li><strong>Núcleo de navegação em C:</strong> parser do protocolo do LD14P, filtro de varredura, grade de ocupação, visualização em CSV e planejamento de trajetória pelo algoritmo A*, com camada de abstração de hardware para ESP32 e Linux e testes unitários de cada módulo.</li>
+          <li><strong>Telemetria e dados:</strong> publicação das leituras do BME688 via MQTT e persistência em MySQL, com tabelas separadas para visualização, treinamento e inferência de modelos de IA.</li>
+          <li><strong>Pipelines em Python:</strong> coleta, preparação de dados para Inteligência Artificial e exportação no formato do Bosch BME AI-Studio.</li>
+        </ul>
+        <p class="proof-note">O projeto segue em desenvolvimento; a descrição reflete o que está implementado no repositório. Código-fonte: <a href="https://github.com/CFSJCODE/Prowl" target="_blank" rel="noopener noreferrer">github.com/CFSJCODE/Prowl</a>.</p>
+      </div>
     </div>
   </div>
 </section>
