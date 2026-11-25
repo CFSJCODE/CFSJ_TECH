@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Configuração de NAS QNAP e backup em Belo Horizonte | CFSJ TECH</title>
+  <title>Configuração de NAS QNAP em Belo Horizonte | CFSJ TECH</title>
   <meta name="description" content="Instalação, configuração e revisão de NAS QNAP: volumes, pastas, usuários, permissões, backup e alertas. Técnico com o curso Certificação Técnica QNAP concluído.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://cfsjtech.vercel.app/qnap-nas">
@@ -16,22 +16,22 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="CFSJ TECH">
-  <meta property="og:title" content="Configuração de NAS QNAP e backup em Belo Horizonte | CFSJ TECH">
+  <meta property="og:title" content="Configuração de NAS QNAP em Belo Horizonte | CFSJ TECH">
   <meta property="og:description" content="Instalação, configuração e revisão de NAS QNAP: volumes, pastas, usuários, permissões, backup e alertas. Técnico com o curso Certificação Técnica QNAP concluído.">
   <meta property="og:url" content="https://cfsjtech.vercel.app/qnap-nas">
   <meta property="og:image" content="https://cfsjtech.vercel.app/og-image.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="CFSJ TECH: suporte técnico e soluções em TI. PCs, workstations, NAS e backup e redes em Belo Horizonte e região.">
+  <meta property="og:image:alt" content="CFSJ TECH: suporte técnico e soluções em TI em Belo Horizonte e região.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/logo-192.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="alternate" type="text/plain" href="llms.txt" title="Resumo do site para modelos de linguagem">
   <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -49,7 +49,19 @@
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "NAS e backup",
+            "name": "Soluções",
+            "item": "https://cfsjtech.vercel.app/solucoes"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Servidores e NAS",
+            "item": "https://cfsjtech.vercel.app/servidores-e-armazenamento"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NAS QNAP",
             "item": "https://cfsjtech.vercel.app/qnap-nas"
           }
         ]
@@ -58,7 +70,7 @@
         "@type": "WebPage",
         "@id": "https://cfsjtech.vercel.app/qnap-nas#pagina",
         "url": "https://cfsjtech.vercel.app/qnap-nas",
-        "name": "Configuração de NAS QNAP e backup em Belo Horizonte | CFSJ TECH",
+        "name": "Configuração de NAS QNAP em Belo Horizonte | CFSJ TECH",
         "description": "Instalação, configuração e revisão de NAS QNAP: volumes, pastas, usuários, permissões, backup e alertas. Técnico com o curso Certificação Técnica QNAP concluído.",
         "inLanguage": "pt-BR",
         "isPartOf": {
@@ -80,7 +92,7 @@
         "@id": "https://cfsjtech.vercel.app/qnap-nas#servico",
         "name": "Instalação e configuração de NAS QNAP",
         "serviceType": "Configuração de armazenamento em rede (NAS)",
-        "description": "Instalação, configuração de volumes, pastas, usuários, permissões, rotinas de backup e revisão de alertas em NAS QNAP.",
+        "description": "Instalação, configuração e revisão de NAS QNAP: volumes, pastas, usuários, permissões, backup e alertas. Técnico com o curso Certificação Técnica QNAP concluído.",
         "provider": {
           "@id": "https://cfsjtech.vercel.app/#empresa"
         },
@@ -92,9 +104,9 @@
       },
       {
         "@type": "Person",
-        "@id": "https://cfsjtech.vercel.app/sobre.html#fundador",
+        "@id": "https://cfsjtech.vercel.app/sobre#fundador",
         "name": "Cláudio Francisco dos Santos Júnior",
-        "jobTitle": "Técnico responsável",
+        "jobTitle": "Responsável técnico",
         "worksFor": {
           "@id": "https://cfsjtech.vercel.app/#empresa"
         },
@@ -118,159 +130,188 @@
         "width": 1286,
         "height": 923,
         "about": {
-          "@id": "https://cfsjtech.vercel.app/sobre.html#fundador"
+          "@id": "https://cfsjtech.vercel.app/sobre#fundador"
         }
       }
     ]
   }
   </script>
 </head>
-<body class="qnap-page">
+<body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-
-  <header class="site-header" data-header>
+  <header class="site-header surface-dark" data-header>
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="CFSJ TECH, página inicial">
-          <span class="brand-mark"><img src="assets/images/logo-96.webp" alt="" width="52" height="52"></span>
-          <span class="brand-text"><strong>CFSJ TECH</strong><small>PCs • Workstations • NAS e redes</small></span>
-        </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" data-nav-toggle>
-        <span></span><span></span><span></span>
-        <span class="sr-only">Abrir menu</span>
-      </button>
-      <nav class="primary-nav" id="primary-navigation" data-nav aria-label="Navegação principal">
-        <a class="nav-link" href="index.html">Início</a>
-        <a class="nav-link" href="servicos.html">Serviços</a>
-        <a class="nav-link" href="diagnostico.html">Diagnóstico</a>
-        <a class="nav-link" href="solucoes.html">Workstations</a>
-        <a class="nav-link is-active" aria-current="page" href="qnap-nas.html">NAS e backup</a>
-        <a class="nav-link" href="perguntas-frequentes.html">Perguntas</a>
-        <a class="nav-link" href="sobre.html">Sobre</a>
-        <a class="nav-link" href="contato.html">Contato</a>
+        <img src="assets/images/logo-96.webp" alt="" width="40" height="40">
+        <span class="brand-name"><strong>CFSJ TECH</strong><span>Infraestrutura e suporte em TI</span></span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu-principal" data-menu-button><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-menu"></use></svg><span>Menu</span></button>
+      <nav class="nav" id="menu-principal" aria-label="Navegação principal" data-nav>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <button class="nav-toggle-sub is-current" type="button" aria-expanded="false" aria-controls="sub-solucoes" data-submenu-button>Soluções <svg class="icon chev" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chevron"></use></svg></button>
+            <ul class="submenu" id="sub-solucoes" data-submenu>
+            <li><a href="infraestrutura-de-ti.html" data-cta="menu-solucao" data-label="infraestrutura-de-ti"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-rack"></use></svg><strong>Infraestrutura e cabeamento</strong><span>Racks, cabeamento e organização</span></a></li>
+            <li><a href="redes-e-conectividade.html" data-cta="menu-solucao" data-label="redes-e-conectividade"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-wifi"></use></svg><strong>Redes e Wi-Fi</strong><span>Wi-Fi, roteadores, switches e cobertura</span></a></li>
+            <li><a href="servidores-e-armazenamento.html" data-cta="menu-solucao" data-label="servidores-e-armazenamento"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-server"></use></svg><strong>Servidores e NAS</strong><span>Arquivos centralizados e compartilhados</span></a></li>
+            <li><a href="backup-e-protecao-de-dados.html" data-cta="menu-solucao" data-label="backup-e-protecao-de-dados"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-backup"></use></svg><strong>Backup e proteção de dados</strong><span>Cópias, rotinas e recuperação</span></a></li>
+            <li><a href="seguranca-e-cftv.html" data-cta="menu-solucao" data-label="seguranca-e-cftv"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-shield"></use></svg><strong>Segurança de rede e CFTV</strong><span>Acessos, segmentação e câmeras IP</span></a></li>
+            <li><a href="computadores-e-workstations.html" data-cta="menu-solucao" data-label="computadores-e-workstations"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-desktop"></use></svg><strong>Computadores e workstations</strong><span>Montagem, upgrade e diagnóstico</span></a></li>
+            <li><a href="suporte-e-manutencao.html" data-cta="menu-solucao" data-label="suporte-e-manutencao"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-wrench"></use></svg><strong>Suporte e manutenção</strong><span>Preventiva, corretiva e limpeza</span></a></li>
+            <li><a href="energia-e-continuidade.html" data-cta="menu-solucao" data-label="energia-e-continuidade"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-power"></use></svg><strong>Energia e continuidade</strong><span>Nobreaks e desligamento controlado</span></a></li>
+            <li><a class="submenu-all" href="solucoes.html">Ver todas as soluções</a></li>
+            </ul>
+          </li>
+          <li><a class="nav-link" href="para-empresas.html">Empresas</a></li>
+          <li><a class="nav-link" href="para-residencias.html">Residências</a></li>
+          <li><a class="nav-link" href="projetos.html">Projetos</a></li>
+          <li class="nav-item">
+            <button class="nav-toggle-sub" type="button" aria-expanded="false" aria-controls="sub-conhecimento" data-submenu-button>Conhecimento <svg class="icon chev" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chevron"></use></svg></button>
+            <ul class="submenu submenu-sm" id="sub-conhecimento" data-submenu>
+            <li><a href="conhecimento.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-book"></use></svg><strong>Artigos e guias</strong><span>Explicações sem jargão</span></a></li>
+            <li><a href="diagnostico.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-pulse"></use></svg><strong>Diagnóstico guiado</strong><span>Comece pelo sintoma</span></a></li>
+            <li><a href="perguntas-frequentes.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chat"></use></svg><strong>Perguntas frequentes</strong><span>Atendimento, orçamento e escopo</span></a></li>
+            </ul>
+          </li>
+          <li><a class="nav-link" href="sobre.html">Sobre</a></li>
+          <li><a class="nav-link" href="contato.html">Contato</a></li>
+        </ul>
+        <div class="nav-mobile-cta">
+          <a class="btn btn-primary" href="contato.html" data-cta="cta-menu-mobile">Solicitar avaliação técnica</a>
+          <a class="btn btn-secondary" href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20atendimento%20para%20NAS%20QNAP." target="_blank" rel="noopener noreferrer" data-cta="whatsapp" data-label="menu-mobile"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-whatsapp"></use></svg> WhatsApp (31) 99769-7561</a>
+        </div>
       </nav>
-      <a class="header-cta" href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20atendimento%20para%20NAS%20QNAP%20ou%20backup." target="_blank" rel="noopener noreferrer" data-cta="whatsapp-header">WhatsApp</a>
+      <a class="btn btn-primary header-cta" href="contato.html" data-cta="cta-header">Solicitar avaliação</a>
     </div>
   </header>
 
   <main id="conteudo">
-    <nav class="breadcrumbs" aria-label="Trilha de navegação"><div class="container"><ol><li><a href="index.html">Início</a></li><li aria-current="page">NAS e backup</li></ol></div></nav>
-    <section class="page-hero qnap-hero">
-      <div class="container narrow">
-        <span class="eyebrow">NAS e backup</span>
-        <h1>Configuração de NAS QNAP e rotinas de backup.</h1>
-        <p>Preparação do NAS QNAP com volumes, pastas compartilhadas, usuários, permissões, backup, sincronização, alertas e boas práticas de manutenção. Atendimento em Belo Horizonte e região.</p><div class="answer-box"><p>Um NAS é um equipamento de armazenamento ligado à rede que centraliza arquivos para várias pessoas e computadores. A CFSJ TECH instala e configura NAS QNAP e organiza rotinas de backup para residências e pequenas empresas.</p></div>
-      </div>
-    </section>
+    <nav class="breadcrumbs" aria-label="Trilha de navegação"><div class="container"><ol><li><a href="index.html">Início</a></li><li><a href="solucoes.html">Soluções</a></li><li><a href="servidores-e-armazenamento.html">Servidores e NAS</a></li><li aria-current="page">NAS QNAP</li></ol></div></nav>
+<section class="page-header surface-dark">
+  <div class="container">
+    <span class="eyebrow">NAS QNAP</span>
+    <h1>Configuração de NAS QNAP para guardar, compartilhar e proteger arquivos.</h1>
+    <p class="lead">Volumes, pastas compartilhadas, usuários, permissões, backup, sincronização e alertas, configurados de acordo com o uso real. Atendimento em Belo Horizonte e região.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="contato.html?tipo=Servidores%20e%20NAS" data-cta="cta-solucao" data-label="qnap-topo">Solicitar configuração do NAS</a>
+    </div>
+  </div>
+</section>
 
-    <section class="section qnap-highlight">
-      <div class="container feature-grid qnap-service-grid">
-        <div class="feature-panel qnap-service-panel">
-          <span class="eyebrow">Serviços QNAP</span>
-          <h2>Seu NAS preparado para armazenar, compartilhar e proteger dados.</h2>
-          <p>O atendimento é indicado para residências, profissionais autônomos, pequenos negócios e ambientes que precisam centralizar arquivos, organizar backups e controlar acesso aos dados com mais segurança.</p>
-          <ul class="check-list">
-            <li>Instalação física, inicialização e configuração básica do equipamento.</li>
-            <li>Configuração de volumes, pools de armazenamento e pastas compartilhadas.</li>
-            <li>Criação de usuários, grupos, permissões e regras de acesso.</li>
-            <li>Configuração de backup, sincronização e rotinas de proteção de dados.</li>
-            <li>Revisão de saúde dos discos, atualizações, alertas e boas práticas de manutenção.</li>
-          </ul>
-          <a class="btn btn-primary" href="contato.html?tipo=NAS%20QNAP%20-%20instala%C3%A7%C3%A3o%20e%20configura%C3%A7%C3%A3o">Solicitar configuração QNAP</a>
-        </div>
+<section class="section section-tight">
+  <div class="container-narrow">
+    <div class="answer"><span class="answer-label">Resumo</span><p>Um NAS é um equipamento de armazenamento ligado à rede que centraliza arquivos para várias pessoas e computadores. A CFSJ TECH instala e configura NAS QNAP e organiza rotinas de backup para residências e pequenas empresas. O responsável técnico concluiu o curso Certificação Técnica QNAP (QNAP Brasil, 2025).</p></div>
+  </div>
+</section>
 
-        <figure class="image-card certificate-card" id="certificado">
-          <a href="assets/images/certificado-qnap.jpg" target="_blank" rel="noopener"><img src="assets/images/certificado-qnap.webp" alt="Certificado de conclusão do curso Certificação Técnica QNAP, emitido pela QNAP Brasil em 16/03/2025, com 12 horas, em nome de Cláudio Francisco dos Santos Júnior" width="1000" height="718" loading="lazy" decoding="async"></a>
-          <figcaption>
-            <strong>Curso Certificação Técnica QNAP concluído.</strong>
-            <span>Certificado de conclusão de curso emitido pela QNAP Brasil em 16/03/2025, com carga horária de 12 horas, em nome do responsável técnico Cláudio Francisco dos Santos Júnior. Clique na imagem para ver o documento em tamanho original.</span>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
+<section class="section section-alt" aria-labelledby="escopo">
+  <div class="container split">
+    <div class="section-head">
+      <span class="eyebrow">O que é feito</span>
+      <h2 id="escopo">Do equipamento na caixa ao uso no dia a dia</h2>
+    </div>
+    <ul class="checklist">
+      <li>Instalação física, inicialização e configuração básica do equipamento.</li>
+      <li>Volumes, pools de armazenamento e pastas compartilhadas.</li>
+      <li>Usuários, grupos, permissões e regras de acesso.</li>
+      <li>Backup, sincronização e rotinas de proteção de dados.</li>
+      <li>Revisão de saúde dos discos, atualizações e alertas.</li>
+      <li>Teste de acesso e orientação para quem vai usar.</li>
+    </ul>
+  </div>
+</section>
 
-    <section class="section section-muted">
-      <div class="container section-heading centered">
-        <span class="eyebrow">Quando solicitar</span>
-        <h2>Situações em que o serviço QNAP é indicado.</h2>
-        <p>O atendimento pode ser solicitado quando o NAS ainda precisa ser ativado, quando o armazenamento precisa ser reorganizado ou quando a operação exige revisão técnica.</p>
-      </div>
-      <div class="container card-grid four qnap-card-grid">
-        <article class="compact-card"><h3>Primeira configuração</h3><p>Ativação do NAS, rede, usuário administrador, volumes, pastas e permissões iniciais.</p></article>
-        <article class="compact-card"><h3>Backup e sincronização</h3><p>Planejamento de rotinas para reduzir risco de perda de dados em desktops, workstations ou ambientes locais.</p></article>
-        <article class="compact-card"><h3>Compartilhamento seguro</h3><p>Organização de usuários, grupos e permissões para acesso aos arquivos em rede.</p></article>
-        <article class="compact-card"><h3>Manutenção e revisão</h3><p>Verificação de discos, alertas, atualizações e serviços ativos para melhorar a confiabilidade operacional.</p></article>
-      </div>
-    </section>
+<section class="section" id="certificado" aria-labelledby="cert">
+  <div class="container split-even split">
+    <figure class="figure">
+      <a href="assets/images/certificado-qnap.jpg" target="_blank" rel="noopener"><img src="assets/images/certificado-qnap.webp" alt="Certificado de conclusão do curso Certificação Técnica QNAP, emitido pela QNAP Brasil em 16/03/2025, com 12 horas, em nome de Cláudio Francisco dos Santos Júnior" width="1000" height="718" loading="lazy" decoding="async"></a>
+      <figcaption>Clique na imagem para ver o documento em tamanho original.</figcaption>
+    </figure>
+    <div class="stack">
+      <span class="eyebrow">Formação</span>
+      <h2 id="cert">Curso Certificação Técnica QNAP concluído</h2>
+      <p>Certificado de conclusão de curso emitido pela QNAP Brasil em 16/03/2025, com carga horária de 12 horas, em nome do responsável técnico Cláudio Francisco dos Santos Júnior.</p>
+      <p>É um certificado de conclusão de curso. Não representa parceria comercial ou credenciamento da empresa pelo fabricante.</p>
+    </div>
+  </div>
+</section>
 
-    <section class="section">
-      <div class="container split-heading">
-        <div>
-          <span class="eyebrow">Fluxo de atendimento</span>
-          <h2>Configuração com etapas claras e validação final.</h2>
-        </div>
-        <p>O objetivo é entregar um NAS funcional, organizado e compreensível para quem vai utilizar o armazenamento no dia a dia.</p>
-      </div>
-      <div class="container timeline full qnap-timeline">
-        <article><span>1</span><div><h3>Levantamento</h3><p>Identificação do modelo QNAP, quantidade de discos, capacidade, objetivo de uso e cenário de rede.</p></div></article>
-        <article><span>2</span><div><h3>Configuração</h3><p>Criação de volumes, pastas, usuários, permissões e rotinas compatíveis com o uso pretendido.</p></div></article>
-        <article><span>3</span><div><h3>Proteção de dados</h3><p>Orientação de backup, sincronização, alertas e boas práticas para reduzir risco operacional.</p></div></article>
-        <article><span>4</span><div><h3>Validação</h3><p>Teste de acesso, revisão de permissões, verificação de alertas e orientação básica para operação.</p></div></article>
-      </div>
-    </section>
+<section class="section section-alt" aria-labelledby="quando">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Quando solicitar</span><h2 id="quando">Situações comuns</h2></div>
+    <div class="grid grid-4">
+      <div class="card"><h3>Primeira configuração</h3><p>Ativação, rede, usuário administrador, volumes, pastas e permissões iniciais.</p></div>
+      <div class="card"><h3>Backup e sincronização</h3><p>Rotinas para reduzir o risco de perda de dados de computadores e do próprio NAS.</p></div>
+      <div class="card"><h3>Compartilhamento organizado</h3><p>Usuários, grupos e permissões para cada pessoa acessar o que precisa.</p></div>
+      <div class="card"><h3>Revisão</h3><p>Discos, alertas, atualizações e serviços ativos de um NAS que já está em uso.</p></div>
+    </div>
+  </div>
+</section>
 
-    <section class="section section-muted">
-      <div class="container conversion-panel qnap-conversion-panel">
-        <div>
-          <span class="eyebrow">Solicitação objetiva</span>
-          <h2>Informe o modelo do NAS e o que você precisa configurar.</h2>
-          <p>Exemplo: “Tenho um QNAP com dois discos e preciso configurar backup, usuários e acesso aos arquivos pela rede local.”</p>
-        </div>
-        <a class="btn btn-primary" href="contato.html?tipo=NAS%20QNAP%20-%20instala%C3%A7%C3%A3o%20e%20configura%C3%A7%C3%A3o">Solicitar atendimento QNAP</a>
-      </div>
-    </section>
+<section class="section" aria-labelledby="relacionadas">
+  <div class="container">
+    <div class="section-head"><h2 id="relacionadas">Veja também</h2></div>
+    <div class="grid grid-3">
+      <article class="card card-link"><h3><a class="stretched" href="servidores-e-armazenamento.html">Servidores e NAS</a></h3><p>Armazenamento central para empresas e residências.</p><span class="more" aria-hidden="true">Ver solução</span></article>
+      <article class="card card-link"><h3><a class="stretched" href="backup-e-protecao-de-dados.html">Backup e proteção de dados</a></h3><p>Cópias em mais de um lugar e teste de restauração.</p><span class="more" aria-hidden="true">Ver solução</span></article>
+      <article class="card card-link"><h3><a class="stretched" href="backup-regra-3-2-1.html">Guia: regra 3-2-1</a></h3><p>Como organizar cópias que se protegem entre si.</p><span class="more" aria-hidden="true">Ler o guia</span></article>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band surface-dark">
+  <div class="container">
+    <div><h2>Informe o modelo do NAS e o que precisa configurar.</h2><p>Exemplo: "Tenho um QNAP com dois discos e preciso configurar backup, usuários e acesso pela rede."</p></div>
+    <div class="actions"><a class="btn btn-primary" href="contato.html?tipo=Servidores%20e%20NAS" data-cta="cta-solucao" data-label="qnap-final">Solicitar configuração do NAS</a></div>
+  </div>
+</section>
   </main>
 
-  <a class="floating-whatsapp" href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20atendimento%20para%20NAS%20QNAP%20ou%20backup." target="_blank" rel="noopener noreferrer" aria-label="Pedir avaliação técnica pelo WhatsApp" data-cta="whatsapp-flutuante">
-    <span>Pedir avaliação</span>
-  </a>
-
-  <footer class="site-footer">
+  <a class="whatsapp-fab" href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20atendimento%20para%20NAS%20QNAP." target="_blank" rel="noopener noreferrer" aria-label="Conversar com a CFSJ TECH no WhatsApp" data-cta="whatsapp" data-label="flutuante"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-whatsapp"></use></svg></a>
+  <footer class="site-footer surface-dark">
     <div class="container footer-grid">
-      <div>
-        <a class="brand footer-brand" href="index.html" aria-label="CFSJ TECH, página inicial">
-          <span class="brand-mark"><img src="assets/images/logo-96.webp" alt="" width="52" height="52"></span>
-          <span class="brand-text"><strong>CFSJ TECH</strong><small>PCs • Workstations • NAS e redes</small></span>
+      <div class="footer-about">
+        <a class="brand" href="index.html" aria-label="CFSJ TECH, página inicial">
+          <img src="assets/images/logo-96.webp" alt="" width="40" height="40" loading="lazy">
+          <span class="brand-name"><strong>CFSJ TECH</strong><span>Infraestrutura e suporte em TI</span></span>
         </a>
-        <p class="footer-copy">Assistência técnica em Belo Horizonte e região. Diagnóstico antes da troca de peças para PCs e workstations, configuração de NAS e backup e redes para casa e pequenas empresas.</p>
+        <p>Empresa de tecnologia de Belo Horizonte. Infraestrutura, redes, servidores, backup, segurança, computadores e suporte para empresas e residências, com diagnóstico antes da troca.</p>
       </div>
       <div>
-        <h2 class="footer-title">Navegação</h2>
-        <div class="footer-links">
-          <a href="index.html">Início</a>
-          <a href="servicos.html">Serviços</a>
-          <a href="diagnostico.html">Diagnóstico</a>
-          <a href="solucoes.html">Workstations</a>
-          <a href="qnap-nas.html">NAS e backup</a>
-          <a href="perguntas-frequentes.html">Perguntas</a>
-          <a href="sobre.html">Sobre</a>
-          <a href="contato.html">Contato</a>
-          <a href="metodologia.html">Metodologia</a>
-          <a href="produtos.html">Componentes e upgrades</a>
-          <a href="institucional.html">Institucional</a>
-          <a href="links.html">Links do Instagram</a>
-          <a href="privacidade.html">Privacidade</a>
-          <a href="termos-de-uso.html">Termos de uso</a>
-        </div>
-      </div>
-      <div>
-        <h2 class="footer-title">Atendimento</h2>
-        <ul class="footer-contact">
-          <li><span>Endereço:</span> <a href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Jo%C3%A3o%20Alexandre%20P%C3%ADres%2C%20730%2C%20Milion%C3%A1rios%2C%20Belo%20Horizonte%2C%20MG%2C%2030620-080" target="_blank" rel="noopener noreferrer" data-cta="mapa-footer">R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, 30620-080</a></li>
-          <li><span>Região:</span> Belo Horizonte e região metropolitana</li>
-          <li><span>WhatsApp:</span> <a href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica." target="_blank" rel="noopener noreferrer" data-cta="whatsapp-footer">(31) 99769-7561</a></li>
-          <li><span>Instagram:</span> <a href="https://www.instagram.com/cfsj.tech/" target="_blank" rel="noopener noreferrer me" data-cta="instagram-footer">@cfsj.tech</a></li>
+        <h2>Soluções</h2>
+        <ul>
+          <li><a href="infraestrutura-de-ti.html">Infraestrutura e cabeamento</a></li>
+          <li><a href="redes-e-conectividade.html">Redes e Wi-Fi</a></li>
+          <li><a href="servidores-e-armazenamento.html">Servidores e NAS</a></li>
+          <li><a href="backup-e-protecao-de-dados.html">Backup e proteção de dados</a></li>
+          <li><a href="seguranca-e-cftv.html">Segurança de rede e CFTV</a></li>
+          <li><a href="computadores-e-workstations.html">Computadores e workstations</a></li>
+          <li><a href="suporte-e-manutencao.html">Suporte e manutenção</a></li>
+          <li><a href="energia-e-continuidade.html">Energia e continuidade</a></li>
         </ul>
-        <a class="footer-cta" href="contato.html">Pedir avaliação técnica</a>
+      </div>
+      <div>
+        <h2>Empresa</h2>
+        <ul>
+          <li><a href="para-empresas.html">Para empresas</a></li>
+          <li><a href="para-residencias.html">Residências e profissionais</a></li>
+          <li><a href="projetos.html">Projetos e bancada</a></li>
+          <li><a href="sobre.html">Sobre a CFSJ TECH</a></li>
+          <li><a href="conhecimento.html">Central de conhecimento</a></li>
+          <li><a href="perguntas-frequentes.html">Perguntas frequentes</a></li>
+          <li><a href="privacidade.html">Política de privacidade</a></li>
+          <li><a href="termos-de-uso.html">Termos de uso</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Atendimento</h2>
+        <ul class="footer-contact">
+          <li><a href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica." target="_blank" rel="noopener noreferrer" data-cta="whatsapp" data-label="rodape">WhatsApp (31) 99769-7561</a></li>
+          <li><a href="https://www.instagram.com/cfsj.tech/" target="_blank" rel="noopener noreferrer me" data-cta="instagram" data-label="rodape">Instagram @cfsj.tech</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Jo%C3%A3o%20Alexandre%20P%C3%ADres%2C%20730%2C%20Milion%C3%A1rios%2C%20Belo%20Horizonte%2C%20MG%2C%20CEP%2030620-080" target="_blank" rel="noopener noreferrer" data-cta="mapa" data-label="rodape">R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, CEP 30620-080</a></li>
+          <li>Belo Horizonte e região metropolitana</li>
+          <li><a href="contato.html">Solicitar avaliação técnica</a></li>
+        </ul>
       </div>
     </div>
     <div class="container footer-bottom">
@@ -278,6 +319,5 @@
       <span>Responsável técnico: Cláudio Francisco dos Santos Júnior.</span>
     </div>
   </footer>
-  <script src="assets/js/site.js" defer></script>
 </body>
 </html>

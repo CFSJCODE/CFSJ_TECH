@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Contato e pedido de avaliação técnica | CFSJ TECH</title>
-  <meta name="description" content="Peça uma avaliação técnica pelo WhatsApp ou pelo Direct do @cfsj.tech. Informe equipamento, sintoma e objetivo. Atendimento em Belo Horizonte e região.">
+  <title>Solicitar avaliação técnica | CFSJ TECH</title>
+  <meta name="description" content="Peça uma avaliação técnica pelo formulário, pelo WhatsApp (31) 99769-7561 ou pelo Direct do @cfsj.tech. Atendimento em Belo Horizonte e região.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://cfsjtech.vercel.app/contato">
   <meta name="theme-color" content="#010a13">
@@ -16,22 +16,22 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="CFSJ TECH">
-  <meta property="og:title" content="Contato e pedido de avaliação técnica | CFSJ TECH">
-  <meta property="og:description" content="Peça uma avaliação técnica pelo WhatsApp ou pelo Direct do @cfsj.tech. Informe equipamento, sintoma e objetivo. Atendimento em Belo Horizonte e região.">
+  <meta property="og:title" content="Solicitar avaliação técnica | CFSJ TECH">
+  <meta property="og:description" content="Peça uma avaliação técnica pelo formulário, pelo WhatsApp (31) 99769-7561 ou pelo Direct do @cfsj.tech. Atendimento em Belo Horizonte e região.">
   <meta property="og:url" content="https://cfsjtech.vercel.app/contato">
   <meta property="og:image" content="https://cfsjtech.vercel.app/og-image.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="CFSJ TECH: suporte técnico e soluções em TI. PCs, workstations, NAS e backup e redes em Belo Horizonte e região.">
+  <meta property="og:image:alt" content="CFSJ TECH: suporte técnico e soluções em TI em Belo Horizonte e região.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/logo-192.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="alternate" type="text/plain" href="llms.txt" title="Resumo do site para modelos de linguagem">
   <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -46,7 +46,7 @@
         "url": "https://cfsjtech.vercel.app/",
         "logo": "https://cfsjtech.vercel.app/assets/images/logo-512.png",
         "image": "https://cfsjtech.vercel.app/og-image.png",
-        "description": "Assistência técnica em Belo Horizonte com diagnóstico antes da troca de peças: manutenção, upgrade e montagem de PCs e workstations, NAS e backup e redes.",
+        "description": "Empresa de tecnologia de Belo Horizonte: infraestrutura de TI, redes, servidores e NAS, backup, segurança e CFTV, computadores e suporte técnico para empresas e residências, com diagnóstico antes da troca.",
         "telephone": "+55-31-99769-7561",
         "address": {
           "@type": "PostalAddress",
@@ -66,150 +66,111 @@
             "name": "Região Metropolitana de Belo Horizonte"
           }
         ],
-        "hasMap": "https://www.google.com/maps/search/?api=1&query=R.%20Jo%C3%A3o%20Alexandre%20P%C3%ADres%2C%20730%2C%20Milion%C3%A1rios%2C%20Belo%20Horizonte%2C%20MG%2C%2030620-080",
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=R.%20Jo%C3%A3o%20Alexandre%20P%C3%ADres%2C%20730%2C%20Milion%C3%A1rios%2C%20Belo%20Horizonte%2C%20MG%2C%20CEP%2030620-080",
         "sameAs": [
           "https://www.instagram.com/cfsj.tech/"
         ],
         "founder": {
-          "@id": "https://cfsjtech.vercel.app/sobre.html#fundador"
+          "@id": "https://cfsjtech.vercel.app/sobre#fundador"
         },
+        "knowsAbout": [
+          "Infraestrutura de TI",
+          "Redes e conectividade",
+          "Servidores e armazenamento",
+          "Backup e proteção de dados",
+          "Segurança e CFTV",
+          "Computadores e workstations",
+          "Suporte e manutenção",
+          "Energia e continuidade operacional",
+          "Diagnóstico de hardware",
+          "NAS QNAP"
+        ],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
-          "name": "Serviços da CFSJ TECH",
+          "name": "Soluções da CFSJ TECH",
           "itemListElement": [
             {
-              "@type": "OfferCatalog",
-              "name": "PCs e workstations",
-              "itemListElement": [
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Diagnóstico de hardware",
-                    "url": "https://cfsjtech.vercel.app/diagnostico",
-                    "provider": {
-                      "@id": "https://cfsjtech.vercel.app/#empresa"
-                    }
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Manutenção preventiva e corretiva",
-                    "url": "https://cfsjtech.vercel.app/servicos#manutencao",
-                    "provider": {
-                      "@id": "https://cfsjtech.vercel.app/#empresa"
-                    }
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Upgrade de computadores",
-                    "url": "https://cfsjtech.vercel.app/servicos#upgrade",
-                    "provider": {
-                      "@id": "https://cfsjtech.vercel.app/#empresa"
-                    }
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Montagem de desktops",
-                    "url": "https://cfsjtech.vercel.app/servicos#montagem",
-                    "provider": {
-                      "@id": "https://cfsjtech.vercel.app/#empresa"
-                    }
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Manutenção e upgrade de workstations",
-                    "url": "https://cfsjtech.vercel.app/solucoes",
-                    "provider": {
-                      "@id": "https://cfsjtech.vercel.app/#empresa"
-                    }
-                  }
-                }
-              ]
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Infraestrutura e cabeamento",
+                "url": "https://cfsjtech.vercel.app/infraestrutura-de-ti"
+              }
             },
             {
-              "@type": "OfferCatalog",
-              "name": "NAS e backup",
-              "itemListElement": [
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Instalação e configuração de NAS QNAP",
-                    "url": "https://cfsjtech.vercel.app/qnap-nas",
-                    "provider": {
-                      "@id": "https://cfsjtech.vercel.app/#empresa"
-                    }
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Rotinas de backup e sincronização",
-                    "url": "https://cfsjtech.vercel.app/qnap-nas",
-                    "provider": {
-                      "@id": "https://cfsjtech.vercel.app/#empresa"
-                    }
-                  }
-                }
-              ]
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Redes e Wi-Fi",
+                "url": "https://cfsjtech.vercel.app/redes-e-conectividade"
+              }
             },
             {
-              "@type": "OfferCatalog",
-              "name": "Redes",
-              "itemListElement": [
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Avaliação e organização de rede e Wi-Fi",
-                    "url": "https://cfsjtech.vercel.app/servicos#redes",
-                    "provider": {
-                      "@id": "https://cfsjtech.vercel.app/#empresa"
-                    }
-                  }
-                }
-              ]
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Servidores e NAS",
+                "url": "https://cfsjtech.vercel.app/servidores-e-armazenamento"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Backup e proteção de dados",
+                "url": "https://cfsjtech.vercel.app/backup-e-protecao-de-dados"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Segurança de rede e CFTV",
+                "url": "https://cfsjtech.vercel.app/seguranca-e-cftv"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Computadores e workstations",
+                "url": "https://cfsjtech.vercel.app/computadores-e-workstations"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Suporte e manutenção",
+                "url": "https://cfsjtech.vercel.app/suporte-e-manutencao"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Energia e continuidade",
+                "url": "https://cfsjtech.vercel.app/energia-e-continuidade"
+              }
             }
           ]
         },
-        "knowsAbout": [
-          "Diagnóstico de hardware",
-          "Manutenção de computadores",
-          "Upgrade de computadores",
-          "Montagem de desktops",
-          "Workstations",
-          "NAS QNAP",
-          "Backup de dados",
-          "Redes Wi-Fi"
-        ],
         "contactPoint": [
           {
             "@type": "ContactPoint",
             "contactType": "customer service",
             "telephone": "+55-31-99769-7561",
             "url": "https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica.",
-            "availableLanguage": "pt-BR"
+            "availableLanguage": "pt-BR",
+            "areaServed": "BR-MG"
           }
         ]
       },
       {
         "@type": "Person",
-        "@id": "https://cfsjtech.vercel.app/sobre.html#fundador",
+        "@id": "https://cfsjtech.vercel.app/sobre#fundador",
         "name": "Cláudio Francisco dos Santos Júnior",
-        "jobTitle": "Técnico responsável",
+        "jobTitle": "Responsável técnico",
         "worksFor": {
           "@id": "https://cfsjtech.vercel.app/#empresa"
         },
@@ -246,8 +207,8 @@
         "@type": "ContactPage",
         "@id": "https://cfsjtech.vercel.app/contato#pagina",
         "url": "https://cfsjtech.vercel.app/contato",
-        "name": "Contato e pedido de avaliação técnica | CFSJ TECH",
-        "description": "Peça uma avaliação técnica pelo WhatsApp ou pelo Direct do @cfsj.tech. Informe equipamento, sintoma e objetivo. Atendimento em Belo Horizonte e região.",
+        "name": "Solicitar avaliação técnica | CFSJ TECH",
+        "description": "Peça uma avaliação técnica pelo formulário, pelo WhatsApp (31) 99769-7561 ou pelo Direct do @cfsj.tech. Atendimento em Belo Horizonte e região.",
         "inLanguage": "pt-BR",
         "isPartOf": {
           "@id": "https://cfsjtech.vercel.app/#site"
@@ -266,96 +227,180 @@
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-  <header class="site-header" data-header>
+  <header class="site-header surface-dark" data-header>
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="CFSJ TECH, página inicial">
-          <span class="brand-mark"><img src="assets/images/logo-96.webp" alt="" width="52" height="52"></span>
-          <span class="brand-text"><strong>CFSJ TECH</strong><small>PCs • Workstations • NAS e redes</small></span>
-        </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" data-nav-toggle>
-        <span></span><span></span><span></span>
-        <span class="sr-only">Abrir menu</span>
-      </button>
-      <nav class="primary-nav" id="primary-navigation" data-nav aria-label="Navegação principal">
-        <a class="nav-link" href="index.html">Início</a>
-        <a class="nav-link" href="servicos.html">Serviços</a>
-        <a class="nav-link" href="diagnostico.html">Diagnóstico</a>
-        <a class="nav-link" href="solucoes.html">Workstations</a>
-        <a class="nav-link" href="qnap-nas.html">NAS e backup</a>
-        <a class="nav-link" href="perguntas-frequentes.html">Perguntas</a>
-        <a class="nav-link" href="sobre.html">Sobre</a>
-        <a class="nav-link is-active" aria-current="page" href="contato.html">Contato</a>
+        <img src="assets/images/logo-96.webp" alt="" width="40" height="40">
+        <span class="brand-name"><strong>CFSJ TECH</strong><span>Infraestrutura e suporte em TI</span></span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu-principal" data-menu-button><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-menu"></use></svg><span>Menu</span></button>
+      <nav class="nav" id="menu-principal" aria-label="Navegação principal" data-nav>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <button class="nav-toggle-sub" type="button" aria-expanded="false" aria-controls="sub-solucoes" data-submenu-button>Soluções <svg class="icon chev" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chevron"></use></svg></button>
+            <ul class="submenu" id="sub-solucoes" data-submenu>
+            <li><a href="infraestrutura-de-ti.html" data-cta="menu-solucao" data-label="infraestrutura-de-ti"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-rack"></use></svg><strong>Infraestrutura e cabeamento</strong><span>Racks, cabeamento e organização</span></a></li>
+            <li><a href="redes-e-conectividade.html" data-cta="menu-solucao" data-label="redes-e-conectividade"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-wifi"></use></svg><strong>Redes e Wi-Fi</strong><span>Wi-Fi, roteadores, switches e cobertura</span></a></li>
+            <li><a href="servidores-e-armazenamento.html" data-cta="menu-solucao" data-label="servidores-e-armazenamento"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-server"></use></svg><strong>Servidores e NAS</strong><span>Arquivos centralizados e compartilhados</span></a></li>
+            <li><a href="backup-e-protecao-de-dados.html" data-cta="menu-solucao" data-label="backup-e-protecao-de-dados"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-backup"></use></svg><strong>Backup e proteção de dados</strong><span>Cópias, rotinas e recuperação</span></a></li>
+            <li><a href="seguranca-e-cftv.html" data-cta="menu-solucao" data-label="seguranca-e-cftv"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-shield"></use></svg><strong>Segurança de rede e CFTV</strong><span>Acessos, segmentação e câmeras IP</span></a></li>
+            <li><a href="computadores-e-workstations.html" data-cta="menu-solucao" data-label="computadores-e-workstations"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-desktop"></use></svg><strong>Computadores e workstations</strong><span>Montagem, upgrade e diagnóstico</span></a></li>
+            <li><a href="suporte-e-manutencao.html" data-cta="menu-solucao" data-label="suporte-e-manutencao"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-wrench"></use></svg><strong>Suporte e manutenção</strong><span>Preventiva, corretiva e limpeza</span></a></li>
+            <li><a href="energia-e-continuidade.html" data-cta="menu-solucao" data-label="energia-e-continuidade"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-power"></use></svg><strong>Energia e continuidade</strong><span>Nobreaks e desligamento controlado</span></a></li>
+            <li><a class="submenu-all" href="solucoes.html">Ver todas as soluções</a></li>
+            </ul>
+          </li>
+          <li><a class="nav-link" href="para-empresas.html">Empresas</a></li>
+          <li><a class="nav-link" href="para-residencias.html">Residências</a></li>
+          <li><a class="nav-link" href="projetos.html">Projetos</a></li>
+          <li class="nav-item">
+            <button class="nav-toggle-sub" type="button" aria-expanded="false" aria-controls="sub-conhecimento" data-submenu-button>Conhecimento <svg class="icon chev" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chevron"></use></svg></button>
+            <ul class="submenu submenu-sm" id="sub-conhecimento" data-submenu>
+            <li><a href="conhecimento.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-book"></use></svg><strong>Artigos e guias</strong><span>Explicações sem jargão</span></a></li>
+            <li><a href="diagnostico.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-pulse"></use></svg><strong>Diagnóstico guiado</strong><span>Comece pelo sintoma</span></a></li>
+            <li><a href="perguntas-frequentes.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chat"></use></svg><strong>Perguntas frequentes</strong><span>Atendimento, orçamento e escopo</span></a></li>
+            </ul>
+          </li>
+          <li><a class="nav-link" href="sobre.html">Sobre</a></li>
+          <li><a class="nav-link" aria-current="page" href="contato.html">Contato</a></li>
+        </ul>
+        <div class="nav-mobile-cta">
+          <a class="btn btn-primary" href="contato.html" data-cta="cta-menu-mobile">Solicitar avaliação técnica</a>
+          <a class="btn btn-secondary" href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica." target="_blank" rel="noopener noreferrer" data-cta="whatsapp" data-label="menu-mobile"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-whatsapp"></use></svg> WhatsApp (31) 99769-7561</a>
+        </div>
       </nav>
-      <a class="header-cta" href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica." target="_blank" rel="noopener noreferrer" data-cta="whatsapp-header">WhatsApp</a>
+      <a class="btn btn-primary header-cta" href="contato.html" data-cta="cta-header">Solicitar avaliação</a>
     </div>
   </header>
 
   <main id="conteudo">
     <nav class="breadcrumbs" aria-label="Trilha de navegação"><div class="container"><ol><li><a href="index.html">Início</a></li><li aria-current="page">Contato</li></ol></div></nav>
+<section class="page-header surface-dark">
+  <div class="container">
+    <span class="eyebrow">Contato</span>
+    <h1>Solicitar avaliação técnica</h1>
+    <p class="lead">Conte o que precisa ser resolvido. A CFSJ TECH responde pelo contato que você informar e combina a avaliação. O orçamento vem antes de qualquer serviço.</p>
+  </div>
+</section>
 
-<section class="page-hero"><div class="container narrow"><span class="eyebrow">Contato</span><h1>Peça uma avaliação técnica.</h1><p>Informe o equipamento, o sintoma ou o objetivo. O WhatsApp é o canal principal de atendimento.</p></div></section>
-<section class="section"><div class="container contact-channels">
-  <article class="contact-channel"><h2 class="h3">WhatsApp</h2><p>Canal principal. Abre uma conversa com a mensagem inicial pronta.</p><a href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica." target="_blank" rel="noopener noreferrer" data-cta="whatsapp-contato">(31) 99769-7561</a></article>
-  <article class="contact-channel"><h2 class="h3">Instagram</h2><p>Também é possível mandar uma mensagem pelo Direct do perfil.</p><a href="https://ig.me/m/cfsj.tech" target="_blank" rel="noopener noreferrer" data-cta="direct-contato">Enviar Direct para @cfsj.tech</a></article>
-  <article class="contact-channel"><h2 class="h3">Endereço</h2><address>R. João Alexandre Píres, 730<br>Milionários, Belo Horizonte, MG<br>CEP 30620-080</address><a href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Jo%C3%A3o%20Alexandre%20P%C3%ADres%2C%20730%2C%20Milion%C3%A1rios%2C%20Belo%20Horizonte%2C%20MG%2C%2030620-080" target="_blank" rel="noopener noreferrer" data-cta="mapa-contato">Abrir no mapa</a></article>
-</div></section>
-<section class="section section-muted"><div class="container contact-grid"><form class="contact-form" data-contact-form aria-describedby="form-nota">
-  <h2>Monte sua mensagem</h2>
-  <label for="f-nome">Nome<input id="f-nome" type="text" name="nome" autocomplete="name" maxlength="80" placeholder="Seu nome" required></label>
-  <label for="f-contato">WhatsApp ou e-mail para retorno<input id="f-contato" type="text" name="contato" autocomplete="tel" maxlength="120" placeholder="Ex.: (31) 9xxxx-xxxx ou seu@email.com" required></label>
-  <label for="f-tipo">Tipo de atendimento<select id="f-tipo" name="tipo" required><option value="">Selecione</option><option>Montagem de desktop</option><option>Upgrade de desktop</option><option>Manutenção preventiva</option><option>Manutenção corretiva</option><option>Diagnóstico avançado de hardware</option><option>Workstation HP Z230 ou similar</option><option>NAS QNAP - instalação e configuração</option><option>Backup de arquivos</option><option>Rede e Wi-Fi</option><option>Orientação antes de comprar peças</option></select></label>
-  <label for="f-equip">Equipamento<input id="f-equip" type="text" name="equipamento" placeholder="Ex.: desktop Ryzen 5, HP Z230, NAS QNAP de 2 discos, roteador..." maxlength="160"></label>
-  <label for="f-msg">Sintoma ou objetivo<textarea id="f-msg" name="mensagem" rows="6" maxlength="2000" placeholder="Ex.: liga mas não dá vídeo; reinicia sob carga; Wi-Fi não chega no quarto; quero configurar backup..." required></textarea></label>
-  <label for="f-urg">Urgência<select id="f-urg" name="urgencia"><option>Sem urgência definida</option><option>Preciso resolver o quanto antes</option><option>Uso para trabalho ou estudo</option><option>Quero apenas orientação</option></select></label>
-  <div class="form-honeypot" aria-hidden="true"><label for="f-site">Não preencha este campo<input id="f-site" type="text" name="site" tabindex="-1" autocomplete="off"></label></div>
-  <div class="form-actions"><button class="btn btn-primary" type="submit" data-submit>Enviar pedido</button><button class="btn btn-secondary" type="button" data-whatsapp-send>Prefiro enviar pelo WhatsApp</button></div>
-  <p class="form-status" role="status" aria-live="polite" data-form-status></p>
-  <p class="form-note" id="form-nota">"Enviar pedido" manda os dados por e-mail para a CFSJ TECH, que responde pelo contato informado. "Prefiro enviar pelo WhatsApp" abre a conversa com a mensagem pronta. Veja a <a class="text-link" href="privacidade.html">política de privacidade</a>.</p>
-</form><aside class="contact-panel"><h2>Informações que aceleram o atendimento</h2><ul class="check-list"><li>Modelo do equipamento.</li><li>Processador, memória RAM, SSD ou HD, placa de vídeo e fonte, se souber.</li><li>Sintoma principal e quando ocorre.</li><li>Peças trocadas recentemente ou manutenção anterior.</li><li>Fotos ou vídeos do erro, se possível.</li></ul><div class="contact-box"><strong>Proteja seus dados</strong><span>Avise se há arquivos importantes no equipamento antes de qualquer intervenção em armazenamento.</span></div></aside></div></section>
+<section class="section">
+  <div class="container split split-form">
+    <form class="form" data-contact-form novalidate aria-labelledby="form-titulo" aria-describedby="form-nota">
+      <h2 id="form-titulo" class="h3">Seu pedido</h2>
+      <fieldset class="field choice-group" data-field="perfil">
+        <legend>Você é</legend>
+        <label class="choice"><input type="radio" name="perfil" value="Empresa" required><span>Empresa</span></label>
+        <label class="choice"><input type="radio" name="perfil" value="Residência"><span>Residência</span></label>
+        <label class="choice"><input type="radio" name="perfil" value="Profissional"><span>Profissional</span></label>
+        <p class="field-error" id="erro-perfil" data-error-for="perfil"></p>
+      </fieldset>
+      <div class="field">
+        <label for="f-nome">Nome</label>
+        <input id="f-nome" type="text" name="nome" autocomplete="name" maxlength="80" required aria-describedby="erro-nome">
+        <p class="field-error" id="erro-nome" data-error-for="nome"></p>
+      </div>
+      <div class="field">
+        <label for="f-contato">WhatsApp ou e-mail para retorno</label>
+        <input id="f-contato" type="text" name="contato" autocomplete="tel" maxlength="120" required aria-describedby="dica-contato erro-contato">
+        <p class="hint" id="dica-contato">Ex.: (31) 9xxxx-xxxx ou seu@email.com</p>
+        <p class="field-error" id="erro-contato" data-error-for="contato"></p>
+      </div>
+      <div class="field">
+        <label for="f-tipo">Assunto</label>
+        <select id="f-tipo" name="tipo" required aria-describedby="erro-tipo">
+          <option value="">Selecione</option>
+          <option>Infraestrutura e cabeamento</option>
+          <option>Redes e Wi-Fi</option>
+          <option>Servidores e NAS</option>
+          <option>Backup e proteção de dados</option>
+          <option>Segurança de rede e CFTV</option>
+          <option>Computadores e workstations</option>
+          <option>Suporte e manutenção</option>
+          <option>Energia e nobreak</option>
+          <option>Ainda não sei</option>
+        </select>
+        <p class="field-error" id="erro-tipo" data-error-for="tipo"></p>
+      </div>
+      <div class="field">
+        <label for="f-msg">O que está acontecendo ou o que você precisa</label>
+        <textarea id="f-msg" name="mensagem" rows="5" maxlength="2000" required aria-describedby="dica-msg erro-msg"></textarea>
+        <p class="hint" id="dica-msg">Equipamento, sintoma e desde quando. Para empresas, também o tamanho da equipe.</p>
+        <p class="field-error" id="erro-msg" data-error-for="mensagem"></p>
+      </div>
+      <div class="form-honeypot" aria-hidden="true"><label for="f-site">Não preencha este campo</label><input id="f-site" type="text" name="site" tabindex="-1" autocomplete="off"></div>
+      <div class="actions">
+        <button class="btn btn-primary" type="submit" data-submit>Enviar pedido</button>
+        <button class="btn btn-secondary" type="button" data-whatsapp-send>Prefiro enviar pelo WhatsApp</button>
+      </div>
+      <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+      <p class="form-note" id="form-nota">"Enviar pedido" manda os dados por e-mail para a CFSJ TECH. "Prefiro enviar pelo WhatsApp" abre a conversa com a mensagem pronta. Os dados são usados só para responder ao seu pedido. Veja a <a href="privacidade.html">política de privacidade</a>.</p>
+    </form>
 
+    <div class="stack-lg">
+      <div class="channel">
+        <h2>WhatsApp</h2>
+        <p>Canal principal de atendimento.</p>
+        <a href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica." target="_blank" rel="noopener noreferrer" data-cta="whatsapp" data-label="contato">(31) 99769-7561</a>
+      </div>
+      <div class="channel">
+        <h2>Instagram</h2>
+        <p>Mensagem pelo Direct do perfil.</p>
+        <a href="https://ig.me/m/cfsj.tech" target="_blank" rel="noopener noreferrer" data-cta="instagram" data-label="direct-contato">Enviar Direct para @cfsj.tech</a>
+      </div>
+      <div class="channel">
+        <h2>Endereço</h2>
+        <address>R. João Alexandre Píres, 730<br>Milionários, Belo Horizonte, MG<br>CEP 30620-080</address>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Jo%C3%A3o%20Alexandre%20P%C3%ADres%2C%20730%2C%20Milion%C3%A1rios%2C%20Belo%20Horizonte%2C%20MG%2C%20CEP%2030620-080" target="_blank" rel="noopener noreferrer" data-cta="mapa" data-label="contato">Abrir no mapa</a>
+      </div>
+      <div class="note"><strong>O que acontece depois</strong>A CFSJ TECH responde pelo contato informado, tira dúvidas e combina a avaliação técnica. A proposta com o orçamento vem antes de qualquer execução.</div>
+    </div>
+  </div>
+</section>
   </main>
-
-  <a class="floating-whatsapp" href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica." target="_blank" rel="noopener noreferrer" aria-label="Pedir avaliação técnica pelo WhatsApp" data-cta="whatsapp-flutuante">
-    <span>Pedir avaliação</span>
-  </a>
-
-  <footer class="site-footer">
+  <footer class="site-footer surface-dark">
     <div class="container footer-grid">
-      <div>
-        <a class="brand footer-brand" href="index.html" aria-label="CFSJ TECH, página inicial">
-          <span class="brand-mark"><img src="assets/images/logo-96.webp" alt="" width="52" height="52"></span>
-          <span class="brand-text"><strong>CFSJ TECH</strong><small>PCs • Workstations • NAS e redes</small></span>
+      <div class="footer-about">
+        <a class="brand" href="index.html" aria-label="CFSJ TECH, página inicial">
+          <img src="assets/images/logo-96.webp" alt="" width="40" height="40" loading="lazy">
+          <span class="brand-name"><strong>CFSJ TECH</strong><span>Infraestrutura e suporte em TI</span></span>
         </a>
-        <p class="footer-copy">Assistência técnica em Belo Horizonte e região. Diagnóstico antes da troca de peças para PCs e workstations, configuração de NAS e backup e redes para casa e pequenas empresas.</p>
+        <p>Empresa de tecnologia de Belo Horizonte. Infraestrutura, redes, servidores, backup, segurança, computadores e suporte para empresas e residências, com diagnóstico antes da troca.</p>
       </div>
       <div>
-        <h2 class="footer-title">Navegação</h2>
-        <div class="footer-links">
-          <a href="index.html">Início</a>
-          <a href="servicos.html">Serviços</a>
-          <a href="diagnostico.html">Diagnóstico</a>
-          <a href="solucoes.html">Workstations</a>
-          <a href="qnap-nas.html">NAS e backup</a>
-          <a href="perguntas-frequentes.html">Perguntas</a>
-          <a href="sobre.html">Sobre</a>
-          <a href="contato.html">Contato</a>
-          <a href="metodologia.html">Metodologia</a>
-          <a href="produtos.html">Componentes e upgrades</a>
-          <a href="institucional.html">Institucional</a>
-          <a href="links.html">Links do Instagram</a>
-          <a href="privacidade.html">Privacidade</a>
-          <a href="termos-de-uso.html">Termos de uso</a>
-        </div>
-      </div>
-      <div>
-        <h2 class="footer-title">Atendimento</h2>
-        <ul class="footer-contact">
-          <li><span>Endereço:</span> <a href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Jo%C3%A3o%20Alexandre%20P%C3%ADres%2C%20730%2C%20Milion%C3%A1rios%2C%20Belo%20Horizonte%2C%20MG%2C%2030620-080" target="_blank" rel="noopener noreferrer" data-cta="mapa-footer">R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, 30620-080</a></li>
-          <li><span>Região:</span> Belo Horizonte e região metropolitana</li>
-          <li><span>WhatsApp:</span> <a href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica." target="_blank" rel="noopener noreferrer" data-cta="whatsapp-footer">(31) 99769-7561</a></li>
-          <li><span>Instagram:</span> <a href="https://www.instagram.com/cfsj.tech/" target="_blank" rel="noopener noreferrer me" data-cta="instagram-footer">@cfsj.tech</a></li>
+        <h2>Soluções</h2>
+        <ul>
+          <li><a href="infraestrutura-de-ti.html">Infraestrutura e cabeamento</a></li>
+          <li><a href="redes-e-conectividade.html">Redes e Wi-Fi</a></li>
+          <li><a href="servidores-e-armazenamento.html">Servidores e NAS</a></li>
+          <li><a href="backup-e-protecao-de-dados.html">Backup e proteção de dados</a></li>
+          <li><a href="seguranca-e-cftv.html">Segurança de rede e CFTV</a></li>
+          <li><a href="computadores-e-workstations.html">Computadores e workstations</a></li>
+          <li><a href="suporte-e-manutencao.html">Suporte e manutenção</a></li>
+          <li><a href="energia-e-continuidade.html">Energia e continuidade</a></li>
         </ul>
-        <a class="footer-cta" href="contato.html">Pedir avaliação técnica</a>
+      </div>
+      <div>
+        <h2>Empresa</h2>
+        <ul>
+          <li><a href="para-empresas.html">Para empresas</a></li>
+          <li><a href="para-residencias.html">Residências e profissionais</a></li>
+          <li><a href="projetos.html">Projetos e bancada</a></li>
+          <li><a href="sobre.html">Sobre a CFSJ TECH</a></li>
+          <li><a href="conhecimento.html">Central de conhecimento</a></li>
+          <li><a href="perguntas-frequentes.html">Perguntas frequentes</a></li>
+          <li><a href="privacidade.html">Política de privacidade</a></li>
+          <li><a href="termos-de-uso.html">Termos de uso</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Atendimento</h2>
+        <ul class="footer-contact">
+          <li><a href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica." target="_blank" rel="noopener noreferrer" data-cta="whatsapp" data-label="rodape">WhatsApp (31) 99769-7561</a></li>
+          <li><a href="https://www.instagram.com/cfsj.tech/" target="_blank" rel="noopener noreferrer me" data-cta="instagram" data-label="rodape">Instagram @cfsj.tech</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Jo%C3%A3o%20Alexandre%20P%C3%ADres%2C%20730%2C%20Milion%C3%A1rios%2C%20Belo%20Horizonte%2C%20MG%2C%20CEP%2030620-080" target="_blank" rel="noopener noreferrer" data-cta="mapa" data-label="rodape">R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, CEP 30620-080</a></li>
+          <li>Belo Horizonte e região metropolitana</li>
+          <li><a href="contato.html">Solicitar avaliação técnica</a></li>
+        </ul>
       </div>
     </div>
     <div class="container footer-bottom">
@@ -363,6 +408,5 @@
       <span>Responsável técnico: Cláudio Francisco dos Santos Júnior.</span>
     </div>
   </footer>
-  <script src="assets/js/site.js" defer></script>
 </body>
 </html>

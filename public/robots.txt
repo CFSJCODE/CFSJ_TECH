@@ -3,6 +3,6 @@ User-agent: *
 Allow: /
 
 # Buscadores e assistentes de IA podem ler o conteúdo público.
-# Resumo para modelos de linguagem: https://cfsjtech.vercel.app/llms.txt
+# Resumo experimental para modelos de linguagem: https://cfsjtech.vercel.app/llms.txt
 
 Sitemap: https://cfsjtech.vercel.app/sitemap.xml

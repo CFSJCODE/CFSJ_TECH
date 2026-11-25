@@ -6,29 +6,44 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://cfsjtech.vercel.app/servicos</loc>
+    <loc>https://cfsjtech.vercel.app/solucoes</loc>
     <lastmod>2026-11-25</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/para-empresas</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/para-residencias</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/projetos</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/conhecimento</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cfsjtech.vercel.app/diagnostico</loc>
     <lastmod>2026-11-25</lastmod>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://cfsjtech.vercel.app/solucoes</loc>
+    <loc>https://cfsjtech.vercel.app/perguntas-frequentes</loc>
     <lastmod>2026-11-25</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cfsjtech.vercel.app/qnap-nas</loc>
     <lastmod>2026-11-25</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cfsjtech.vercel.app/perguntas-frequentes</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cfsjtech.vercel.app/sobre</loc>
@@ -41,27 +56,72 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cfsjtech.vercel.app/metodologia</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://cfsjtech.vercel.app/institucional</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://cfsjtech.vercel.app/produtos</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://cfsjtech.vercel.app/privacidade</loc>
     <lastmod>2026-11-25</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cfsjtech.vercel.app/termos-de-uso</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/infraestrutura-de-ti</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/redes-e-conectividade</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/servidores-e-armazenamento</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/backup-e-protecao-de-dados</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/seguranca-e-cftv</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/computadores-e-workstations</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/suporte-e-manutencao</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/energia-e-continuidade</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/pc-liga-mas-nao-da-video</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/hd-ou-ssd</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/backup-regra-3-2-1</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/wifi-sinal-cheio-internet-lenta</loc>
     <lastmod>2026-11-25</lastmod>
     <priority>0.6</priority>
   </url>

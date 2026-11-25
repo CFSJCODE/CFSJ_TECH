@@ -1,722 +1,2528 @@
 # CFSJ TECH — conteúdo completo do site
 
 > Versão em texto das páginas públicas de https://cfsjtech.vercel.app/. Gerado por scripts/build_site.py em 2026-11-25.
-> Diagnóstico definitivo depende da avaliação do equipamento. Não há preços, prazos ou avaliações publicados.
+> Proposta experimental (llms-full.txt). Não há preços, prazos, avaliações ou clientes publicados.
 
 ---
 
 Fonte: https://cfsjtech.vercel.app/
 
-Suporte técnico e soluções em TI · Belo Horizonte
+Infraestrutura de TI e suporte técnico · Belo Horizonte
 
-# Computador, dados e rede funcionando, com diagnóstico antes da troca.
+# Infraestrutura de TI para manter sua operação funcionando.
 
-A CFSJ TECH cuida de PCs e workstations, configura NAS e rotinas de backup e organiza redes e Wi-Fi para residências e pequenas empresas em Belo Horizonte e região. Você descreve o problema, a gente investiga a causa e só depois indica o que fazer.
+Redes, servidores, backup, segurança, computadores e suporte para pequenas e médias empresas, profissionais e residências em Belo Horizonte e região. Começamos pelo diagnóstico: primeiro a causa, depois a solução.
 
-Pedir avaliação no WhatsApp
-Identificar meu problema
+Solicitar avaliação técnica
+Conhecer as soluções
 
-PCs e workstations
-Manutenção, upgrade e montagem
+- Belo Horizonte e região
 
-NAS e backup
-Arquivos organizados e protegidos
+- Avaliação antes da proposta
 
-Redes e Wi-Fi
-Casa e pequeno escritório
+- Escopo claro: direto ou com parceiro habilitado
 
-O equipamento é analisado antes de qualquer troca de peça.Menos tentativa e erro, orçamento preservado e foco na causa provável.
+Bancada: componentes conferidos antes da montagem.
 
-## O que a CFSJ TECH faz?
+## Para quem é o atendimento
 
-A CFSJ TECH é uma assistência técnica de Belo Horizonte que faz manutenção, limpeza, upgrade e montagem de PCs e workstations, diagnóstico de hardware, configuração de NAS QNAP e de rotinas de backup e organização de redes e Wi-Fi. O atendimento começa pela avaliação do conjunto: primeiro a causa, depois a correção.
+### Para empresas
 
-Escolha pelo problema
-## O caminho mais rápido é começar pelo sintoma.
+Rede, servidores, backup, segurança e manutenção para a operação não parar.
+Soluções empresariais
 
-Escolha a situação mais parecida com a sua. Cada uma leva a uma orientação e a um pedido de atendimento.
+### Para residências
 
-01
-### Computador liga, mas não dá vídeo
+Computador lento, Wi-Fi fraco ou arquivos sem cópia. Comece pelo sintoma.
+Atendimento residencial
 
-Pode envolver memória, placa de vídeo, fonte, placa-mãe, processador, cabo, monitor ou mau contato.Ver orientação
+### Para profissionais
 
-02
-### Aquecendo, travando ou desligando
+Workstations, armazenamento e conectividade adequados à sua carga de trabalho.
+Desempenho e armazenamento
 
-Pode pedir limpeza, troca de pasta térmica, revisão de coolers, fluxo de ar e testes sob carga.Ver orientação
+## Quem é a CFSJ TECH?
 
-03
-### Wi-Fi fraco ou arquivos sem backup
+A CFSJ TECH é uma empresa de tecnologia de Belo Horizonte que atende empresas, profissionais e residências com infraestrutura de TI, redes e Wi-Fi, servidores e NAS, backup, segurança de rede e CFTV, computadores e workstations, suporte e manutenção e energia. Todo atendimento começa por uma avaliação técnica, e o que depende de profissional legalmente habilitado é feito com parceiros e informado antes da proposta.
 
-Cobertura ruim, rede desorganizada ou dados importantes guardados em um lugar só.Ver orientação
+Soluções
 
-Serviços em três frentes
+## Organizadas pela sua necessidade
 
-## Do computador à rede, com o mesmo método.
+Você não precisa saber o nome técnico do serviço. Escolha o que precisa resolver.
 
-Você não precisa saber o nome técnico do defeito. Descreva o que acontece e receba o direcionamento para o serviço certo.
+### Infraestrutura e cabeamento
 
-### PCs e workstations
-
-Manutenção preventiva e corretiva, limpeza técnica, pasta térmica, upgrade de SSD e RAM, montagem e diagnóstico com multímetro e osciloscópio.Ver serviços de PC
-
-### NAS e backup
-
-Instalação e configuração de NAS QNAP: volumes, pastas, usuários, permissões, backup, sincronização e alertas.Ver NAS e backup
+Racks e cabeamento organizados e documentados, para manter e expandir sem improviso.Ver solução
 
 ### Redes e Wi-Fi
 
-Avaliação da cobertura Wi-Fi e organização da rede e do cabeamento em casas e pequenos escritórios.Ver redes e Wi-Fi
+Wi-Fi onde as pessoas trabalham, rede de visitantes separada e menos quedas.Ver solução
 
-Atendimento orientado a decisão.Antes de aprovar, você entende o provável problema, o risco e o caminho recomendado.
+### Servidores e NAS
 
-Como trabalhamos
-## Primeiro a causa. Depois a correção.
+Arquivos centralizados em servidor ou NAS, com acesso controlado por função.Ver solução
 
-- Sintoma: o que você observa no equipamento.
-- Hipótese: as causas possíveis, sem tratar suposição como certeza.
-- Teste: como cada hipótese é verificada.
-- Diagnóstico: a conclusão baseada em evidência.
-- Correção: o serviço, só depois da sua aprovação.Conhecer a metodologia
+### Backup e proteção de dados
 
-Por que confiar
+Cópias em mais de um lugar e teste de restauração, para recuperar quando precisar.Ver solução
 
-## Informações que você pode conferir.
+### Segurança de rede e CFTV
 
-### Responsável identificado
+Senhas, segmentação e acesso remoto revisados; câmeras IP configuradas e testadas.Ver solução
 
-O atendimento é conduzido por Cláudio Francisco dos Santos Júnior, responsável técnico da CFSJ TECH.Sobre a empresa
+### Computadores e workstations
 
-### Curso QNAP concluído
+Montagem, upgrade e diagnóstico de desktops, notebooks e workstations.Ver solução
 
-Certificado de conclusão do curso Certificação Técnica QNAP, emitido pela QNAP Brasil em 2025. O documento está publicado no site.Ver o certificado
+### Suporte e manutenção
 
-### Conteúdo técnico aberto
+Manutenção preventiva para reduzir falhas e corretiva com diagnóstico da causa.Ver solução
 
-No Instagram @cfsj.tech há dicas, bastidores de bancada e explicações sobre diagnóstico, upgrade e redes.Abrir o Instagram
+### Energia e continuidade
 
-Perguntas rápidas
-## Dúvidas comuns antes de chamar.
+Nobreak dimensionado e desligamento controlado de servidores e NAS.Ver solução
 
-### Vocês trocam peças sem testar antes?
+Problemas que resolvemos
 
-Não. O atendimento começa pela avaliação do conjunto. A troca só é indicada quando os testes apontam a causa e só é feita depois da sua aprovação.
+## Reconhece alguma destas situações?
+
+Cada uma tem causas possíveis diferentes. A avaliação técnica separa o sintoma da causa antes de qualquer gasto.
+
+Identificar meu problema
+
+- Internet instávelQuedas, lentidão e Wi-Fi que não chega.
+
+- Computadores lentosGargalo de armazenamento, memória ou temperatura.
+
+- Falhas recorrentesO problema volta depois do conserto.
+
+- Infraestrutura desorganizadaCabos, rack e equipamentos sem registro.
+
+- Arquivos sem proteçãoUma única cópia, em um único lugar.
+
+- Interrupções por energiaQuedas que desligam tudo de uma vez.
+
+- Equipamento inadequado à cargaEdição, projetos e sistemas pesados.
+
+- Nenhuma manutenção preventivaRisco que se acumula sem ninguém acompanhar.
+
+Método de atendimento
+
+## Um processo claro, do primeiro contato à validação
+
+-
+### Entendimento da necessidade
+
+Você conta o que acontece, onde e desde quando. Para empresas, também o que depende daquele equipamento ou rede.
+
+-
+### Avaliação técnica
+
+Verificação do conjunto: equipamento, rede, energia e uso. Nada é trocado nesta etapa.
+
+-
+### Diagnóstico e planejamento
+
+As hipóteses são testadas. A conclusão vem de evidência, não de suposição.
+
+-
+### Proposta
+
+Você recebe o que foi encontrado, as alternativas, os riscos e o orçamento antes de aprovar.
+
+-
+### Execução
+
+O serviço aprovado é feito com organização, dentro do escopo combinado.
+
+-
+### Validação e acompanhamento
+
+Teste final com você e orientação de uso. Quando fizer sentido, revisões periódicas são planejadas.
+
+Diferenciais
+
+## O que você pode esperar e conferir
+
+### Diagnóstico antes da substituição
+
+Peças e equipamentos só são trocados quando os testes apontam a causa.
+
+### Avaliação do conjunto
+
+Equipamento, rede, energia e uso são analisados juntos, porque a causa nem sempre está onde aparece o sintoma.
+
+### Planejamento técnico
+
+Antes de executar, você sabe o que será feito, em que ordem e por quê.
+
+### Comunicação transparente
+
+O que foi encontrado, as alternativas e os riscos são explicados em linguagem clara antes da aprovação.
+
+### Solução adequada ao contexto
+
+A recomendação considera o seu uso e orçamento. Quando um investimento não compensa, isso é dito.
+
+### Responsabilidade profissional
+
+Cada página de solução mostra o que a CFSJ TECH executa e o que é feito por parceiro legalmente habilitado.
+
+Soluções empresariais
+
+## Para pequenas e médias empresas, TI é disponibilidade.
+
+Rede que não cai no horário de pico, arquivos centralizados com acesso controlado, backup testado e equipamentos acompanhados por manutenção. O objetivo é a operação funcionando, não a tecnologia pela tecnologia.
+
+Conhecer soluções empresariais
+Conversar sobre minha infraestrutura
+
+- Disponibilidade: rede e equipamentos planejados para o uso real.
+
+- Produtividade: computadores com o desempenho que o trabalho exige.
+
+- Segurança: acessos controlados e rede de visitantes separada.
+
+- Continuidade: backup testado e nobreak para desligamento controlado.
+
+Registro de bancada. Etiquetas e números de série desfocados.
+
+Projetos e bancada
+
+## Como o trabalho é feito na prática
+
+Os estudos de caso só são publicados com autorização dos clientes. Enquanto isso, mostramos o método, as ferramentas e registros de bancada, sempre sem dados de clientes.
+
+Ver projetos e bancada
+
+Perguntas frequentes
+## Antes de chamar
 
 ### Onde a CFSJ TECH atende?
 
-Em Belo Horizonte e região. O endereço é R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG.
+Em Belo Horizonte e região metropolitana, para empresas, profissionais e residências.
 
-### Como peço uma avaliação?
+### Como funciona a avaliação técnica?
 
-Pelo WhatsApp (31) 99769-7561 ou pelo formulário de contato. Informe o equipamento, o sintoma e quando ele aparece.
+Você descreve a necessidade pelo formulário ou pelo WhatsApp. A CFSJ TECH avalia o conjunto (equipamento, rede, energia e uso), testa as hipóteses e só então apresenta a proposta.
+
+### Quanto custa?
+
+O valor depende do que a avaliação encontrar e do escopo. O orçamento é apresentado antes de qualquer execução.
+
+### Vocês fazem a parte elétrica?
+
+Não. Instalações elétricas e serviços que exigem habilitação legal são feitos por parceiros habilitados. Isso aparece no escopo de cada solução.
 
 Ver todas as perguntas frequentes
 
-Pronto para começar?
-## Envie uma descrição curta do problema.
+## Conte o que precisa ser resolvido.
 
-Exemplo: “Meu desktop liga, os fans giram, mas não aparece imagem. Já testei outro cabo HDMI.” Quanto mais contexto, melhor o primeiro direcionamento.
-Preencher solicitação
+A avaliação técnica é o primeiro passo. Você recebe o diagnóstico e a proposta antes de qualquer execução.
 
----
-
-Fonte: https://cfsjtech.vercel.app/servicos
-
-Serviços
-# Serviços de TI descritos como você procura.
-
-Escolha pelo objetivo: montar, melhorar desempenho, resolver defeito, reduzir aquecimento, investigar uma falha, proteger arquivos ou melhorar a rede.
-
-A CFSJ TECH atende em Belo Horizonte e região com montagem, upgrade, manutenção preventiva e corretiva, limpeza técnica e diagnóstico de PCs e workstations, configuração de NAS QNAP e backup e organização de redes e Wi-Fi. Todo serviço começa pela avaliação do equipamento.
-
-Montagem
-## Montagem de desktop sob medida.
-
-Para quem quer um computador novo, organizado e compatível com o uso pretendido.Solicitar montagem
-
-### Compatibilidade
-
-Verificação de placa-mãe, processador, memória, fonte, gabinete, refrigeração e armazenamento.
-
-### Montagem física
-
-Instalação limpa dos componentes, organização de cabos e validação de funcionamento inicial.
-
-### Entrega orientada
-
-Indicação de cuidados de uso, temperatura e futuras possibilidades de upgrade.
-
-Upgrade
-## Mais desempenho sem trocar tudo.
-
-Para computadores lentos, limitados ou incompatíveis com a carga atual de uso.Solicitar upgrade
-
-### SSD e armazenamento
-
-Melhoria de responsividade, expansão de capacidade e orientação de organização de dados.
-
-### Memória RAM
-
-Avaliação de capacidade, frequência, compatibilidade e necessidade real para multitarefa.
-
-### Fonte, refrigeração e GPU
-
-Análise de consumo, espaço físico, temperatura e equilíbrio entre peças.
-
-Manutenção
-## Manutenção preventiva e corretiva.
-
-Para quem percebe aquecimento, ruído, travamento, desligamento, mau contato ou queda de desempenho.Solicitar manutenção
-
-### Limpeza técnica
-
-Remoção de poeira, inspeção visual, organização interna e redução de risco térmico.
-
-### Troca de pasta térmica
-
-Aplicação em CPU ou GPU quando necessário, considerando a temperatura antes e depois.
-
-### Desoxidação de contatos
-
-Limpeza de contatos de memória RAM, SSD e outros conectores quando houver sintoma compatível.
-
-### Substituição e reparo simples
-
-Troca de peças e correções simples de hardware dentro do escopo seguro do atendimento.
-
-Diagnóstico avançado
-## Quando o defeito exige investigação.
-
-Para ausência de vídeo, suspeita de componente queimado, falha em placa-mãe, reinicialização, fonte instável ou defeitos intermitentes.Solicitar diagnóstico
-
-### Falha de POST e ausência de vídeo
-
-Sequência de testes para isolar memória, placa de vídeo, alimentação, placa-mãe e processador.
-
-### Instrumentação
-
-Uso de multímetro e osciloscópio para apoiar verificações compatíveis com o escopo do serviço.
-
-### Workstations como HP Z230
-
-Manutenção, upgrade e diagnóstico para plataformas profissionais com foco em confiabilidade.
-
-NAS e backup
-## Arquivos organizados e com cópia.
-
-Para casas e pequenas empresas que guardam arquivos importantes em um só computador ou precisam compartilhar pastas com controle de acesso.Ver NAS e backup
-
-### Configuração de NAS QNAP
-
-Volumes, pastas compartilhadas, usuários, grupos e permissões.
-
-### Rotinas de backup
-
-Planejamento de backup e sincronização para reduzir o risco de perda de dados.
-
-### Revisão periódica
-
-Saúde dos discos, atualizações e alertas.
-
-Redes e Wi-Fi
-## Rede de casa e de escritório sem improviso.
-
-Para quem tem Wi-Fi fraco em parte do imóvel, quedas de conexão ou uma rede montada aos poucos, sem organização.Solicitar avaliação de rede
-
-### Avaliação da cobertura
-
-Verificação de onde o sinal chega, posição do roteador e pontos que precisam de cabo ou de outro ponto de acesso.
-
-### Organização da rede
-
-Revisão de roteador, equipamentos conectados e senhas de acesso.
-
-### Cabeamento
-
-Organização de cabos de rede em casas e pequenos escritórios.
-
-Sem certeza do serviço?
-## Descreva o sintoma. A gente indica o caminho.
-
-Você não precisa saber o nome técnico do defeito. Descreva o comportamento do equipamento e receba a orientação.Identificar meu problema
-
----
-
-Fonte: https://cfsjtech.vercel.app/diagnostico
-
-Diagnóstico guiado
-# Encontre o tipo provável de atendimento antes de chamar.
-
-Escolha a situação mais parecida com o seu problema e envie o pedido com as informações que aceleram a avaliação.
-
-Um sintoma pode ter mais de uma causa. As orientações abaixo indicam hipóteses e o que informar. O diagnóstico só é fechado depois dos testes no equipamento.
-
-01
-## Liga, mas não dá vídeo
-
-Pode envolver memória RAM, placa de vídeo, fonte, placa-mãe, processador, BIOS, cabo, monitor ou mau contato.
-- Informe se os fans giram.
-- Informe se há bipe ou LED de erro.
-- Informe se já testou outro monitor ou cabo.Solicitar análise
-
-02
-## Aquece, trava ou desliga
-
-Pode exigir limpeza técnica, troca de pasta térmica, revisão de fluxo de ar, cooler, fonte ou teste de estabilidade.
-- Informe quando ocorre.
-- Informe se acontece em jogos, edição ou uso leve.
-- Informe há quanto tempo não faz limpeza.Solicitar manutenção
-
-03
-## Está lento ou limitado
-
-Pode ser gargalo de SSD, RAM, armazenamento cheio, temperatura, hardware antigo ou configuração inadequada.
-- Informe a configuração do PC.
-- Informe o uso principal.
-- Informe o orçamento aproximado, se já tiver.Planejar upgrade
-
-04
-## Workstation HP Z230 ou similar
-
-Manutenção, upgrade e diagnóstico de plataformas profissionais com foco em estabilidade.
-- Informe o modelo exato.
-- Informe processador, RAM e armazenamento.
-- Informe o software ou a carga de trabalho usada.Solicitar atendimento
-
-05
-## Wi-Fi fraco ou arquivos sem backup
-
-Pode envolver posição do roteador, interferência, falta de cabo ou de outro ponto de acesso. No caso dos arquivos, cópia única em um só disco é um risco.
-- Informe em quais cômodos o sinal falha.
-- Informe o modelo do roteador, se souber.
-- Para backup, informe onde os arquivos ficam hoje.Solicitar avaliação
-
-Como pedir atendimento
-## Uma mensagem boa acelera o diagnóstico.
-
-Informe o modelo do equipamento, o sintoma, quando o problema aparece, se houve troca recente de peças e qual resultado você espera.
-Modelo de mensagem:
-“Olá, CFSJ TECH. Tenho um desktop com Ryzen 5, 16 GB de RAM e SSD. Ele liga, mas não dá vídeo. Já testei outro cabo HDMI. Gostaria de diagnóstico.”Montar minha mensagem
+Solicitar avaliação técnica
 
 ---
 
 Fonte: https://cfsjtech.vercel.app/solucoes
 
-Workstations e desktops
-# Soluções para quem depende do equipamento funcionando.
+Soluções
 
-Se você precisa de um desktop ou workstation confiável para estudar, trabalhar ou produzir, esta página mostra as soluções certas para montar, reparar, atualizar e manter seu equipamento com segurança técnica.
+# Soluções de TI organizadas pelo que você precisa resolver.
 
-## Desktop pessoal
+Da rede ao computador, do backup à energia. Cada solução tem uma página com o problema, a forma de resolver, o escopo (o que a CFSJ TECH executa e o que depende de parceiro habilitado) e as perguntas mais comuns.
 
-Manutenção, limpeza técnica, troca de pasta térmica e recuperação de desempenho para uso cotidiano.
-- Uso doméstico
-- Estudos
-- Rotina diáriaSolicitar atendimento
+## Todas as soluções
 
-Mais procurado
-## Desktop de alto desempenho
+### Infraestrutura e cabeamento
 
-Montagem, upgrade e otimização térmica para jogos, edição, desenvolvimento e multitarefa.
-- Upgrade planejado
-- Melhor fluxo de ar
-- CompatibilidadeSolicitar atendimento
+Racks e cabeamento organizados e documentados, para manter e expandir sem improviso.Ver solução
 
-## Workstation profissional
+### Redes e Wi-Fi
 
-Manutenção, upgrade e diagnóstico de plataformas como HP Z230, com foco em estabilidade e vida útil.
-- HP Z230
-- Produtividade
-- Uso profissionalSolicitar atendimento
+Wi-Fi onde as pessoas trabalham, rede de visitantes separada e menos quedas.Ver solução
 
-O que o cliente ganha
-## Decisão técnica com foco no custo-benefício.
+### Servidores e NAS
 
-### Menos compra errada
+Arquivos centralizados em servidor ou NAS, com acesso controlado por função.Ver solução
 
-Compatibilidade e gargalo são verificados antes da recomendação.
+### Backup e proteção de dados
 
-### Mais vida útil
+Cópias em mais de um lugar e teste de restauração, para recuperar quando precisar.Ver solução
 
-Limpeza, refrigeração e fonte adequada reduzem risco de falhas.
+### Segurança de rede e CFTV
 
-### Mais clareza
+Senhas, segmentação e acesso remoto revisados; câmeras IP configuradas e testadas.Ver solução
 
-Você entende o motivo da recomendação antes de aprovar.
+### Computadores e workstations
 
-### Dados protegidos
+Montagem, upgrade e diagnóstico de desktops, notebooks e workstations.Ver solução
 
-Se houver arquivos importantes, a orientação de backup vem antes de qualquer intervenção no armazenamento.
+### Suporte e manutenção
+
+Manutenção preventiva para reduzir falhas e corretiva com diagnóstico da causa.Ver solução
+
+### Energia e continuidade
+
+Nobreak dimensionado e desligamento controlado de servidores e NAS.Ver solução
+
+Pela necessidade
+## Não sabe por onde começar?
+
+### A operação para quando algo falha
+
+Comece por redes, energia e manutenção preventiva.
+
+### Tenho medo de perder arquivos
+
+Veja backup e proteção de dados e servidores e NAS.
+
+### O computador não dá conta
+
+Veja computadores e workstations ou use o diagnóstico guiado.
+
+## Prefere descrever o problema?
+
+Conte o que está acontecendo. A avaliação técnica indica qual solução faz sentido.
+
+Solicitar avaliação técnica
+
+---
+
+Fonte: https://cfsjtech.vercel.app/infraestrutura-de-ti
+
+Infraestrutura de TI
+
+# Infraestrutura organizada para a operação não parar por improviso.
+
+Cabos sem identificação, equipamentos espalhados e nenhum registro do que está ligado onde tornam qualquer manutenção lenta e arriscada. A CFSJ TECH organiza a base física da sua TI para que ela seja fácil de entender, manter e expandir.
+
+Conversar sobre minha infraestrutura
+Conversar no WhatsApp
+
+Resumo
+A CFSJ TECH planeja e organiza a infraestrutura física de TI de pequenas empresas e escritórios em Belo Horizonte: cabeamento de rede, organização de racks, identificação de cabos e portas e documentação do que foi feito.
+
+O problema
+
+## Situações que levam a este serviço
+
+Infraestrutura sem organização aumenta o tempo de cada manutenção, dificulta encontrar a causa de falhas e eleva o risco de interrupções causadas por um cabo solto ou um equipamento desligado por engano.
+
+- Ninguém sabe qual cabo vai para ondeQualquer troca vira tentativa e erro.
+
+- Rack ou armário desorganizadoAquecimento, poeira e risco de desligar o equipamento errado.
+
+- Rede montada aos poucosExtensões, emendas e equipamentos sem planejamento.
+
+- Mudança de layout ou de salaA rede precisa acompanhar sem parar a operação.
+
+A solução
+
+## Como a CFSJ TECH resolve
+
+O trabalho começa por um levantamento do que existe: pontos de rede, equipamentos, rack, energia e uso de cada espaço. A partir disso, a CFSJ TECH propõe a organização e executa com identificação de cabos e portas.
+
+Ao final, você recebe o registro do que foi feito, para que a próxima manutenção, feita por nós ou por outro técnico, comece com informação.
+
+### Onde se aplica
+
+- Escritórios e consultórios
+
+- Pequenas empresas com rack ou armário de rede
+
+- Mudança de sala ou ampliação de pontos
+
+- Residências com rede cabeada
+
+Benefícios
+## Do recurso técnico ao resultado
+
+### Cabeamento identificado
+
+Manutenção mais rápida e menos erro.
+
+### Rack organizado
+
+Melhor ventilação e acesso seguro aos equipamentos.
+
+### Documentação
+
+Histórico para decisões e próximas expansões.
+
+### Planejamento antes da execução
+
+Investimento no que realmente é necessário.
+
+Escopo
+## O que fazemos e o que depende de parceiro
+
+Transparência sobre quem executa cada parte. Quando um item exige profissional legalmente habilitado ou empresa especializada, isso é dito antes da proposta.
+
+Escopo de Infraestrutura e cabeamento
+|
+| Item | Quem executa | Observação
+
+| Levantamento da infraestrutura existente | CFSJ TECH | —
+
+| Organização de racks e armários de rede | CFSJ TECH | —
+
+| Cabeamento de rede e identificação de pontos e portas | CFSJ TECH | —
+
+| Documentação do que foi feito | CFSJ TECH | —
+
+| Obras civis, eletrocalhas e infraestrutura elétrica | Parceiro habilitado | Executadas por profissional habilitado; a CFSJ TECH ajuda a especificar o que a rede precisa.
+
+Método
+## Primeiro a causa. Depois a correção.
+
+-
+### Entendimento da necessidade
+
+Você conta o que acontece, onde e desde quando. Para empresas, também o que depende daquele equipamento ou rede.
+
+-
+### Avaliação técnica
+
+Verificação do conjunto: equipamento, rede, energia e uso. Nada é trocado nesta etapa.
+
+-
+### Diagnóstico e planejamento
+
+As hipóteses são testadas. A conclusão vem de evidência, não de suposição.
+
+-
+### Proposta
+
+Você recebe o que foi encontrado, as alternativas, os riscos e o orçamento antes de aprovar.
+
+-
+### Execução
+
+O serviço aprovado é feito com organização, dentro do escopo combinado.
+
+-
+### Validação e acompanhamento
+
+Teste final com você e orientação de uso. Quando fizer sentido, revisões periódicas são planejadas.
+
+Evidências
+
+## O que você pode conferir
+
+A CFSJ TECH não publica nomes de clientes, números ou estudos de caso sem autorização. O que está disponível hoje: o método publicado, o certificado do curso Certificação Técnica QNAP do responsável técnico, registros de bancada na página de projetos e o conteúdo técnico no Instagram @cfsj.tech.
+
+Perguntas frequentes
+## Dúvidas sobre infraestrutura e cabeamento
+
+### Preciso parar o escritório para organizar a rede?
+
+Nem sempre. O levantamento define o que pode ser feito com a operação funcionando e o que precisa de uma janela combinada com você.
+
+### Vocês fazem a parte elétrica?
+
+Não. Instalação elétrica é feita por profissional legalmente habilitado. A CFSJ TECH indica o que a infraestrutura de TI precisa e organiza a parte de rede e equipamentos.
+
+### Recebo algum registro do que foi feito?
+
+Sim. A documentação do que foi organizado faz parte do serviço, para facilitar manutenções futuras.
+
+## Soluções relacionadas
+
+### Redes e Wi-Fi
+
+Wi-Fi, roteadores, switches e cobertura.Ver solução
+
+### Energia e continuidade
+
+Nobreaks e desligamento controlado.Ver solução
+
+### Servidores e NAS
+
+Arquivos centralizados e compartilhados.Ver solução
+
+## Vamos entender o seu caso?
+
+Conte o que está acontecendo. A avaliação técnica vem antes de qualquer proposta.
+
+Conversar sobre minha infraestrutura
+
+---
+
+Fonte: https://cfsjtech.vercel.app/redes-e-conectividade
+
+Redes e conectividade
+
+# Rede estável para trabalhar, atender e estudar sem queda.
+
+Sinal cheio no celular não significa internet boa. Interferência, posição do roteador, equipamento inadequado ou rede mal configurada derrubam a conexão. A CFSJ TECH investiga a causa antes de indicar qualquer compra.
+
+Solicitar avaliação da minha rede
+Conversar no WhatsApp
+
+Resumo
+A CFSJ TECH avalia e configura redes cabeadas e Wi-Fi em Belo Horizonte e região: cobertura de sinal, roteadores, switches e access points, rede separada para visitantes e organização de senhas e acessos, para residências e pequenas empresas.
+
+O problema
+
+## Situações que levam a este serviço
+
+Em casa, rede instável atrapalha trabalho remoto e estudo. Na empresa, afeta atendimento, sistemas de gestão, pagamentos e videoconferências, e o problema costuma aparecer justamente nos horários de maior uso.
+
+- Wi-Fi não chega em parte do imóvelQuartos, salas de reunião ou recepção sem sinal útil.
+
+- Internet cai ou fica lenta em horários de usoVideochamadas travando e sistemas lentos.
+
+- Visitantes usam a mesma rede da empresaExposição desnecessária dos equipamentos internos.
+
+- Equipamentos comprados sem planejamentoRepetidores que não resolvem e gasto sem resultado.
+
+A solução
+
+## Como a CFSJ TECH resolve
+
+A avaliação verifica onde o sinal chega, como os equipamentos estão posicionados e configurados e o que está ligado à rede. Só depois são indicados ajustes, cabo, novos pontos de acesso ou troca de equipamento.
+
+Na configuração, a rede de visitantes é separada da rede interna, as senhas e o acesso administrativo dos equipamentos são revisados e o resultado é testado nos locais onde havia problema.
+
+### Onde se aplica
+
+- Residências com Wi-Fi fraco ou instável
+
+- Escritórios e consultórios
+
+- Lojas e recepções com rede para clientes
+
+- Profissionais em home office
+
+Benefícios
+## Do recurso técnico ao resultado
+
+### Cobertura planejada
+
+Sinal onde as pessoas realmente trabalham.
+
+### Rede de visitantes separada
+
+Controle de acesso e menos exposição dos equipamentos internos.
+
+### Configuração revisada
+
+Menos quedas causadas por ajustes inadequados.
+
+### Compra orientada
+
+Equipamento dimensionado para o uso, sem excesso.
+
+Escopo
+## O que fazemos e o que depende de parceiro
+
+Transparência sobre quem executa cada parte. Quando um item exige profissional legalmente habilitado ou empresa especializada, isso é dito antes da proposta.
+
+Escopo de Redes e Wi-Fi
+|
+| Item | Quem executa | Observação
+
+| Avaliação de cobertura e desempenho da rede | CFSJ TECH | —
+
+| Configuração de roteadores, switches e access points | CFSJ TECH | —
+
+| Rede de visitantes e segmentação básica | CFSJ TECH | —
+
+| Revisão de senhas e acesso administrativo | CFSJ TECH | —
+
+| Cabeamento de rede | CFSJ TECH | Ver Infraestrutura e cabeamento.
+
+| Contratação ou troca do link de internet | Parceiro habilitado | Feita com a operadora; a CFSJ TECH ajuda a avaliar a necessidade.
+
+Método
+## Primeiro a causa. Depois a correção.
+
+-
+### Entendimento da necessidade
+
+Você conta o que acontece, onde e desde quando. Para empresas, também o que depende daquele equipamento ou rede.
+
+-
+### Avaliação técnica
+
+Verificação do conjunto: equipamento, rede, energia e uso. Nada é trocado nesta etapa.
+
+-
+### Diagnóstico e planejamento
+
+As hipóteses são testadas. A conclusão vem de evidência, não de suposição.
+
+-
+### Proposta
+
+Você recebe o que foi encontrado, as alternativas, os riscos e o orçamento antes de aprovar.
+
+-
+### Execução
+
+O serviço aprovado é feito com organização, dentro do escopo combinado.
+
+-
+### Validação e acompanhamento
+
+Teste final com você e orientação de uso. Quando fizer sentido, revisões periódicas são planejadas.
+
+Evidências
+
+## O que você pode conferir
+
+A CFSJ TECH não publica nomes de clientes, números ou estudos de caso sem autorização. O que está disponível hoje: o método publicado, o certificado do curso Certificação Técnica QNAP do responsável técnico, registros de bancada na página de projetos e o conteúdo técnico no Instagram @cfsj.tech.
+
+Perguntas frequentes
+## Dúvidas sobre redes e Wi-Fi
+
+### Repetidor resolve Wi-Fi fraco?
+
+Às vezes, mas nem sempre. Dependendo da distância, das paredes e do uso, um cabo ou um ponto de acesso adicional funciona melhor. A avaliação indica o caso.
+
+### Meu plano de internet é o problema?
+
+Pode ser, mas é comum a velocidade contratada chegar ao roteador e se perder na rede interna. O teste separa uma coisa da outra.
+
+### Vocês atendem residências?
+
+Sim. Redes e Wi-Fi são atendidas em residências e empresas em Belo Horizonte e região.
+
+## Soluções relacionadas
+
+### Infraestrutura e cabeamento
+
+Racks, cabeamento e organização.Ver solução
+
+### Segurança de rede e CFTV
+
+Acessos, segmentação e câmeras IP.Ver solução
+
+### Suporte e manutenção
+
+Preventiva, corretiva e limpeza.Ver solução
+
+## Vamos entender o seu caso?
+
+Conte o que está acontecendo. A avaliação técnica vem antes de qualquer proposta.
+
+Solicitar avaliação da minha rede
+
+---
+
+Fonte: https://cfsjtech.vercel.app/servidores-e-armazenamento
+
+Servidores e armazenamento
+
+# Arquivos centralizados, com acesso controlado e organização.
+
+Quando cada arquivo importante está no computador de uma pessoa, ninguém sabe qual é a versão certa e um defeito pode levar o trabalho junto. Um servidor de arquivos ou um NAS centraliza a informação e controla quem acessa o quê.
+
+Conversar sobre meus arquivos
+Conversar no WhatsApp
+
+Resumo
+A CFSJ TECH instala e configura servidores de arquivos e NAS QNAP para residências e pequenas empresas em Belo Horizonte: volumes, pastas compartilhadas, usuários, permissões, alertas e rotinas de backup. O responsável técnico concluiu o curso Certificação Técnica QNAP (QNAP Brasil, 2025).
+
+O problema
+
+## Situações que levam a este serviço
+
+Sem armazenamento central, a empresa depende de computadores individuais, perde tempo procurando arquivos e fica exposta a perda de dados quando um equipamento falha ou um colaborador sai.
+
+- Arquivos espalhados em vários computadoresVersões diferentes do mesmo documento.
+
+- Todo mundo acessa tudoSem controle de quem vê ou altera cada pasta.
+
+- NAS comprado e nunca configurado direitoEquipamento subutilizado e sem backup.
+
+- Disco cheio ou com alertaNinguém acompanha a saúde do armazenamento.
+
+A solução
+
+## Como a CFSJ TECH resolve
+
+A configuração começa pelo uso: quem precisa de quais pastas, quanto espaço é necessário e como os arquivos serão protegidos. A partir disso são criados volumes, pastas, usuários, grupos e permissões.
+
+O servidor ou NAS é integrado à rede, recebe alertas de saúde dos discos e uma rotina de backup. Ao final, os acessos são testados com você.
+
+### Onde se aplica
+
+- Escritórios que compartilham documentos
+
+- Profissionais com grande volume de arquivos (fotos, vídeos, projetos)
+
+- Residências que querem centralizar fotos e documentos
+
+- Empresas com NAS já comprado e sem configuração
+
+Ver a página de NAS QNAP e o certificado do curso
+
+Benefícios
+## Do recurso técnico ao resultado
+
+### Pastas e permissões por função
+
+Cada pessoa acessa o que precisa.
+
+### Armazenamento central
+
+Uma versão oficial de cada arquivo.
+
+### Alertas de saúde dos discos
+
+Problema percebido antes da falha.
+
+### Integração com backup
+
+Capacidade de recuperar arquivos.
+
+Escopo
+## O que fazemos e o que depende de parceiro
+
+Transparência sobre quem executa cada parte. Quando um item exige profissional legalmente habilitado ou empresa especializada, isso é dito antes da proposta.
+
+Escopo de Servidores e NAS
+|
+| Item | Quem executa | Observação
+
+| Instalação e configuração de NAS QNAP | CFSJ TECH | Ver detalhes e o certificado do curso na página de NAS QNAP.
+
+| Servidores de arquivos para pequenas empresas | CFSJ TECH | —
+
+| Usuários, grupos, permissões e pastas compartilhadas | CFSJ TECH | —
+
+| Alertas, atualizações e revisão de discos | CFSJ TECH | —
+
+| Sistemas de gestão (ERP) e softwares de terceiros | Parceiro habilitado | Instalados pelo fornecedor do software; a CFSJ TECH prepara servidor e rede.
+
+Método
+## Primeiro a causa. Depois a correção.
+
+-
+### Entendimento da necessidade
+
+Você conta o que acontece, onde e desde quando. Para empresas, também o que depende daquele equipamento ou rede.
+
+-
+### Avaliação técnica
+
+Verificação do conjunto: equipamento, rede, energia e uso. Nada é trocado nesta etapa.
+
+-
+### Diagnóstico e planejamento
+
+As hipóteses são testadas. A conclusão vem de evidência, não de suposição.
+
+-
+### Proposta
+
+Você recebe o que foi encontrado, as alternativas, os riscos e o orçamento antes de aprovar.
+
+-
+### Execução
+
+O serviço aprovado é feito com organização, dentro do escopo combinado.
+
+-
+### Validação e acompanhamento
+
+Teste final com você e orientação de uso. Quando fizer sentido, revisões periódicas são planejadas.
+
+Evidências
+
+## O que você pode conferir
+
+A CFSJ TECH não publica nomes de clientes, números ou estudos de caso sem autorização. O que está disponível hoje: o método publicado, o certificado do curso Certificação Técnica QNAP do responsável técnico, registros de bancada na página de projetos e o conteúdo técnico no Instagram @cfsj.tech.
+
+Perguntas frequentes
+## Dúvidas sobre servidores e NAS
+
+### Qual a diferença entre NAS e servidor?
+
+Um NAS é um equipamento dedicado a armazenar e compartilhar arquivos na rede, com sistema próprio e configuração mais simples. Um servidor é um computador que pode ter várias funções. Para muitas pequenas empresas, um NAS atende o compartilhamento de arquivos.
+
+### NAS substitui backup?
+
+Não. O NAS centraliza os arquivos, mas também pode falhar. O ideal é manter cópias em outro lugar. Veja Backup e proteção de dados.
+
+### Vocês configuram NAS de outras marcas?
+
+O curso concluído é da QNAP. Para outras marcas, a avaliação indica se o atendimento é possível.
+
+## Soluções relacionadas
+
+### Backup e proteção de dados
+
+Cópias, rotinas e recuperação.Ver solução
+
+### Redes e Wi-Fi
+
+Wi-Fi, roteadores, switches e cobertura.Ver solução
+
+### Energia e continuidade
+
+Nobreaks e desligamento controlado.Ver solução
+
+## Vamos entender o seu caso?
+
+Conte o que está acontecendo. A avaliação técnica vem antes de qualquer proposta.
+
+Conversar sobre meus arquivos
+
+---
+
+Fonte: https://cfsjtech.vercel.app/backup-e-protecao-de-dados
+
+Backup e proteção de dados
+
+# Backup que funciona é backup que já foi testado.
+
+Disco que falha sem aviso, arquivo apagado por engano ou vírus que bloqueia documentos: a pergunta é sempre se existe uma cópia e se ela pode ser recuperada. A CFSJ TECH planeja rotinas de backup e verifica se a restauração funciona.
+
+Planejar meu backup
+Conversar no WhatsApp
+
+Resumo
+A CFSJ TECH planeja e configura rotinas de backup para residências e pequenas empresas em Belo Horizonte, com cópias em mais de um lugar (por exemplo, NAS e nuvem) e teste de recuperação, para que os arquivos possam ser restaurados quando necessário.
+
+O problema
+
+## Situações que levam a este serviço
+
+Perder documentos fiscais, projetos, fotos ou a base de um sistema pode significar retrabalho, prejuízo e, em empresas, interrupção do atendimento. Na maioria das vezes, a recuperação depende de uma cópia feita antes do problema.
+
+- Arquivos importantes em um só computadorUma falha leva tudo.
+
+- Backup existe, mas ninguém testouSó se descobre o problema na hora de recuperar.
+
+- Cópia no mesmo lugar do originalPen drive ou disco ao lado do computador.
+
+- Ninguém sabe o que é copiadoPastas importantes ficam de fora.
+
+A solução
+
+## Como a CFSJ TECH resolve
+
+O planejamento identifica quais dados são importantes, onde estão e com que frequência mudam. A partir disso é definida uma rotina com cópias em mais de um lugar, seguindo a ideia da regra 3-2-1: três cópias, em dois tipos de mídia, uma delas fora do local.
+
+A rotina é configurada e testada com uma restauração real. Você recebe a orientação de como verificar se o backup continua sendo feito.
+
+### Onde se aplica
+
+- Pequenas empresas com documentos e sistemas
+
+- Profissionais liberais (projetos, fotos, prontuários)
+
+- Residências com fotos e documentos de família
+
+- Computadores antes de manutenção ou formatação
+
+Leia também: Regra 3-2-1 de backup: o que é e como aplicar.
+
+Benefícios
+## Do recurso técnico ao resultado
+
+### Cópias em mais de um lugar
+
+Um único problema não leva todos os dados.
+
+### Teste de restauração
+
+Confiança de que a cópia funciona.
+
+### Rotina automática
+
+O backup não depende de alguém lembrar.
+
+### Escopo definido
+
+As pastas importantes não ficam de fora.
+
+Escopo
+## O que fazemos e o que depende de parceiro
+
+Transparência sobre quem executa cada parte. Quando um item exige profissional legalmente habilitado ou empresa especializada, isso é dito antes da proposta.
+
+Escopo de Backup e proteção de dados
+|
+| Item | Quem executa | Observação
+
+| Levantamento dos dados importantes | CFSJ TECH | —
+
+| Configuração de backup local (NAS ou disco) | CFSJ TECH | —
+
+| Configuração de backup em nuvem | CFSJ TECH | O serviço de nuvem é contratado pelo cliente.
+
+| Teste de restauração e orientação | CFSJ TECH | —
+
+| Recuperação de dados de disco danificado fisicamente | Parceiro habilitado | Feita por laboratório especializado.
+
+Método
+## Primeiro a causa. Depois a correção.
+
+-
+### Entendimento da necessidade
+
+Você conta o que acontece, onde e desde quando. Para empresas, também o que depende daquele equipamento ou rede.
+
+-
+### Avaliação técnica
+
+Verificação do conjunto: equipamento, rede, energia e uso. Nada é trocado nesta etapa.
+
+-
+### Diagnóstico e planejamento
+
+As hipóteses são testadas. A conclusão vem de evidência, não de suposição.
+
+-
+### Proposta
+
+Você recebe o que foi encontrado, as alternativas, os riscos e o orçamento antes de aprovar.
+
+-
+### Execução
+
+O serviço aprovado é feito com organização, dentro do escopo combinado.
+
+-
+### Validação e acompanhamento
+
+Teste final com você e orientação de uso. Quando fizer sentido, revisões periódicas são planejadas.
+
+Evidências
+
+## O que você pode conferir
+
+A CFSJ TECH não publica nomes de clientes, números ou estudos de caso sem autorização. O que está disponível hoje: o método publicado, o certificado do curso Certificação Técnica QNAP do responsável técnico, registros de bancada na página de projetos e o conteúdo técnico no Instagram @cfsj.tech.
+
+Perguntas frequentes
+## Dúvidas sobre backup e proteção de dados
+
+### O que é a regra 3-2-1?
+
+É uma recomendação de manter três cópias dos dados, em dois tipos de mídia diferentes, com uma delas fora do local. Ela reduz o risco de um único problema atingir todas as cópias.
+
+### Nuvem sozinha é suficiente?
+
+Ajuda, mas depende do serviço, do que é copiado e de como é restaurado. A combinação de cópia local e nuvem costuma dar mais opções na recuperação.
+
+### Vocês recuperam arquivos de um HD que parou?
+
+Quando o disco tem dano físico, a recuperação é feita por laboratório especializado. Por isso a prioridade é ter backup antes do problema.
+
+## Soluções relacionadas
+
+### Servidores e NAS
+
+Arquivos centralizados e compartilhados.Ver solução
+
+### Segurança de rede e CFTV
+
+Acessos, segmentação e câmeras IP.Ver solução
+
+### Suporte e manutenção
+
+Preventiva, corretiva e limpeza.Ver solução
+
+## Vamos entender o seu caso?
+
+Conte o que está acontecendo. A avaliação técnica vem antes de qualquer proposta.
+
+Planejar meu backup
+
+---
+
+Fonte: https://cfsjtech.vercel.app/seguranca-e-cftv
+
+Segurança e CFTV
+
+# Menos exposição na rede e câmeras configuradas com critério.
+
+Roteador com senha de fábrica, câmeras na mesma rede dos computadores e acesso remoto aberto sem controle são portas de entrada comuns. A CFSJ TECH revisa a rede e configura o CFTV para reduzir a exposição.
+
+Conversar sobre segurança e CFTV
+Conversar no WhatsApp
+
+Resumo
+A CFSJ TECH revisa a segurança básica de redes (senhas, atualizações, segmentação e acesso remoto) e configura sistemas de CFTV com câmeras IP e gravador em Belo Horizonte e região. A instalação elétrica necessária é feita por profissional habilitado.
+
+O problema
+
+## Situações que levam a este serviço
+
+Uma rede sem cuidados básicos fica mais exposta a acessos indevidos. No CFTV, câmeras mal configuradas podem expor imagens ou simplesmente não gravar quando algo acontece.
+
+- Equipamentos com senha de fábricaRoteador, câmeras e gravador vulneráveis.
+
+- Câmeras e computadores na mesma redeUm equipamento comprometido alcança os outros.
+
+- Acesso remoto às câmeras sem controlePortas abertas e aplicativos desconhecidos.
+
+- Gravação que ninguém confereA imagem não existe quando é necessária.
+
+A solução
+
+## Como a CFSJ TECH resolve
+
+A revisão de segurança verifica senhas, firmware, contas administrativas, portas abertas e separação entre redes. Os ajustes são feitos e documentados.
+
+No CFTV, a CFSJ TECH planeja a posição das câmeras com você, configura câmeras IP e gravador, separa o sistema da rede principal quando possível e confere a gravação e o acesso remoto.
+
+### Onde se aplica
+
+- Pequenas empresas e comércios
+
+- Escritórios e consultórios
+
+- Residências com câmeras IP
+
+- Redes com acesso remoto
+
+Benefícios
+## Do recurso técnico ao resultado
+
+### Segmentação de rede
+
+Controle de acesso e redução da exposição desnecessária.
+
+### Senhas e firmware revisados
+
+Menos portas de entrada conhecidas.
+
+### CFTV configurado e testado
+
+Gravação disponível quando for preciso.
+
+### Acesso remoto controlado
+
+Imagens acessíveis só para quem deve.
+
+Escopo
+## O que fazemos e o que depende de parceiro
+
+Transparência sobre quem executa cada parte. Quando um item exige profissional legalmente habilitado ou empresa especializada, isso é dito antes da proposta.
+
+Escopo de Segurança de rede e CFTV
+|
+| Item | Quem executa | Observação
+
+| Revisão de senhas, firmware e contas administrativas | CFSJ TECH | —
+
+| Segmentação básica da rede e rede de visitantes | CFSJ TECH | —
+
+| Configuração de câmeras IP, gravador e acesso remoto | CFSJ TECH | —
+
+| Instalação elétrica e infraestrutura para câmeras | Parceiro habilitado | Feita por profissional legalmente habilitado.
+
+| Testes de invasão e auditoria de segurança formal | Parceiro habilitado | Exigem empresa especializada.
+
+Método
+## Primeiro a causa. Depois a correção.
+
+-
+### Entendimento da necessidade
+
+Você conta o que acontece, onde e desde quando. Para empresas, também o que depende daquele equipamento ou rede.
+
+-
+### Avaliação técnica
+
+Verificação do conjunto: equipamento, rede, energia e uso. Nada é trocado nesta etapa.
+
+-
+### Diagnóstico e planejamento
+
+As hipóteses são testadas. A conclusão vem de evidência, não de suposição.
+
+-
+### Proposta
+
+Você recebe o que foi encontrado, as alternativas, os riscos e o orçamento antes de aprovar.
+
+-
+### Execução
+
+O serviço aprovado é feito com organização, dentro do escopo combinado.
+
+-
+### Validação e acompanhamento
+
+Teste final com você e orientação de uso. Quando fizer sentido, revisões periódicas são planejadas.
+
+Evidências
+
+## O que você pode conferir
+
+A CFSJ TECH não publica nomes de clientes, números ou estudos de caso sem autorização. O que está disponível hoje: o método publicado, o certificado do curso Certificação Técnica QNAP do responsável técnico, registros de bancada na página de projetos e o conteúdo técnico no Instagram @cfsj.tech.
+
+Perguntas frequentes
+## Dúvidas sobre segurança de rede e CFTV
+
+### Vocês instalam câmeras?
+
+A CFSJ TECH planeja e configura o sistema de CFTV com câmeras IP. A parte elétrica é feita por profissional legalmente habilitado.
+
+### Posso ver as câmeras pelo celular?
+
+Na maioria dos sistemas, sim. A configuração do acesso remoto é feita com cuidado para não deixar o sistema exposto.
+
+### Uma revisão de segurança garante que nunca haverá invasão?
+
+Não existe garantia absoluta. A revisão reduz riscos conhecidos e corrige configurações inadequadas.
+
+## Soluções relacionadas
+
+### Redes e Wi-Fi
+
+Wi-Fi, roteadores, switches e cobertura.Ver solução
+
+### Backup e proteção de dados
+
+Cópias, rotinas e recuperação.Ver solução
+
+### Energia e continuidade
+
+Nobreaks e desligamento controlado.Ver solução
+
+## Vamos entender o seu caso?
+
+Conte o que está acontecendo. A avaliação técnica vem antes de qualquer proposta.
+
+Conversar sobre segurança e CFTV
+
+---
+
+Fonte: https://cfsjtech.vercel.app/computadores-e-workstations
+
+Computadores e workstations
+
+# Computador com o desempenho que o seu trabalho exige.
+
+Lentidão, travamentos e falta de desempenho nem sempre se resolvem trocando o computador. A CFSJ TECH identifica o gargalo real e indica a melhoria que faz sentido para o seu uso e orçamento.
+
+Solicitar avaliação do meu computador
+Conversar no WhatsApp
+
+Resumo
+A CFSJ TECH faz montagem, upgrade, diagnóstico de hardware e manutenção de desktops, notebooks e workstations em Belo Horizonte, com avaliação do conjunto antes de qualquer troca de peça. O diagnóstico usa ferramentas como multímetro e osciloscópio.
+
+O problema
+
+## Situações que levam a este serviço
+
+Um computador inadequado ao uso custa horas de trabalho. Trocar peças sem diagnóstico custa dinheiro e muitas vezes não resolve, porque a causa estava em outro componente.
+
+- Computador lento ou travandoGargalo de armazenamento, memória ou temperatura.
+
+- Liga, mas não dá vídeoFalha de memória, placa de vídeo, fonte ou placa-mãe.
+
+- Equipamento inadequado à carga de trabalhoEdição, projetos e sistemas pesados.
+
+- Vai comprar ou montar um PCRisco de peças incompatíveis ou desequilibradas.
+
+A solução
+
+## Como a CFSJ TECH resolve
+
+Para defeitos, o atendimento segue o método: sintoma, hipótese, teste, diagnóstico e correção. Para desempenho, a análise identifica o gargalo e indica a melhoria com melhor custo-benefício, como SSD, memória, refrigeração, fonte ou placa de vídeo.
+
+Na montagem, a compatibilidade entre placa-mãe, processador, memória, fonte, gabinete e refrigeração é verificada antes da compra, e a máquina é entregue testada e organizada.
+
+### Onde se aplica
+
+- Profissionais de engenharia, arquitetura, edição e desenvolvimento
+
+- Workstations como HP Z230 e similares
+
+- Estudantes e uso doméstico
+
+- Empresas com computadores lentos
+
+Leia também: Computador liga, mas não dá vídeo: o que pode ser.
+
+Benefícios
+## Do recurso técnico ao resultado
+
+### Diagnóstico antes da troca
+
+Orçamento usado na causa real.
+
+### Upgrade orientado por gargalo
+
+Desempenho onde faz diferença.
+
+### Workstation dimensionada
+
+Desempenho adequado à carga de trabalho.
+
+### Montagem com validação
+
+Compatibilidade e temperatura conferidas.
+
+Escopo
+## O que fazemos e o que depende de parceiro
+
+Transparência sobre quem executa cada parte. Quando um item exige profissional legalmente habilitado ou empresa especializada, isso é dito antes da proposta.
+
+Escopo de Computadores e workstations
+|
+| Item | Quem executa | Observação
+
+| Diagnóstico de hardware com multímetro e osciloscópio | CFSJ TECH | —
+
+| Upgrade de SSD, memória, refrigeração, fonte e placa de vídeo | CFSJ TECH | —
+
+| Montagem de desktops e workstations | CFSJ TECH | —
+
+| Manutenção de notebooks (limpeza, upgrade e diagnóstico) | CFSJ TECH | —
+
+| Reparo de placa em nível de componente (microsoldagem) | Parceiro habilitado | Encaminhado a laboratório especializado quando necessário.
+
+Método
+## Primeiro a causa. Depois a correção.
+
+-
+### Entendimento da necessidade
+
+Você conta o que acontece, onde e desde quando. Para empresas, também o que depende daquele equipamento ou rede.
+
+-
+### Avaliação técnica
+
+Verificação do conjunto: equipamento, rede, energia e uso. Nada é trocado nesta etapa.
+
+-
+### Diagnóstico e planejamento
+
+As hipóteses são testadas. A conclusão vem de evidência, não de suposição.
+
+-
+### Proposta
+
+Você recebe o que foi encontrado, as alternativas, os riscos e o orçamento antes de aprovar.
+
+-
+### Execução
+
+O serviço aprovado é feito com organização, dentro do escopo combinado.
+
+-
+### Validação e acompanhamento
+
+Teste final com você e orientação de uso. Quando fizer sentido, revisões periódicas são planejadas.
+
+Evidências
+
+## O que você pode conferir
+
+A CFSJ TECH não publica nomes de clientes, números ou estudos de caso sem autorização. O que está disponível hoje: o método publicado, o certificado do curso Certificação Técnica QNAP do responsável técnico, registros de bancada na página de projetos e o conteúdo técnico no Instagram @cfsj.tech.
+
+Perguntas frequentes
+## Dúvidas sobre computadores e workstations
+
+### Vale mais a pena fazer upgrade ou comprar outro?
+
+Depende do gargalo e do uso. Quando o limite está no armazenamento ou na memória, um SSD ou mais RAM pode resolver. Quando não compensa, isso é dito de forma objetiva.
+
+### Vocês atendem a workstation HP Z230?
+
+Sim. Manutenção, upgrade e diagnóstico de workstations profissionais, incluindo a HP Z230 e similares.
+
+### Meu computador liga mas não dá imagem. É a placa de vídeo?
+
+Pode ser, mas também pode ser memória, fonte, placa-mãe, cabo ou monitor. Só os testes no equipamento separam a causa.
+
+## Soluções relacionadas
+
+### Suporte e manutenção
+
+Preventiva, corretiva e limpeza.Ver solução
+
+### Backup e proteção de dados
+
+Cópias, rotinas e recuperação.Ver solução
+
+### Energia e continuidade
+
+Nobreaks e desligamento controlado.Ver solução
+
+## Vamos entender o seu caso?
+
+Conte o que está acontecendo. A avaliação técnica vem antes de qualquer proposta.
+
+Solicitar avaliação do meu computador
+
+---
+
+Fonte: https://cfsjtech.vercel.app/suporte-e-manutencao
+
+Suporte e manutenção
+
+# Manutenção que reduz a chance de a falha acontecer.
+
+Poeira, pasta térmica ressecada, contatos oxidados e atualizações esquecidas causam boa parte das falhas. A manutenção preventiva reduz a probabilidade desses problemas; a corretiva resolve o que já aconteceu, começando pelo diagnóstico.
+
+Preciso de suporte técnico
+Conversar no WhatsApp
+
+Resumo
+A CFSJ TECH presta suporte técnico e manutenção preventiva e corretiva de computadores e equipamentos de rede em Belo Horizonte e região, incluindo limpeza técnica, troca de pasta térmica, desoxidação de contatos e revisão de temperatura e fluxo de ar.
+
+O problema
+
+## Situações que levam a este serviço
+
+Falhas por falta de manutenção costumam aparecer no pior momento. Em empresas, um computador parado significa atendimento ou produção parados.
+
+- Equipamento esquentando ou desligandoPoeira, cooler ou pasta térmica.
+
+- Falhas que vão e voltamMau contato, fonte ou temperatura.
+
+- Nenhuma manutenção há anosRisco acumulado sem ninguém acompanhar.
+
+- Vários computadores na empresaCada um em um estado diferente.
+
+A solução
+
+## Como a CFSJ TECH resolve
+
+Na preventiva, o equipamento é inspecionado, limpo e testado: temperatura, ventilação, contatos, armazenamento e estado geral. Na corretiva, o método de diagnóstico identifica a causa antes de qualquer troca.
+
+Para empresas, a manutenção pode ser planejada de forma periódica. As condições são definidas na proposta, de acordo com a quantidade e o tipo de equipamento.
+
+### Onde se aplica
+
+- Empresas com vários computadores
+
+- Escritórios e consultórios
+
+- Residências
+
+- Computadores de jogos e edição com uso pesado
+
+Benefícios
+## Do recurso técnico ao resultado
+
+### Manutenção preventiva
+
+Redução da probabilidade de falhas.
+
+### Limpeza técnica e pasta térmica
+
+Temperatura controlada e menos travamentos.
+
+### Diagnóstico na corretiva
+
+Conserto da causa, não do sintoma.
+
+### Planejamento periódico para empresas
+
+Equipamentos acompanhados ao longo do tempo.
+
+Escopo
+## O que fazemos e o que depende de parceiro
+
+Transparência sobre quem executa cada parte. Quando um item exige profissional legalmente habilitado ou empresa especializada, isso é dito antes da proposta.
+
+Escopo de Suporte e manutenção
+|
+| Item | Quem executa | Observação
+
+| Manutenção preventiva e limpeza técnica | CFSJ TECH | —
+
+| Troca de pasta térmica e revisão de refrigeração | CFSJ TECH | —
+
+| Desoxidação de contatos | CFSJ TECH | —
+
+| Manutenção corretiva com diagnóstico | CFSJ TECH | —
+
+| Planejamento de manutenção periódica para empresas | CFSJ TECH | Condições definidas em proposta.
+
+Método
+## Primeiro a causa. Depois a correção.
+
+-
+### Entendimento da necessidade
+
+Você conta o que acontece, onde e desde quando. Para empresas, também o que depende daquele equipamento ou rede.
+
+-
+### Avaliação técnica
+
+Verificação do conjunto: equipamento, rede, energia e uso. Nada é trocado nesta etapa.
+
+-
+### Diagnóstico e planejamento
+
+As hipóteses são testadas. A conclusão vem de evidência, não de suposição.
+
+-
+### Proposta
+
+Você recebe o que foi encontrado, as alternativas, os riscos e o orçamento antes de aprovar.
+
+-
+### Execução
+
+O serviço aprovado é feito com organização, dentro do escopo combinado.
+
+-
+### Validação e acompanhamento
+
+Teste final com você e orientação de uso. Quando fizer sentido, revisões periódicas são planejadas.
+
+Evidências
+
+## O que você pode conferir
+
+A CFSJ TECH não publica nomes de clientes, números ou estudos de caso sem autorização. O que está disponível hoje: o método publicado, o certificado do curso Certificação Técnica QNAP do responsável técnico, registros de bancada na página de projetos e o conteúdo técnico no Instagram @cfsj.tech.
+
+Perguntas frequentes
+## Dúvidas sobre suporte e manutenção
+
+### De quanto em quanto tempo devo fazer manutenção preventiva?
+
+Depende do ambiente e do uso. Locais com poeira, uso intenso ou equipamentos ligados o dia todo pedem intervalos menores. A avaliação indica a frequência adequada.
+
+### Limpeza resolve aquecimento?
+
+Muitas vezes ajuda, mas o aquecimento também pode vir de cooler com defeito, fluxo de ar ruim ou pasta térmica ressecada. A temperatura é medida antes e depois.
+
+### Vocês atendem empresas com contrato?
+
+A manutenção pode ser planejada de forma periódica. As condições são definidas em proposta para cada empresa.
+
+## Soluções relacionadas
+
+### Computadores e workstations
+
+Montagem, upgrade e diagnóstico.Ver solução
+
+### Redes e Wi-Fi
+
+Wi-Fi, roteadores, switches e cobertura.Ver solução
+
+### Energia e continuidade
+
+Nobreaks e desligamento controlado.Ver solução
+
+## Vamos entender o seu caso?
+
+Conte o que está acontecendo. A avaliação técnica vem antes de qualquer proposta.
+
+Preciso de suporte técnico
+
+---
+
+Fonte: https://cfsjtech.vercel.app/energia-e-continuidade
+
+Energia e continuidade operacional
+
+# Queda de energia não precisa virar perda de trabalho.
+
+Quedas e oscilações de energia desligam equipamentos de forma abrupta, corrompem arquivos e reduzem a vida útil do hardware. Um nobreak bem dimensionado dá tempo para salvar o trabalho e desligar com segurança.
+
+Conversar sobre energia e nobreak
+Conversar no WhatsApp
+
+Resumo
+A CFSJ TECH dimensiona e configura nobreaks para computadores, servidores, NAS e equipamentos de rede em Belo Horizonte, incluindo o desligamento controlado dos equipamentos. Instalações elétricas, como circuitos dedicados e aterramento, são feitas por profissional legalmente habilitado.
+
+O problema
+
+## Situações que levam a este serviço
+
+Desligamentos abruptos podem corromper arquivos e sistemas e danificar equipamentos. Em empresas, também interrompem atendimento, pagamentos e comunicação.
+
+- Equipamentos desligam a cada queda de energiaTrabalho perdido e arquivos corrompidos.
+
+- Nobreak que não segura a cargaComprado sem dimensionamento.
+
+- Servidor ou NAS sem desligamento controladoRisco para os dados armazenados.
+
+- Rede cai junto com a energiaInternet e sistemas indisponíveis.
+
+A solução
+
+## Como a CFSJ TECH resolve
+
+O dimensionamento considera o consumo dos equipamentos que precisam continuar ligados e o tempo necessário para salvar e desligar. Com isso, a CFSJ TECH indica o nobreak adequado.
+
+Na configuração, servidores e NAS são preparados para desligar de forma controlada quando a bateria estiver acabando. A rede elétrica do local é avaliada por profissional habilitado quando necessário.
+
+### Onde se aplica
+
+- Servidores, NAS e rack de rede
+
+- Computadores de trabalho
+
+- Roteador e equipamentos de internet
+
+- CFTV e gravadores
+
+Benefícios
+## Do recurso técnico ao resultado
+
+### Nobreak dimensionado
+
+Continuidade temporária para os equipamentos certos.
+
+### Desligamento controlado
+
+Menor risco de corromper dados.
+
+### Proteção da rede
+
+Internet e sistemas disponíveis durante quedas curtas.
+
+### Especificação clara
+
+Compra adequada, sem excesso.
+
+Escopo
+## O que fazemos e o que depende de parceiro
+
+Transparência sobre quem executa cada parte. Quando um item exige profissional legalmente habilitado ou empresa especializada, isso é dito antes da proposta.
+
+Escopo de Energia e continuidade
+|
+| Item | Quem executa | Observação
+
+| Levantamento de consumo e dimensionamento de nobreak | CFSJ TECH | —
+
+| Instalação de nobreak em tomada existente e configuração | CFSJ TECH | —
+
+| Desligamento controlado de servidores e NAS | CFSJ TECH | —
+
+| Circuitos dedicados, quadros elétricos e aterramento | Parceiro habilitado | Feitos por eletricista legalmente habilitado.
+
+| Geradores e sistemas de grande porte | Parceiro habilitado | Fornecedor especializado.
+
+Método
+## Primeiro a causa. Depois a correção.
+
+-
+### Entendimento da necessidade
+
+Você conta o que acontece, onde e desde quando. Para empresas, também o que depende daquele equipamento ou rede.
+
+-
+### Avaliação técnica
+
+Verificação do conjunto: equipamento, rede, energia e uso. Nada é trocado nesta etapa.
+
+-
+### Diagnóstico e planejamento
+
+As hipóteses são testadas. A conclusão vem de evidência, não de suposição.
+
+-
+### Proposta
+
+Você recebe o que foi encontrado, as alternativas, os riscos e o orçamento antes de aprovar.
+
+-
+### Execução
+
+O serviço aprovado é feito com organização, dentro do escopo combinado.
+
+-
+### Validação e acompanhamento
+
+Teste final com você e orientação de uso. Quando fizer sentido, revisões periódicas são planejadas.
+
+Evidências
+
+## O que você pode conferir
+
+A CFSJ TECH não publica nomes de clientes, números ou estudos de caso sem autorização. O que está disponível hoje: o método publicado, o certificado do curso Certificação Técnica QNAP do responsável técnico, registros de bancada na página de projetos e o conteúdo técnico no Instagram @cfsj.tech.
+
+Perguntas frequentes
+## Dúvidas sobre energia e continuidade
+
+### Por quanto tempo o nobreak mantém os equipamentos ligados?
+
+Depende da carga e da bateria. O dimensionamento define a autonomia necessária para salvar o trabalho e desligar com segurança; o objetivo não é manter tudo ligado por horas.
+
+### Vocês fazem a instalação elétrica?
+
+Não. Circuitos, quadros e aterramento são feitos por eletricista habilitado. A CFSJ TECH dimensiona, instala o nobreak em tomada existente e configura o desligamento.
+
+### Filtro de linha protege como um nobreak?
+
+Não. O filtro de linha não mantém os equipamentos ligados durante uma queda de energia.
+
+## Soluções relacionadas
+
+### Servidores e NAS
+
+Arquivos centralizados e compartilhados.Ver solução
+
+### Infraestrutura e cabeamento
+
+Racks, cabeamento e organização.Ver solução
+
+### Segurança de rede e CFTV
+
+Acessos, segmentação e câmeras IP.Ver solução
+
+## Vamos entender o seu caso?
+
+Conte o que está acontecendo. A avaliação técnica vem antes de qualquer proposta.
+
+Conversar sobre energia e nobreak
 
 ---
 
 Fonte: https://cfsjtech.vercel.app/qnap-nas
 
-NAS e backup
+NAS QNAP
 
-# Configuração de NAS QNAP e rotinas de backup.
+# Configuração de NAS QNAP para guardar, compartilhar e proteger arquivos.
 
-Preparação do NAS QNAP com volumes, pastas compartilhadas, usuários, permissões, backup, sincronização, alertas e boas práticas de manutenção. Atendimento em Belo Horizonte e região.
+Volumes, pastas compartilhadas, usuários, permissões, backup, sincronização e alertas, configurados de acordo com o uso real. Atendimento em Belo Horizonte e região.
 
-Um NAS é um equipamento de armazenamento ligado à rede que centraliza arquivos para várias pessoas e computadores. A CFSJ TECH instala e configura NAS QNAP e organiza rotinas de backup para residências e pequenas empresas.
+Solicitar configuração do NAS
 
-Serviços QNAP
+Resumo
+Um NAS é um equipamento de armazenamento ligado à rede que centraliza arquivos para várias pessoas e computadores. A CFSJ TECH instala e configura NAS QNAP e organiza rotinas de backup para residências e pequenas empresas. O responsável técnico concluiu o curso Certificação Técnica QNAP (QNAP Brasil, 2025).
 
-## Seu NAS preparado para armazenar, compartilhar e proteger dados.
+O que é feito
 
-O atendimento é indicado para residências, profissionais autônomos, pequenos negócios e ambientes que precisam centralizar arquivos, organizar backups e controlar acesso aos dados com mais segurança.
+## Do equipamento na caixa ao uso no dia a dia
 
 - Instalação física, inicialização e configuração básica do equipamento.
 
-- Configuração de volumes, pools de armazenamento e pastas compartilhadas.
+- Volumes, pools de armazenamento e pastas compartilhadas.
 
-- Criação de usuários, grupos, permissões e regras de acesso.
+- Usuários, grupos, permissões e regras de acesso.
 
-- Configuração de backup, sincronização e rotinas de proteção de dados.
+- Backup, sincronização e rotinas de proteção de dados.
 
-- Revisão de saúde dos discos, atualizações, alertas e boas práticas de manutenção.
+- Revisão de saúde dos discos, atualizações e alertas.
 
-Solicitar configuração QNAP
+- Teste de acesso e orientação para quem vai usar.
 
-Curso Certificação Técnica QNAP concluído.
-Certificado de conclusão de curso emitido pela QNAP Brasil em 16/03/2025, com carga horária de 12 horas, em nome do responsável técnico Cláudio Francisco dos Santos Júnior. Clique na imagem para ver o documento em tamanho original.
+Clique na imagem para ver o documento em tamanho original.
+
+Formação
+
+## Curso Certificação Técnica QNAP concluído
+
+Certificado de conclusão de curso emitido pela QNAP Brasil em 16/03/2025, com carga horária de 12 horas, em nome do responsável técnico Cláudio Francisco dos Santos Júnior.
+
+É um certificado de conclusão de curso. Não representa parceria comercial ou credenciamento da empresa pelo fabricante.
 
 Quando solicitar
-
-## Situações em que o serviço QNAP é indicado.
-
-O atendimento pode ser solicitado quando o NAS ainda precisa ser ativado, quando o armazenamento precisa ser reorganizado ou quando a operação exige revisão técnica.
+## Situações comuns
 
 ### Primeira configuração
 
-Ativação do NAS, rede, usuário administrador, volumes, pastas e permissões iniciais.
+Ativação, rede, usuário administrador, volumes, pastas e permissões iniciais.
 
 ### Backup e sincronização
 
-Planejamento de rotinas para reduzir risco de perda de dados em desktops, workstations ou ambientes locais.
+Rotinas para reduzir o risco de perda de dados de computadores e do próprio NAS.
 
-### Compartilhamento seguro
+### Compartilhamento organizado
 
-Organização de usuários, grupos e permissões para acesso aos arquivos em rede.
+Usuários, grupos e permissões para cada pessoa acessar o que precisa.
 
-### Manutenção e revisão
+### Revisão
 
-Verificação de discos, alertas, atualizações e serviços ativos para melhorar a confiabilidade operacional.
+Discos, alertas, atualizações e serviços ativos de um NAS que já está em uso.
 
-Fluxo de atendimento
+## Veja também
 
-## Configuração com etapas claras e validação final.
+### Servidores e NAS
 
-O objetivo é entregar um NAS funcional, organizado e compreensível para quem vai utilizar o armazenamento no dia a dia.
+Armazenamento central para empresas e residências.Ver solução
 
-1
+### Backup e proteção de dados
 
-### Levantamento
+Cópias em mais de um lugar e teste de restauração.Ver solução
 
-Identificação do modelo QNAP, quantidade de discos, capacidade, objetivo de uso e cenário de rede.
+### Guia: regra 3-2-1
 
-2
+Como organizar cópias que se protegem entre si.Ler o guia
 
-### Configuração
+## Informe o modelo do NAS e o que precisa configurar.
 
-Criação de volumes, pastas, usuários, permissões e rotinas compatíveis com o uso pretendido.
+Exemplo: "Tenho um QNAP com dois discos e preciso configurar backup, usuários e acesso pela rede."
 
-3
-
-### Proteção de dados
-
-Orientação de backup, sincronização, alertas e boas práticas para reduzir risco operacional.
-
-4
-
-### Validação
-
-Teste de acesso, revisão de permissões, verificação de alertas e orientação básica para operação.
-
-Solicitação objetiva
-
-## Informe o modelo do NAS e o que você precisa configurar.
-
-Exemplo: “Tenho um QNAP com dois discos e preciso configurar backup, usuários e acesso aos arquivos pela rede local.”
-
-Solicitar atendimento QNAP
+Solicitar configuração do NAS
 
 ---
 
-Fonte: https://cfsjtech.vercel.app/perguntas-frequentes
+Fonte: https://cfsjtech.vercel.app/para-empresas
+
+Para pequenas e médias empresas
+
+# TI que sustenta o atendimento, a venda e o trabalho do dia a dia.
+
+Quando a rede cai, um computador para ou um arquivo some, a empresa para junto. A CFSJ TECH avalia a sua infraestrutura, identifica os pontos frágeis e propõe o que resolver primeiro.
+
+Conversar sobre minha infraestrutura
+Falar no WhatsApp
+
+Resumo
+A CFSJ TECH atende pequenas e médias empresas de Belo Horizonte e região com infraestrutura e cabeamento, redes e Wi-Fi, servidores e NAS, backup, segurança de rede e CFTV, computadores, manutenção preventiva e corretiva e nobreaks. O trabalho começa por uma avaliação técnica e a proposta vem depois, com escopo claro.
+
+O impacto
+
+## Problemas de TI viram problemas de negócio
+
+Na maioria das pequenas empresas, a TI cresceu aos poucos: um roteador aqui, um computador ali, arquivos em pastas pessoais. Funciona até o dia em que não funciona.
+
+- Rede instável no horário de picoAtendimento, pagamentos e sistemas ficam lentos ou fora do ar.
+
+- Arquivos em computadores individuaisVersões diferentes e risco de perda quando um equipamento falha.
+
+- Sem backup testadoA recuperação depende de sorte.
+
+- Visitantes na mesma rede internaExposição desnecessária dos equipamentos da empresa.
+
+- Computadores sem manutençãoFalhas aparecem no pior momento.
+
+- Quedas de energiaDesligamentos abruptos e arquivos corrompidos.
+
+Da tecnologia ao resultado
+## O que cada solução entrega para a empresa
+
+Relação entre solução técnica e resultado para a empresa
+|
+| Solução | Resultado para a operação
+
+| Cabeamento e racks organizados | Organização, confiabilidade e manutenção mais rápida.
+
+| Rede planejada e segmentada | Controle de acesso, menos exposição e menos quedas.
+
+| Servidor de arquivos ou NAS | Informação centralizada e disponível para quem precisa.
+
+| Backup com teste de restauração | Capacidade de recuperar dados depois de uma falha.
+
+| Segurança de rede e CFTV | Acessos revisados e imagens disponíveis quando necessário.
+
+| Nobreak dimensionado | Continuidade temporária e desligamento controlado.
+
+| Manutenção preventiva | Redução da probabilidade de falhas.
+
+| Computadores dimensionados | Desempenho adequado à carga de trabalho.
+
+Como funciona
+## Da avaliação à proposta
+
+Para empresas, a avaliação também considera o que depende de cada equipamento e qual horário pode ser usado para intervenções.
+
+-
+### Entendimento da necessidade
+
+Você conta o que acontece, onde e desde quando. Para empresas, também o que depende daquele equipamento ou rede.
+
+-
+### Avaliação técnica
+
+Verificação do conjunto: equipamento, rede, energia e uso. Nada é trocado nesta etapa.
+
+-
+### Diagnóstico e planejamento
+
+As hipóteses são testadas. A conclusão vem de evidência, não de suposição.
+
+-
+### Proposta
+
+Você recebe o que foi encontrado, as alternativas, os riscos e o orçamento antes de aprovar.
+
+-
+### Execução
+
+O serviço aprovado é feito com organização, dentro do escopo combinado.
+
+-
+### Validação e acompanhamento
+
+Teste final com você e orientação de uso. Quando fizer sentido, revisões periódicas são planejadas.
+
+Acompanhamento
+
+## Manutenção planejada, não só chamados de emergência
+
+Depois do primeiro atendimento, a manutenção preventiva pode ser planejada de forma periódica, de acordo com a quantidade e o tipo de equipamento. As condições são definidas na proposta para cada empresa.
+
+Transparência de escopoServiços que exigem profissional legalmente habilitado, como instalação elétrica, são feitos por parceiros e informados antes da proposta. Cada página de solução tem a tabela "o que fazemos e o que depende de parceiro".
 
 Perguntas frequentes
-# Respostas diretas sobre o atendimento.
+## Dúvidas de empresas
 
-O que a CFSJ TECH faz, onde atende, como funciona o diagnóstico e como pedir uma avaliação.
+### Vocês atendem empresas de qualquer tamanho?
 
-## Sobre o atendimento
+O foco são pequenas e médias empresas, escritórios, consultórios e comércios de Belo Horizonte e região. A avaliação indica se o escopo é compatível.
 
-### O que a CFSJ TECH faz?
+### Precisamos parar o trabalho durante o serviço?
 
-É uma assistência técnica de Belo Horizonte que faz manutenção, limpeza, upgrade e montagem de PCs e workstations, diagnóstico de hardware, configuração de NAS QNAP e de rotinas de backup e avaliação e organização de redes e Wi-Fi para residências e pequenas empresas.
+Depende do serviço. O planejamento define o que pode ser feito com a operação funcionando e o que precisa de um horário combinado.
 
-### Onde a CFSJ TECH atende?
+### Vocês fazem contrato de manutenção?
 
-Em Belo Horizonte e região. O endereço é R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, CEP 30620-080.
+A manutenção preventiva pode ser planejada de forma periódica. As condições são definidas em proposta para cada empresa.
 
-### Como peço uma avaliação?
+## Vamos olhar a sua infraestrutura?
 
-O canal principal é o WhatsApp (31) 99769-7561. Também dá para enviar o pedido pelo formulário da página de contato, que chega por e-mail, ou mandar um Direct para @cfsj.tech no Instagram.
+Conte o tamanho da equipe, o que mais incomoda hoje e o que não pode parar.
 
-### O que devo informar no primeiro contato?
+Conversar sobre minha infraestrutura
 
-O modelo do equipamento, o sintoma, quando ele aparece, se houve troca recente de peças e o que você espera do serviço. Fotos ou vídeos do erro ajudam.
+---
 
-### Vocês trocam peças sem testar antes?
+Fonte: https://cfsjtech.vercel.app/para-residencias
 
-Não. O atendimento começa pela avaliação do conjunto. A troca só é indicada quando os testes apontam a causa, e só é feita depois da sua aprovação.
+Residências e profissionais
 
-### Como funciona o diagnóstico?
+# Seu computador e sua rede funcionando, sem tentativa e erro.
 
-Em cinco etapas: o sintoma é o que você observa; a hipótese é uma causa possível; o teste verifica a hipótese; o diagnóstico é a conclusão baseada em evidência; a correção é o serviço feito depois da sua aprovação. Hipótese não é tratada como diagnóstico.
+Você descreve o que está acontecendo. A CFSJ TECH investiga a causa, explica o que encontrou e só depois indica o que fazer, com o orçamento antes de qualquer serviço.
 
-### Quanto custa o serviço?
+Começar pelo sintoma
+Falar no WhatsApp
 
-O valor depende do equipamento e do que a avaliação encontrar. Por isso o orçamento é passado depois da análise do caso, antes de qualquer execução.
+Residências
+## Qual é o sintoma?
 
-## Computadores e workstations
+Escolha o que mais se parece com o seu caso.
 
-### Meu computador liga, mas não dá vídeo. O que pode ser?
+### Liga, mas não dá vídeo
 
-Pode envolver memória RAM, placa de vídeo, fonte, placa-mãe, processador, BIOS, cabo, monitor ou mau contato. Só os testes no equipamento separam a causa. Informe se os fans giram, se há bipe ou LED de erro e se já testou outro cabo ou monitor. Veja o diagnóstico guiado.
+Memória, placa de vídeo, fonte, placa-mãe ou cabo. Só o teste separa a causa.Ver orientação
 
-### Meu PC esquenta, trava ou desliga sozinho. Precisa de limpeza?
+### Esquenta, trava ou desliga
 
-Às vezes. Poeira, pasta térmica ressecada, cooler com defeito, fluxo de ar ruim ou fonte instável podem causar esses sintomas. A avaliação verifica temperatura e componentes antes de indicar limpeza, troca de pasta térmica ou outra correção.
+Poeira, cooler, pasta térmica ou fonte instável.Ver orientação
 
-### Vale a pena fazer upgrade em vez de comprar um PC novo?
+### Está lento
 
-Depende do gargalo e do uso. Quando o limite está no armazenamento ou na memória, um SSD ou mais RAM pode resolver a lentidão. Quando o investimento não compensa, a recomendação é dita de forma objetiva. Veja componentes e upgrades.
+Armazenamento, memória, temperatura ou configuração.Ver orientação
 
-### Vocês atendem workstations como a HP Z230?
+### Wi-Fi fraco ou caindo
 
-Sim. Manutenção, upgrade e diagnóstico de workstations profissionais, incluindo a HP Z230 e similares.
+Posição do roteador, interferência ou equipamento inadequado.Ver redes e Wi-Fi
 
-## NAS, backup e redes
+### Fotos e documentos sem cópia
 
-### Vocês configuram NAS QNAP?
+Um único disco guardando tudo é um risco.Ver backup
 
-Sim. Instalação, volumes, pastas compartilhadas, usuários, permissões, backup, sincronização e revisão de alertas. O responsável técnico concluiu o curso Certificação Técnica QNAP, da QNAP Brasil, em 2025. Veja NAS e backup.
+### Vou montar ou fazer upgrade
 
-### Por que ter backup se o computador está funcionando?
+Compatibilidade e gargalo verificados antes da compra.Ver computadores
 
-Porque um disco pode falhar sem aviso, e arquivos também se perdem por exclusão acidental ou vírus. Manter cópias em mais de um lugar reduz o risco de perda.
+Profissionais
 
-### O Wi-Fi não chega em todos os cômodos. Vocês resolvem?
+## Desempenho, armazenamento e conectividade para quem produz
 
-A avaliação verifica onde o sinal chega, a posição do roteador e os pontos que precisam de cabo ou de outro ponto de acesso, e então indica a solução. Informe em quais cômodos o sinal falha.
+Engenharia, arquitetura, edição de vídeo e foto, desenvolvimento e escritórios em casa têm exigências diferentes do uso doméstico.
 
-Não achou sua dúvida?
-## Pergunte direto.
+- Workstation adequada à carga: processador, memória, armazenamento e placa de vídeo equilibrados para o software que você usa. Computadores e workstations.
 
-Mande sua pergunta pelo WhatsApp ou pelo Direct do @cfsj.tech.
-Perguntar no WhatsApp
+- Arquivos grandes organizados: NAS ou armazenamento dedicado, com backup. Servidores e NAS.
+
+- Conexão estável para trabalhar: cabo onde importa e Wi-Fi planejado. Redes e Wi-Fi.
+
+- Energia: nobreak para não perder trabalho em quedas. Energia e continuidade.
+
+Conversar sobre meus requisitos
+
+Como funciona
+## Primeiro a causa. Depois a correção.
+
+-
+### Entendimento da necessidade
+
+Você conta o que acontece, onde e desde quando. Para empresas, também o que depende daquele equipamento ou rede.
+
+-
+### Avaliação técnica
+
+Verificação do conjunto: equipamento, rede, energia e uso. Nada é trocado nesta etapa.
+
+-
+### Diagnóstico e planejamento
+
+As hipóteses são testadas. A conclusão vem de evidência, não de suposição.
+
+-
+### Proposta
+
+Você recebe o que foi encontrado, as alternativas, os riscos e o orçamento antes de aprovar.
+
+-
+### Execução
+
+O serviço aprovado é feito com organização, dentro do escopo combinado.
+
+-
+### Validação e acompanhamento
+
+Teste final com você e orientação de uso. Quando fizer sentido, revisões periódicas são planejadas.
+
+## Descreva o problema em poucas linhas.
+
+Modelo do equipamento, o que acontece e desde quando. O resto a gente pergunta.
+
+Solicitar avaliação técnica
+
+---
+
+Fonte: https://cfsjtech.vercel.app/projetos
+
+Projetos e bancada
+
+# Como o trabalho é feito na prática.
+
+Estudos de caso com nome de cliente só são publicados com autorização. Enquanto isso, esta página mostra o método, as ferramentas e registros de bancada, sempre sem dados de clientes.
+
+Registros de bancada
+## Antes de montar, conferir
+
+Placa-mãe conferida sobre embalagem antiestática antes da montagem: soquete, slots e conectores inspecionados.
+
+Desktop montado com cabos organizados. Etiquetas e números de série desfocados.
+
+Ferramentas e método
+
+## Medir antes de concluir
+
+O diagnóstico separa sintoma, hipótese, teste, diagnóstico e correção. Hipótese não é tratada como certeza.
+
+- Multímetro: tensões e continuidade em fontes, cabos e conectores.
+
+- Osciloscópio: apoio em verificações de sinais quando o defeito exige.
+
+- Testes de inicialização e estabilidade: memória, armazenamento e temperatura sob carga.
+
+Demonstrações
+
+## Conteúdo técnico no Instagram
+
+No perfil @cfsj.tech há vídeos e carrosséis com procedimentos reais de bancada, explicações sobre diagnóstico, upgrade, armazenamento e redes.
+
+Ver o Instagram @cfsj.tech
+
+Por que não há estudos de caso aqui?Porque publicar o caso de um cliente exige autorização dele e cuidado com dados, rostos, etiquetas e números de série. Os casos entram nesta página conforme forem autorizados.
+
+Central de conhecimento
+## Guias escritos a partir do dia a dia da bancada
+
+Computadores e workstations
+### Computador liga, mas não dá vídeo: o que pode ser
+
+Hipóteses comuns, o que observar e por que testar antes de trocar peças.Ler o guia
+
+Computadores e workstations
+### HD ou SSD: como saber o que seu computador usa e quando vale trocar
+
+A diferença, como verificar no Windows e quando a troca faz sentido.Ler o guia
+
+Backup e proteção de dados
+### Regra 3-2-1 de backup: o que é e como aplicar
+
+Três cópias, duas mídias, uma fora do local, aplicada a casas e empresas.Ler o guia
+
+Redes e Wi-Fi
+### Wi-Fi com sinal cheio e internet lenta: por que acontece
+
+Barrinhas cheias não garantem conexão boa. Veja as causas mais comuns.Ler o guia
+
+## Quer o mesmo cuidado no seu equipamento?
+
+Solicite uma avaliação técnica.
+
+Solicitar avaliação técnica
 
 ---
 
 Fonte: https://cfsjtech.vercel.app/sobre
 
 Sobre a CFSJ TECH
-# Suporte técnico com diagnóstico antes da troca.
 
-A CFSJ TECH é uma assistência técnica de Belo Horizonte que atende residências e pequenas empresas em três frentes: PCs e workstations, NAS e backup e redes e Wi-Fi.
+# Uma empresa de tecnologia que começa pelo diagnóstico.
 
-CFSJ TECHSuporte técnico e soluções em TI em Belo Horizonte.
-Como trabalhamos
-## Antes de aprovar o serviço, você recebe uma explicação clara do problema, das alternativas e dos riscos.
+A CFSJ TECH é uma empresa de tecnologia de Belo Horizonte que atende empresas, profissionais e residências com infraestrutura de TI, redes, servidores e armazenamento, backup, segurança, computadores, suporte e energia.
 
-O processo começa pelo entendimento do sintoma e segue para testes, orçamento coerente e execução somente depois da sua autorização.
-Você pode solicitar montagem, upgrade, limpeza técnica, troca de pasta térmica, substituição de hardware, desoxidação de contatos, diagnóstico avançado, configuração de NAS QNAP e backup e avaliação de rede e Wi-Fi.
-PCsWorkstationsNAS e backupRedes e Wi-FiDiagnóstico
+Posicionamento
+
+## Resolver a causa, não o sintoma
+
+O atendimento parte de uma regra simples: avaliar o conjunto antes de qualquer procedimento. O sintoma é o que você percebe; a causa pode estar no equipamento, na rede, na energia ou na forma de uso.
+
+Por isso, a proposta só vem depois da avaliação, com o que foi encontrado, as alternativas e os riscos explicados em linguagem clara. Quando um investimento não compensa, isso é dito.
+
+A CFSJ TECH também deixa claro o que executa diretamente e o que depende de parceiro legalmente habilitado, como instalações elétricas.
+
+Metodologia
+## Sintoma, hipótese, teste, diagnóstico e correção
+
+Hipótese não é tratada como diagnóstico. A conclusão vem de evidência.
+
+-
+### Entendimento da necessidade
+
+Você conta o que acontece, onde e desde quando. Para empresas, também o que depende daquele equipamento ou rede.
+
+-
+### Avaliação técnica
+
+Verificação do conjunto: equipamento, rede, energia e uso. Nada é trocado nesta etapa.
+
+-
+### Diagnóstico e planejamento
+
+As hipóteses são testadas. A conclusão vem de evidência, não de suposição.
+
+-
+### Proposta
+
+Você recebe o que foi encontrado, as alternativas, os riscos e o orçamento antes de aprovar.
+
+-
+### Execução
+
+O serviço aprovado é feito com organização, dentro do escopo combinado.
+
+-
+### Validação e acompanhamento
+
+Teste final com você e orientação de uso. Quando fizer sentido, revisões periódicas são planejadas.
 
 Quem atende
+
 ## Cláudio Francisco dos Santos Júnior
 
-Responsável técnico da CFSJ TECH. Concluiu o curso Certificação Técnica QNAP, da QNAP Brasil, em 16/03/2025, com carga horária de 12 horas. O certificado está publicado na página de NAS e backup.
+Responsável técnico da CFSJ TECH.
+
+Concluiu o curso Certificação Técnica QNAP, da QNAP Brasil, em 16/03/2025, com carga horária de 12 horas. O certificado está publicado na página de NAS QNAP. Trata-se de um certificado de conclusão de curso, não de uma parceria comercial com o fabricante.
+
+No Instagram @cfsj.tech, a CFSJ TECH publica conteúdo técnico sobre diagnóstico, manutenção, armazenamento e redes.
+
+Compromissos
+## O que orienta o trabalho
+
+### Transparência
+
+O cliente entende o problema, as alternativas, os riscos e o escopo antes de aprovar.
+
+### Rigor técnico
+
+Causas, medições e resultados não são inventados. O que é hipótese é tratado como hipótese.
+
+### Cuidado com dados
+
+Fotos de serviço publicadas não mostram rostos, etiquetas, números de série ou dados de clientes.
 
 Como verificar
-## Dados da empresa em um só lugar.
+## Dados da empresa
 
 ### Endereço
 
-R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, CEP 30620-080.
+R. João Alexandre Píres, 730
+Milionários, Belo Horizonte, MG
+CEP 30620-080
 
 ### Canais oficiais
 
-WhatsApp (31) 99769-7561 e Instagram @cfsj.tech.
+WhatsApp (31) 99769-7561
+Instagram @cfsj.tech
 
-### Método publicado
+### Área de atendimento
 
-Sintoma, hipótese, teste, diagnóstico e correção. Veja a metodologia e os compromissos.
+Belo Horizonte e região metropolitana.
 
-### Clareza
+## Vamos conversar sobre o seu caso?
 
-O atendimento começa pelo sintoma e avança para a recomendação técnica.
+A avaliação técnica é o primeiro passo.
 
-### Rigor
-
-Hipótese não é tratada como diagnóstico. A conclusão vem dos testes.
-
-### Critério
-
-Peças e serviços são recomendados com base em compatibilidade, risco e custo-benefício.
+Solicitar avaliação técnica
 
 ---
 
-Fonte: https://cfsjtech.vercel.app/metodologia
+Fonte: https://cfsjtech.vercel.app/perguntas-frequentes
 
-Metodologia
-# Um processo simples para transformar sintomas em decisão técnica.
+Perguntas frequentes
 
-Cada fase reduz incerteza e ajuda o cliente a entender o caminho recomendado.
+# Respostas diretas sobre o atendimento.
 
-01
+Quem é a CFSJ TECH, onde atende, como funciona a avaliação, orçamento, atendimento a empresas, manutenção, escopo e parceiros.
 
-## Triagem
+## Sobre a CFSJ TECH
 
-Coleta do sintoma, configuração do equipamento, histórico de manutenção e objetivo do cliente.
-02
+### Quem é a CFSJ TECH?
 
-## Diagnóstico
+Uma empresa de tecnologia de Belo Horizonte que atende empresas, profissionais e residências com infraestrutura de TI, redes e Wi-Fi, servidores e NAS, backup, segurança de rede e CFTV, computadores e workstations, suporte e manutenção e energia (nobreaks).
 
-Inspeção física, testes de inicialização, temperatura, memória, armazenamento, fonte, contatos e comportamento elétrico.
-03
+### Onde a CFSJ TECH atende?
 
-## Direcionamento
+Em Belo Horizonte e região metropolitana. O endereço é R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, CEP 30620-080.
 
-Explicação do provável problema, alternativas, riscos e custo-benefício de cada caminho.
-04
+### Qual é o diferencial do atendimento?
 
-## Execução
+A avaliação do conjunto antes de qualquer procedimento. O método separa sintoma, hipótese, teste, diagnóstico e correção, e peças ou equipamentos só são trocados quando os testes apontam a causa.
 
-Montagem, upgrade, limpeza, troca de pasta térmica, substituição ou desoxidação conforme aprovado.
-05
+## Avaliação e orçamento
 
-## Validação
+### Como peço uma avaliação técnica?
 
-Teste final e orientação preventiva para reduzir recorrência do problema.
+Pelo formulário da página de contato, pelo WhatsApp (31) 99769-7561 ou pelo Direct do @cfsj.tech. Informe o equipamento ou ambiente, o que está acontecendo e desde quando.
 
-Comece pela triagem
-## Informe o sintoma principal do equipamento.
+### Como funciona o processo de atendimento?
 
-A primeira mensagem deve dizer o que acontece, quando acontece e se houve alguma alteração recente de hardware.Enviar solicitação
+Entendimento da necessidade, avaliação técnica, diagnóstico e planejamento, proposta, execução do que foi aprovado e validação final com você.
 
----
+### Quanto custa um serviço?
 
-Fonte: https://cfsjtech.vercel.app/institucional
+O valor depende do equipamento ou do ambiente e do que a avaliação encontrar. O orçamento é apresentado antes de qualquer execução, e nada é feito sem a sua aprovação.
 
-Institucional
-# Uma assistência técnica que começa pelo diagnóstico.
+## Empresas e manutenção
 
-Missão, visão, valores e compromissos da CFSJ TECH com quem confia o computador, os dados e a rede ao atendimento.
+### Vocês atendem empresas?
 
-## Missão
+Sim. Pequenas e médias empresas, escritórios, consultórios e comércios, com rede, servidores, backup, segurança, computadores, manutenção e energia. Veja a página para empresas.
 
-Resolver problemas de computadores, armazenamento e redes com diagnóstico claro, execução responsável e recomendação proporcional à necessidade real do cliente.
+### Vocês fazem manutenção periódica?
 
-## Visão
+A manutenção preventiva pode ser planejada de forma periódica, de acordo com a quantidade e o tipo de equipamento. As condições são definidas em proposta.
 
-Ser referência em Belo Horizonte em suporte técnico com diagnóstico antes da troca de peças.
+### Vocês atendem residências?
 
-## Valores
+Sim. Computadores, notebooks, Wi-Fi, backup e workstations para residências e profissionais. Veja a página residências e profissionais.
 
-Transparência, precisão diagnóstica, segurança, ética, organização de bancada e respeito ao orçamento do cliente.
+## Escopo e parceiros
 
-Compromissos
-## O que o cliente pode esperar.
+### O que a CFSJ TECH faz diretamente?
 
-### Sem troca aleatória
+Avaliação técnica, configuração de redes, Wi-Fi, servidores e NAS, backup, segurança de rede e CFTV, organização de racks e cabeamento de rede, manutenção, montagem e upgrade de computadores e dimensionamento e configuração de nobreaks. Cada página de solução tem uma tabela de escopo.
 
-O diagnóstico orienta a decisão antes da substituição de peças.
+### O que depende de parceiros?
 
-### Comunicação objetiva
+Serviços que exigem profissional legalmente habilitado ou empresa especializada, como instalações elétricas, obras, recuperação de dados de disco com dano físico e reparo de placas em nível de componente. Isso é informado antes da proposta.
 
-O cliente entende sintomas, riscos e possibilidades de solução.
+### A CFSJ TECH é certificada pela QNAP?
 
-### Escopo claro
+O responsável técnico concluiu o curso Certificação Técnica QNAP, da QNAP Brasil, em 2025 (certificado de conclusão de curso, 12 horas). Não se trata de parceria comercial com o fabricante. O certificado está na página de NAS QNAP.
 
-PCs e workstations, NAS e backup e redes e Wi-Fi. O que estiver fora disso é dito no primeiro contato.
+## Não encontrou a sua dúvida?
 
-### Cuidado com hardware
+Pergunte direto pelo formulário ou pelo WhatsApp.
 
-Limpeza, manuseio, desoxidação e montagem com critério técnico.
+Enviar minha dúvida
 
 ---
 
-Fonte: https://cfsjtech.vercel.app/produtos
+Fonte: https://cfsjtech.vercel.app/diagnostico
 
-Componentes
-# Orientação para comprar a peça certa.
+Diagnóstico guiado
 
-Antes de investir em hardware, é necessário verificar compatibilidade, gargalo real e custo-benefício.
+# Comece pelo sintoma.
 
-## SSD e armazenamento
+Escolha a situação mais parecida com a sua. Cada uma traz hipóteses comuns e o que informar no pedido para acelerar a avaliação.
 
-Escolha de SSD SATA, NVMe, HD e estratégia de organização de dados.Foco: desempenho e confiabilidade
+Importante
+Um sintoma pode ter mais de uma causa. As orientações abaixo são hipóteses; o diagnóstico só é fechado depois dos testes no equipamento.
 
-## Memória RAM
+## Liga, mas não dá vídeo
 
-Capacidade, frequência, canais, compatibilidade e uso real.Foco: multitarefa e estabilidade
+Pode envolver memória RAM, placa de vídeo, fonte, placa-mãe, processador, BIOS, cabo, monitor ou mau contato.
 
-## Fonte
+- Informe se os ventiladores giram.
+- Informe se há bipe ou LED de erro.
+- Informe se já testou outro monitor ou cabo.
 
-Dimensionamento, qualidade, conectores, segurança e margem para upgrade.Foco: proteção do sistema
+Ler o guia completo
 
-## Refrigeração
+Solicitar análise
 
-Coolers, fans, fluxo de ar, pasta térmica e controle de temperatura.Foco: vida útil
+## Esquenta, trava ou desliga
 
-## GPU
+Pode exigir limpeza técnica, troca de pasta térmica, revisão do fluxo de ar, do cooler ou da fonte e teste de estabilidade.
 
-Compatibilidade física, consumo, fonte, ventilação e objetivo de uso.Foco: desempenho equilibrado
+- Informe quando ocorre.
+- Informe se acontece em jogos, edição ou uso leve.
+- Informe há quanto tempo não faz limpeza.
 
-## Workstations
+Solicitar manutenção
 
-Upgrades para plataformas profissionais, incluindo HP Z230 e similares.Foco: produtividade e longevidade
+## Está lento ou limitado
 
-Antes de comprar
-## Envie a configuração e o objetivo.
+Pode ser gargalo de SSD, RAM, armazenamento cheio, temperatura, hardware antigo ou configuração inadequada.
 
-Assim é possível indicar se o upgrade faz sentido ou se existe um gargalo mais importante.Pedir orientação
+- Informe a configuração do computador.
+- Informe o uso principal.
+- Informe o orçamento aproximado, se já tiver.
+
+Ler: HD ou SSD
+
+Planejar upgrade
+
+## Workstation sem desempenho
+
+Manutenção, upgrade e diagnóstico de plataformas profissionais, como a HP Z230, com foco em estabilidade.
+
+- Informe o modelo exato.
+- Informe processador, RAM e armazenamento.
+- Informe o software ou a carga de trabalho.
+
+Solicitar atendimento
+
+## Wi-Fi fraco ou internet instável
+
+Pode envolver posição do roteador, interferência, falta de cabo ou de outro ponto de acesso, ou a própria conexão da operadora.
+
+- Informe em quais cômodos o sinal falha.
+- Informe o modelo do roteador, se souber.
+- Informe se por cabo a internet também fica lenta.
+
+Ler: sinal cheio e internet lenta
+
+Solicitar avaliação
+
+## Arquivos sem cópia
+
+Arquivos importantes em um único computador ou disco correm risco de perda por falha, exclusão acidental ou vírus.
+
+- Informe onde os arquivos ficam hoje.
+- Informe o volume aproximado.
+- Informe se já existe alguma cópia.
+
+Ler: regra 3-2-1
+
+Planejar backup
+
+Como pedir atendimento
+
+## Uma mensagem boa acelera o diagnóstico
+
+Informe o modelo do equipamento, o sintoma, quando o problema aparece, se houve troca recente de peças e o resultado que você espera.
+
+Exemplo"Olá, CFSJ TECH. Tenho um desktop com Ryzen 5, 16 GB de RAM e SSD. Ele liga, mas não dá vídeo. Já testei outro cabo HDMI."
+
+Montar meu pedido
+
+---
+
+Fonte: https://cfsjtech.vercel.app/conhecimento
+
+Central de conhecimento
+
+# Guias para entender o problema antes de gastar.
+
+Explicações sem jargão, escritas a partir do dia a dia da bancada. Elas ajudam a levantar hipóteses; o diagnóstico definitivo depende da avaliação do equipamento.
+
+## Guias
+
+Computadores e workstations
+### Computador liga, mas não dá vídeo: o que pode ser
+
+Hipóteses comuns, o que observar e por que testar antes de trocar peças.Ler o guia
+
+Computadores e workstations
+### HD ou SSD: como saber o que seu computador usa e quando vale trocar
+
+A diferença, como verificar no Windows e quando a troca faz sentido.Ler o guia
+
+Backup e proteção de dados
+### Regra 3-2-1 de backup: o que é e como aplicar
+
+Três cópias, duas mídias, uma fora do local, aplicada a casas e empresas.Ler o guia
+
+Redes e Wi-Fi
+### Wi-Fi com sinal cheio e internet lenta: por que acontece
+
+Barrinhas cheias não garantem conexão boa. Veja as causas mais comuns.Ler o guia
+
+## Ferramentas de orientação
+
+### Diagnóstico guiado
+
+Escolha o sintoma e veja as hipóteses e o que informar no pedido.Começar pelo sintoma
+
+### Perguntas frequentes
+
+Região atendida, avaliação, orçamento, escopo e parceiros.Ver respostas
+
+## Não encontrou a resposta?
+
+Pergunte direto. A orientação inicial ajuda a entender se o caso precisa de avaliação.
+
+Enviar minha dúvida
+
+---
+
+Fonte: https://cfsjtech.vercel.app/pc-liga-mas-nao-da-video
+
+Guia · Computadores
+
+# Computador liga, mas não dá vídeo: o que pode ser
+
+Os ventiladores giram, as luzes acendem e a tela continua preta. Veja as hipóteses mais comuns, o que observar antes de pedir ajuda e por que o teste vem antes da troca de peças.
+
+Por Cláudio Francisco dos Santos Júnior, responsável técnico da CFSJ TECH.
+
+Resposta curta
+Quando o computador liga mas não exibe imagem, a causa pode estar no cabo ou no monitor, na memória RAM, na placa de vídeo, na fonte, na placa-mãe ou no processador. Os sinais do próprio computador (bipes e LEDs de diagnóstico) ajudam a levantar hipóteses, mas só testes com o equipamento confirmam a causa.
+
+## Comece pelo mais simples
+
+Antes de suspeitar de uma peça interna, vale descartar o caminho até a tela:
+
+- O monitor está ligado e na entrada correta (HDMI, DisplayPort ou VGA)?
+
+- O cabo funciona em outro equipamento?
+
+- Se o computador tem placa de vídeo dedicada, o cabo está ligado nela, e não na saída da placa-mãe?
+
+## Observe os sinais do computador
+
+Muitas placas-mãe indicam falhas na inicialização com sequências de bipes ou LEDs de diagnóstico (geralmente identificados como CPU, DRAM, VGA e BOOT). O significado varia entre fabricantes e modelos, por isso a referência é sempre o manual da placa. Anote o que acontece: quantos bipes, qual LED fica aceso e se o computador reinicia sozinho.
+
+## As hipóteses mais comuns
+
+### Memória RAM
+
+Mau contato ou módulo com defeito estão entre as causas frequentes de computador sem imagem. Contatos oxidados também podem causar o problema.
+
+### Placa de vídeo
+
+Falha da placa, alimentação insuficiente ou encaixe incorreto no slot.
+
+### Fonte de alimentação
+
+Uma fonte pode ligar os ventiladores e ainda assim não entregar as tensões corretas. Por isso "ligar" não prova que a fonte está boa.
+
+### Placa-mãe, processador e BIOS
+
+Defeitos na placa-mãe, problemas no processador ou incompatibilidade de BIOS (por exemplo, depois de trocar o processador) também impedem a inicialização.
+
+## Por que não trocar peças "no chute"
+
+Trocar componente por componente até o problema sumir custa caro e pode não resolver, porque mais de uma causa produz o mesmo sintoma. No atendimento da CFSJ TECH, o caminho é: sintoma, hipótese, teste, diagnóstico e correção. Medições com multímetro, por exemplo, ajudam a verificar a alimentação antes de condenar uma peça.
+
+## O que informar ao pedir atendimento
+
+- Se os ventiladores giram e se há luzes acesas.
+
+- Se há bipes ou LED de diagnóstico, e qual.
+
+- Se já testou outro cabo ou monitor.
+
+- Se houve troca de peça, queda de energia ou limpeza recente.
+
+Precisa de ajuda com esse problema?Veja computadores e workstations ou solicite uma avaliação técnica.
+
+---
+
+Fonte: https://cfsjtech.vercel.app/hd-ou-ssd
+
+Guia · Computadores
+
+# HD ou SSD: como saber o que seu computador usa e quando vale trocar
+
+O tipo de armazenamento influencia muito o tempo para ligar o computador e abrir programas. Veja a diferença, como descobrir o que você tem no Windows e quando a troca faz sentido.
+
+Por Cláudio Francisco dos Santos Júnior, responsável técnico da CFSJ TECH.
+
+Resposta curta
+O HD guarda dados em discos que giram e é mais lento; o SSD usa memória eletrônica, sem partes móveis, e responde muito mais rápido. Em computadores que ainda usam HD para o sistema, trocar por SSD costuma reduzir bastante o tempo de inicialização e de abertura de programas. Para guardar grande volume de arquivos, o HD ainda pode fazer sentido.
+
+## A diferença em uma frase
+
+O HD (disco rígido) lê e grava dados com uma cabeça que se move sobre discos girando. O SSD não tem partes móveis: por isso acessa os dados com muito mais rapidez e é menos sensível a impactos.
+
+## Como descobrir o que seu computador usa (Windows)
+
+- Abra o Gerenciador de Tarefas (Ctrl + Shift + Esc).
+
+- Vá na aba Desempenho.
+
+- Clique em cada "Disco": o tipo aparece como HDD ou SSD.
+
+Outra forma é pesquisar "Desfragmentar e otimizar unidades" no menu Iniciar: a coluna "Tipo de mídia" mostra "Unidade de disco rígido" ou "Unidade de estado sólido".
+
+## Quando a troca por SSD faz sentido
+
+- O sistema operacional está em um HD e o computador demora para ligar e abrir programas.
+
+- O Gerenciador de Tarefas mostra o disco em 100% de uso com frequência, mesmo em tarefas simples.
+
+- O restante do computador (processador e memória) ainda atende o seu uso.
+
+Se o gargalo estiver em outro componente, por exemplo pouca memória RAM ou superaquecimento, o SSD sozinho não resolve. Por isso a avaliação vem antes da compra.
+
+## Onde o HD ainda serve
+
+Para guardar grande volume de arquivos que não precisam de acesso rápido, como acervo de fotos e vídeos, o HD ainda oferece mais capacidade pelo mesmo investimento. Uma configuração comum é SSD para o sistema e programas e HD para arquivos.
+
+## Cuidados na troca
+
+- Faça backup antes de qualquer mudança no armazenamento.
+
+- Verifique a compatibilidade: SSD SATA ou NVMe, conforme a placa-mãe ou o notebook.
+
+- Planeje como o sistema será transferido ou reinstalado.
+
+Quer saber se o upgrade compensa no seu caso?Veja computadores e workstations ou solicite uma avaliação técnica.
+
+---
+
+Fonte: https://cfsjtech.vercel.app/backup-regra-3-2-1
+
+Guia · Backup
+
+# Regra 3-2-1 de backup: o que é e como aplicar
+
+Ter "um backup" nem sempre é suficiente. A regra 3-2-1 é uma forma simples de organizar cópias para que um único problema não leve todos os seus arquivos.
+
+Por Cláudio Francisco dos Santos Júnior, responsável técnico da CFSJ TECH.
+
+Resposta curta
+A regra 3-2-1 recomenda manter três cópias dos dados (o original e mais duas), em dois tipos de mídia diferentes, com uma das cópias fora do local onde estão os originais. Assim, uma falha de disco, um furto, um incêndio ou um vírus dificilmente atinge todas as cópias ao mesmo tempo.
+
+## O que cada número significa
+
+### 3 cópias
+
+O arquivo original e mais duas cópias. Com uma cópia só, um problema na cópia e no original ao mesmo tempo significa perda.
+
+### 2 tipos de mídia
+
+Por exemplo, o disco do computador e um NAS, ou um disco externo e um serviço de nuvem. Mídias diferentes reduzem o risco de uma mesma falha atingir as duas.
+
+### 1 cópia fora do local
+
+Uma cópia em outro endereço ou em nuvem protege contra eventos que afetam o local inteiro, como furto, incêndio ou inundação.
+
+## Exemplo em uma residência
+
+- Fotos e documentos no computador (original).
+
+- Cópia automática em um disco externo ou NAS em casa.
+
+- Cópia em um serviço de nuvem.
+
+## Exemplo em uma pequena empresa
+
+- Arquivos centralizados em um servidor ou NAS (original).
+
+- Backup automático para outro dispositivo local.
+
+- Cópia fora da empresa, em nuvem ou em mídia guardada em outro endereço.
+
+## O passo que costuma faltar: testar a restauração
+
+Um backup só tem valor se puder ser recuperado. Vale restaurar alguns arquivos de tempos em tempos para confirmar que a cópia está completa e legível, e verificar se a rotina automática continua rodando.
+
+## Erros comuns
+
+- Guardar a única cópia no mesmo disco ou no mesmo móvel do computador.
+
+- Deixar o disco de backup sempre conectado, exposto aos mesmos problemas do computador.
+
+- Não saber quais pastas estão sendo copiadas.
+
+- Confiar que a sincronização com a nuvem é backup: se um arquivo é apagado ou corrompido, a sincronização pode replicar o problema. Verifique se o serviço guarda versões anteriores.
+
+Quer montar uma rotina de backup?Veja backup e proteção de dados ou solicite uma avaliação técnica.
+
+---
+
+Fonte: https://cfsjtech.vercel.app/wifi-sinal-cheio-internet-lenta
+
+Guia · Redes
+
+# Wi-Fi com sinal cheio e internet lenta: por que acontece
+
+As barrinhas mostram a força do sinal entre o aparelho e o roteador, não a qualidade da internet. Veja as causas mais comuns e como investigar.
+
+Por Cláudio Francisco dos Santos Júnior, responsável técnico da CFSJ TECH.
+
+Resposta curta
+Sinal cheio indica que o aparelho recebe bem o rádio do roteador, mas a velocidade também depende de interferência de redes vizinhas, quantidade de aparelhos conectados, capacidade do roteador, configuração da rede e da própria conexão com a operadora. Medir com cabo e sem cabo ajuda a separar um problema do Wi-Fi de um problema da internet.
+
+## O que as barrinhas medem
+
+O indicador de sinal mostra a intensidade do rádio recebido. Ele não mostra quanto desse sinal está sendo disputado por outros aparelhos e redes, nem se a conexão do roteador com a internet está boa.
+
+## Causas comuns
+
+### Interferência e canais congestionados
+
+Em prédios e áreas com muitas redes, várias delas podem usar os mesmos canais, principalmente na faixa de 2,4 GHz. A faixa de 5 GHz costuma ter mais canais livres, com alcance menor.
+
+### Muitos aparelhos conectados
+
+Celulares, TVs, câmeras e computadores dividem a mesma rede. Atualizações e vídeos em alta resolução podem ocupar boa parte da capacidade.
+
+### Roteador inadequado ou mal posicionado
+
+Roteadores dentro de armários, no chão ou atrás de televisores perdem desempenho. Equipamentos antigos podem não acompanhar a velocidade contratada.
+
+### Problema na internet, não no Wi-Fi
+
+Se a lentidão também aparece com o computador ligado por cabo ao roteador, a causa provavelmente está na conexão com a operadora ou no próprio roteador.
+
+## Como investigar
+
+- Meça a velocidade com um computador ligado por cabo ao roteador.
+
+- Meça pelo Wi-Fi perto do roteador e depois no cômodo com problema.
+
+- Compare os resultados em horários diferentes.
+
+Se por cabo está bom e pelo Wi-Fi não, o problema está na rede sem fio. Se por cabo também está ruim, vale verificar o roteador e falar com a operadora.
+
+## O que costuma resolver
+
+- Reposicionar o roteador em local central e elevado.
+
+- Usar cabo nos equipamentos fixos (computador de trabalho, TV, videogame).
+
+- Adicionar pontos de acesso ligados por cabo onde o sinal não chega bem.
+
+- Separar a rede de visitantes da rede principal.
+
+Repetidores podem ajudar em alguns casos, mas também podem reduzir o desempenho, dependendo da distância e de como são instalados.
+
+Quer uma avaliação da sua rede?Veja redes e Wi-Fi ou solicite uma avaliação técnica.
 
 ---
 
 Fonte: https://cfsjtech.vercel.app/contato
 
 Contato
-# Peça uma avaliação técnica.
 
-Informe o equipamento, o sintoma ou o objetivo. O WhatsApp é o canal principal de atendimento.
+# Solicitar avaliação técnica
+
+Conte o que precisa ser resolvido. A CFSJ TECH responde pelo contato que você informar e combina a avaliação. O orçamento vem antes de qualquer serviço.
 
 ## WhatsApp
 
-Canal principal. Abre uma conversa com a mensagem inicial pronta.(31) 99769-7561
+Canal principal de atendimento.
+(31) 99769-7561
 
 ## Instagram
 
-Também é possível mandar uma mensagem pelo Direct do perfil.Enviar Direct para @cfsj.tech
+Mensagem pelo Direct do perfil.
+Enviar Direct para @cfsj.tech
 
 ## Endereço
 
 R. João Alexandre Píres, 730
 Milionários, Belo Horizonte, MG
-CEP 30620-080Abrir no mapa
+CEP 30620-080
+Abrir no mapa
 
-## Informações que aceleram o atendimento
-
-- Modelo do equipamento.
-- Processador, memória RAM, SSD ou HD, placa de vídeo e fonte, se souber.
-- Sintoma principal e quando ocorre.
-- Peças trocadas recentemente ou manutenção anterior.
-- Fotos ou vídeos do erro, se possível.
-Proteja seus dadosAvise se há arquivos importantes no equipamento antes de qualquer intervenção em armazenamento.
+O que acontece depoisA CFSJ TECH responde pelo contato informado, tira dúvidas e combina a avaliação técnica. A proposta com o orçamento vem antes de qualquer execução.
 
 ---
 
@@ -737,7 +2543,7 @@ Encarregado pelo tratamento de dados (LGPD, art. 41): [preencher nome]. Contato:
 
 Este site não usa cookies, não tem ferramentas de análise de tráfego, pixels de anúncio nem cadastro.
 
-O formulário de contato tem duas opções. Em "Enviar pedido", os dados digitados (nome, contato para retorno, tipo de atendimento, equipamento, sintoma e urgência) são enviados por e-mail à CFSJ TECH através do serviço Resend; o site não guarda esses dados em banco de dados. Em "Prefiro enviar pelo WhatsApp", o site só monta a mensagem e abre o WhatsApp no seu aparelho, e os dados só chegam à CFSJ TECH se você decidir enviá-la.
+O formulário de contato tem duas opções. Em "Enviar pedido", os dados digitados (perfil, nome, contato para retorno, assunto e descrição) são enviados por e-mail à CFSJ TECH através do serviço Resend; o site não guarda esses dados em banco de dados. Em "Prefiro enviar pelo WhatsApp", o site só monta a mensagem e abre o WhatsApp no seu aparelho, e os dados só chegam à CFSJ TECH se você decidir enviá-la.
 
 Como qualquer site, a hospedagem registra dados técnicos de acesso (como endereço IP, data e hora e navegador) para segurança e funcionamento. Esse registro é feito pelo provedor de hospedagem, conforme a política dele.
 

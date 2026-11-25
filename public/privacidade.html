@@ -23,15 +23,15 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="CFSJ TECH: suporte técnico e soluções em TI. PCs, workstations, NAS e backup e redes em Belo Horizonte e região.">
+  <meta property="og:image:alt" content="CFSJ TECH: suporte técnico e soluções em TI em Belo Horizonte e região.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/logo-192.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="alternate" type="text/plain" href="llms.txt" title="Resumo do site para modelos de linguagem">
   <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -78,50 +78,72 @@
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-  <header class="site-header" data-header>
+  <header class="site-header surface-dark" data-header>
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="CFSJ TECH, página inicial">
-          <span class="brand-mark"><img src="assets/images/logo-96.webp" alt="" width="52" height="52"></span>
-          <span class="brand-text"><strong>CFSJ TECH</strong><small>PCs • Workstations • NAS e redes</small></span>
-        </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" data-nav-toggle>
-        <span></span><span></span><span></span>
-        <span class="sr-only">Abrir menu</span>
-      </button>
-      <nav class="primary-nav" id="primary-navigation" data-nav aria-label="Navegação principal">
-        <a class="nav-link" href="index.html">Início</a>
-        <a class="nav-link" href="servicos.html">Serviços</a>
-        <a class="nav-link" href="diagnostico.html">Diagnóstico</a>
-        <a class="nav-link" href="solucoes.html">Workstations</a>
-        <a class="nav-link" href="qnap-nas.html">NAS e backup</a>
-        <a class="nav-link" href="perguntas-frequentes.html">Perguntas</a>
-        <a class="nav-link" href="sobre.html">Sobre</a>
-        <a class="nav-link" href="contato.html">Contato</a>
+        <img src="assets/images/logo-96.webp" alt="" width="40" height="40">
+        <span class="brand-name"><strong>CFSJ TECH</strong><span>Infraestrutura e suporte em TI</span></span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu-principal" data-menu-button><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-menu"></use></svg><span>Menu</span></button>
+      <nav class="nav" id="menu-principal" aria-label="Navegação principal" data-nav>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <button class="nav-toggle-sub" type="button" aria-expanded="false" aria-controls="sub-solucoes" data-submenu-button>Soluções <svg class="icon chev" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chevron"></use></svg></button>
+            <ul class="submenu" id="sub-solucoes" data-submenu>
+            <li><a href="infraestrutura-de-ti.html" data-cta="menu-solucao" data-label="infraestrutura-de-ti"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-rack"></use></svg><strong>Infraestrutura e cabeamento</strong><span>Racks, cabeamento e organização</span></a></li>
+            <li><a href="redes-e-conectividade.html" data-cta="menu-solucao" data-label="redes-e-conectividade"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-wifi"></use></svg><strong>Redes e Wi-Fi</strong><span>Wi-Fi, roteadores, switches e cobertura</span></a></li>
+            <li><a href="servidores-e-armazenamento.html" data-cta="menu-solucao" data-label="servidores-e-armazenamento"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-server"></use></svg><strong>Servidores e NAS</strong><span>Arquivos centralizados e compartilhados</span></a></li>
+            <li><a href="backup-e-protecao-de-dados.html" data-cta="menu-solucao" data-label="backup-e-protecao-de-dados"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-backup"></use></svg><strong>Backup e proteção de dados</strong><span>Cópias, rotinas e recuperação</span></a></li>
+            <li><a href="seguranca-e-cftv.html" data-cta="menu-solucao" data-label="seguranca-e-cftv"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-shield"></use></svg><strong>Segurança de rede e CFTV</strong><span>Acessos, segmentação e câmeras IP</span></a></li>
+            <li><a href="computadores-e-workstations.html" data-cta="menu-solucao" data-label="computadores-e-workstations"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-desktop"></use></svg><strong>Computadores e workstations</strong><span>Montagem, upgrade e diagnóstico</span></a></li>
+            <li><a href="suporte-e-manutencao.html" data-cta="menu-solucao" data-label="suporte-e-manutencao"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-wrench"></use></svg><strong>Suporte e manutenção</strong><span>Preventiva, corretiva e limpeza</span></a></li>
+            <li><a href="energia-e-continuidade.html" data-cta="menu-solucao" data-label="energia-e-continuidade"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-power"></use></svg><strong>Energia e continuidade</strong><span>Nobreaks e desligamento controlado</span></a></li>
+            <li><a class="submenu-all" href="solucoes.html">Ver todas as soluções</a></li>
+            </ul>
+          </li>
+          <li><a class="nav-link" href="para-empresas.html">Empresas</a></li>
+          <li><a class="nav-link" href="para-residencias.html">Residências</a></li>
+          <li><a class="nav-link" href="projetos.html">Projetos</a></li>
+          <li class="nav-item">
+            <button class="nav-toggle-sub" type="button" aria-expanded="false" aria-controls="sub-conhecimento" data-submenu-button>Conhecimento <svg class="icon chev" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chevron"></use></svg></button>
+            <ul class="submenu submenu-sm" id="sub-conhecimento" data-submenu>
+            <li><a href="conhecimento.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-book"></use></svg><strong>Artigos e guias</strong><span>Explicações sem jargão</span></a></li>
+            <li><a href="diagnostico.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-pulse"></use></svg><strong>Diagnóstico guiado</strong><span>Comece pelo sintoma</span></a></li>
+            <li><a href="perguntas-frequentes.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chat"></use></svg><strong>Perguntas frequentes</strong><span>Atendimento, orçamento e escopo</span></a></li>
+            </ul>
+          </li>
+          <li><a class="nav-link" href="sobre.html">Sobre</a></li>
+          <li><a class="nav-link" href="contato.html">Contato</a></li>
+        </ul>
+        <div class="nav-mobile-cta">
+          <a class="btn btn-primary" href="contato.html" data-cta="cta-menu-mobile">Solicitar avaliação técnica</a>
+          <a class="btn btn-secondary" href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Tenho%20uma%20d%C3%BAvida%20sobre%20meus%20dados%20pessoais." target="_blank" rel="noopener noreferrer" data-cta="whatsapp" data-label="menu-mobile"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-whatsapp"></use></svg> WhatsApp (31) 99769-7561</a>
+        </div>
       </nav>
-      <a class="header-cta" href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Tenho%20uma%20d%C3%BAvida%20sobre%20meus%20dados%20pessoais." target="_blank" rel="noopener noreferrer" data-cta="whatsapp-header">WhatsApp</a>
+      <a class="btn btn-primary header-cta" href="contato.html" data-cta="cta-header">Solicitar avaliação</a>
     </div>
   </header>
 
   <main id="conteudo">
     <nav class="breadcrumbs" aria-label="Trilha de navegação"><div class="container"><ol><li><a href="index.html">Início</a></li><li aria-current="page">Privacidade</li></ol></div></nav>
 
-<section class="page-hero"><div class="container narrow"><span class="eyebrow">Privacidade</span><h1>Política de privacidade</h1><p>Como a CFSJ TECH trata dados pessoais neste site e no atendimento, de acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018). Última atualização: 25/11/2026.</p></div></section>
+<section class="page-header surface-dark"><div class="container"><span class="eyebrow">Privacidade</span><h1>Política de privacidade</h1><p class="lead">Como a CFSJ TECH trata dados pessoais neste site e no atendimento, de acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018). Última atualização: 25/11/2026.</p></div></section>
 
-<section class="section"><div class="container narrow legal-text">
+<section class="section"><div class="container-narrow legal">
   <h2>1. Quem é o controlador</h2>
   <p>CFSJ TECH, R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, CEP 30620-080. Razão social: [preencher]. CNPJ: [preencher].</p>
   <p>Encarregado pelo tratamento de dados (LGPD, art. 41): [preencher nome]. Contato: WhatsApp (31) 99769-7561.</p>
 
   <h2>2. O que este site coleta</h2>
   <p>Este site não usa cookies, não tem ferramentas de análise de tráfego, pixels de anúncio nem cadastro.</p>
-  <p>O formulário de contato tem duas opções. Em "Enviar pedido", os dados digitados (nome, contato para retorno, tipo de atendimento, equipamento, sintoma e urgência) são enviados por e-mail à CFSJ TECH através do serviço Resend; o site não guarda esses dados em banco de dados. Em "Prefiro enviar pelo WhatsApp", o site só monta a mensagem e abre o WhatsApp no seu aparelho, e os dados só chegam à CFSJ TECH se você decidir enviá-la.</p>
+  <p>O formulário de contato tem duas opções. Em "Enviar pedido", os dados digitados (perfil, nome, contato para retorno, assunto e descrição) são enviados por e-mail à CFSJ TECH através do serviço Resend; o site não guarda esses dados em banco de dados. Em "Prefiro enviar pelo WhatsApp", o site só monta a mensagem e abre o WhatsApp no seu aparelho, e os dados só chegam à CFSJ TECH se você decidir enviá-la.</p>
   <p>Como qualquer site, a hospedagem registra dados técnicos de acesso (como endereço IP, data e hora e navegador) para segurança e funcionamento. Esse registro é feito pelo provedor de hospedagem, conforme a política dele.</p>
 
   <h2>3. Dados tratados no atendimento</h2>
   <p>Quando você entra em contato pelo WhatsApp ou pelo Instagram, a CFSJ TECH recebe os dados que você enviar: nome, telefone ou perfil, descrição do equipamento e do problema, fotos e vídeos. Se o atendimento for presencial ou o equipamento for entregue, também podem ser tratados endereço e dados necessários ao orçamento e ao serviço.</p>
 
   <h2>4. Para que os dados são usados</h2>
-  <ul class="check-list">
+  <ul >
     <li>Responder ao seu contato e fazer o orçamento (procedimentos preliminares de contrato, art. 7º, V).</li>
     <li>Executar o serviço contratado (execução de contrato, art. 7º, V).</li>
     <li>Cumprir obrigações legais e fiscais (art. 7º, II).</li>
@@ -149,47 +171,51 @@
 
   </main>
 
-  <a class="floating-whatsapp" href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Tenho%20uma%20d%C3%BAvida%20sobre%20meus%20dados%20pessoais." target="_blank" rel="noopener noreferrer" aria-label="Pedir avaliação técnica pelo WhatsApp" data-cta="whatsapp-flutuante">
-    <span>Pedir avaliação</span>
-  </a>
-
-  <footer class="site-footer">
+  <a class="whatsapp-fab" href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Tenho%20uma%20d%C3%BAvida%20sobre%20meus%20dados%20pessoais." target="_blank" rel="noopener noreferrer" aria-label="Conversar com a CFSJ TECH no WhatsApp" data-cta="whatsapp" data-label="flutuante"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-whatsapp"></use></svg></a>
+  <footer class="site-footer surface-dark">
     <div class="container footer-grid">
-      <div>
-        <a class="brand footer-brand" href="index.html" aria-label="CFSJ TECH, página inicial">
-          <span class="brand-mark"><img src="assets/images/logo-96.webp" alt="" width="52" height="52"></span>
-          <span class="brand-text"><strong>CFSJ TECH</strong><small>PCs • Workstations • NAS e redes</small></span>
+      <div class="footer-about">
+        <a class="brand" href="index.html" aria-label="CFSJ TECH, página inicial">
+          <img src="assets/images/logo-96.webp" alt="" width="40" height="40" loading="lazy">
+          <span class="brand-name"><strong>CFSJ TECH</strong><span>Infraestrutura e suporte em TI</span></span>
         </a>
-        <p class="footer-copy">Assistência técnica em Belo Horizonte e região. Diagnóstico antes da troca de peças para PCs e workstations, configuração de NAS e backup e redes para casa e pequenas empresas.</p>
+        <p>Empresa de tecnologia de Belo Horizonte. Infraestrutura, redes, servidores, backup, segurança, computadores e suporte para empresas e residências, com diagnóstico antes da troca.</p>
       </div>
       <div>
-        <h2 class="footer-title">Navegação</h2>
-        <div class="footer-links">
-          <a href="index.html">Início</a>
-          <a href="servicos.html">Serviços</a>
-          <a href="diagnostico.html">Diagnóstico</a>
-          <a href="solucoes.html">Workstations</a>
-          <a href="qnap-nas.html">NAS e backup</a>
-          <a href="perguntas-frequentes.html">Perguntas</a>
-          <a href="sobre.html">Sobre</a>
-          <a href="contato.html">Contato</a>
-          <a href="metodologia.html">Metodologia</a>
-          <a href="produtos.html">Componentes e upgrades</a>
-          <a href="institucional.html">Institucional</a>
-          <a href="links.html">Links do Instagram</a>
-          <a href="privacidade.html">Privacidade</a>
-          <a href="termos-de-uso.html">Termos de uso</a>
-        </div>
-      </div>
-      <div>
-        <h2 class="footer-title">Atendimento</h2>
-        <ul class="footer-contact">
-          <li><span>Endereço:</span> <a href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Jo%C3%A3o%20Alexandre%20P%C3%ADres%2C%20730%2C%20Milion%C3%A1rios%2C%20Belo%20Horizonte%2C%20MG%2C%2030620-080" target="_blank" rel="noopener noreferrer" data-cta="mapa-footer">R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, 30620-080</a></li>
-          <li><span>Região:</span> Belo Horizonte e região metropolitana</li>
-          <li><span>WhatsApp:</span> <a href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica." target="_blank" rel="noopener noreferrer" data-cta="whatsapp-footer">(31) 99769-7561</a></li>
-          <li><span>Instagram:</span> <a href="https://www.instagram.com/cfsj.tech/" target="_blank" rel="noopener noreferrer me" data-cta="instagram-footer">@cfsj.tech</a></li>
+        <h2>Soluções</h2>
+        <ul>
+          <li><a href="infraestrutura-de-ti.html">Infraestrutura e cabeamento</a></li>
+          <li><a href="redes-e-conectividade.html">Redes e Wi-Fi</a></li>
+          <li><a href="servidores-e-armazenamento.html">Servidores e NAS</a></li>
+          <li><a href="backup-e-protecao-de-dados.html">Backup e proteção de dados</a></li>
+          <li><a href="seguranca-e-cftv.html">Segurança de rede e CFTV</a></li>
+          <li><a href="computadores-e-workstations.html">Computadores e workstations</a></li>
+          <li><a href="suporte-e-manutencao.html">Suporte e manutenção</a></li>
+          <li><a href="energia-e-continuidade.html">Energia e continuidade</a></li>
         </ul>
-        <a class="footer-cta" href="contato.html">Pedir avaliação técnica</a>
+      </div>
+      <div>
+        <h2>Empresa</h2>
+        <ul>
+          <li><a href="para-empresas.html">Para empresas</a></li>
+          <li><a href="para-residencias.html">Residências e profissionais</a></li>
+          <li><a href="projetos.html">Projetos e bancada</a></li>
+          <li><a href="sobre.html">Sobre a CFSJ TECH</a></li>
+          <li><a href="conhecimento.html">Central de conhecimento</a></li>
+          <li><a href="perguntas-frequentes.html">Perguntas frequentes</a></li>
+          <li><a href="privacidade.html">Política de privacidade</a></li>
+          <li><a href="termos-de-uso.html">Termos de uso</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Atendimento</h2>
+        <ul class="footer-contact">
+          <li><a href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica." target="_blank" rel="noopener noreferrer" data-cta="whatsapp" data-label="rodape">WhatsApp (31) 99769-7561</a></li>
+          <li><a href="https://www.instagram.com/cfsj.tech/" target="_blank" rel="noopener noreferrer me" data-cta="instagram" data-label="rodape">Instagram @cfsj.tech</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Jo%C3%A3o%20Alexandre%20P%C3%ADres%2C%20730%2C%20Milion%C3%A1rios%2C%20Belo%20Horizonte%2C%20MG%2C%20CEP%2030620-080" target="_blank" rel="noopener noreferrer" data-cta="mapa" data-label="rodape">R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, CEP 30620-080</a></li>
+          <li>Belo Horizonte e região metropolitana</li>
+          <li><a href="contato.html">Solicitar avaliação técnica</a></li>
+        </ul>
       </div>
     </div>
     <div class="container footer-bottom">
@@ -197,6 +223,5 @@
       <span>Responsável técnico: Cláudio Francisco dos Santos Júnior.</span>
     </div>
   </footer>
-  <script src="assets/js/site.js" defer></script>
 </body>
 </html>
