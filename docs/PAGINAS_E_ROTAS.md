@@ -1,17 +1,15 @@
 # Páginas e rotas
 
-| Página | Função | Indexada |
+Mapa completo e decisões em `docs/REDESIGN_2026-11.md`, seção 4.
+
+| Grupo | Páginas | Indexadas |
 |---|---|---|
-| `index.html` | Home: três frentes, sintomas, método, confiança, perguntas rápidas | Sim |
-| `servicos.html` | Montagem, upgrade, manutenção, diagnóstico, NAS e backup (`#nas-backup`), redes (`#redes`) | Sim |
-| `diagnostico.html` | Diagnóstico guiado por sintoma (`#sem-video`, `#aquecimento`, `#lento`, `#workstation`, `#rede-backup`) | Sim |
-| `solucoes.html` | Desktops e workstations | Sim |
-| `qnap-nas.html` | NAS QNAP e backup, com o certificado do curso (`#certificado`) | Sim |
-| `perguntas-frequentes.html` | FAQ com respostas diretas (FAQPage) | Sim |
-| `sobre.html` | Empresa, responsável (`#fundador`) e como verificar | Sim |
-| `contato.html` | WhatsApp, Direct, endereço e formulário | Sim |
-| `metodologia.html`, `institucional.html`, `produtos.html` | Conteúdo de apoio | Sim |
-| `privacidade.html`, `termos-de-uso.html` | LGPD e termos (rascunho) | Sim |
-| `links.html` | Página para o link da bio do Instagram | Não |
-| `portfolio.html` | Redireciona para Serviços | Não |
-| `404.html`, `500.html`, `em-construcao.html` | Erros e aviso | Não |
+| Início | `index.html` | Sim |
+| Soluções | `solucoes.html` e 8 páginas: `infraestrutura-de-ti`, `redes-e-conectividade`, `servidores-e-armazenamento`, `backup-e-protecao-de-dados`, `seguranca-e-cftv`, `computadores-e-workstations`, `suporte-e-manutencao`, `energia-e-continuidade`; `qnap-nas.html` | Sim |
+| Público | `para-empresas.html`, `para-residencias.html` (`#profissionais`) | Sim |
+| Prova | `projetos.html`, `sobre.html` (`#metodo`, `#fundador`) | Sim |
+| Conhecimento | `conhecimento.html`, `diagnostico.html`, `perguntas-frequentes.html` e 4 guias | Sim |
+| Contato e legal | `contato.html`, `privacidade.html`, `termos-de-uso.html` | Sim |
+| Instagram | `links.html` | Não |
+| Erros | `404.html`, `500.html` | Não |
+| Redirecionadas | `servicos`, `portfolio`, `institucional`, `metodologia`, `produtos`, `em-construcao` | Não |
