@@ -6,7 +6,7 @@
 //   CONTACT_FROM    opcional; padrão "CFSJ TECH <onboarding@resend.dev>"
 // Sem as variáveis, responde 503 e o site oferece o WhatsApp.
 
-const LIMITS = { nome: 80, contato: 120, tipo: 80, equipamento: 160, mensagem: 2000, urgencia: 80 };
+const LIMITS = { perfil: 40, nome: 80, contato: 120, tipo: 80, equipamento: 160, mensagem: 2000, urgencia: 80 };
 const recent = new Map(); // limite simples por IP dentro da mesma instância
 const WINDOW_MS = 10 * 60 * 1000;
 const MAX_PER_WINDOW = 5;
@@ -64,7 +64,7 @@ module.exports = async (req, res) => {
   const data = {};
   for (const [key, max] of Object.entries(LIMITS)) data[key] = clean(body[key], max);
   if (!data.nome || !data.contato || !data.tipo || !data.mensagem) {
-    return res.status(400).json({ ok: false, erro: 'Preencha nome, contato para retorno, tipo de atendimento e sintoma.' });
+    return res.status(400).json({ ok: false, erro: 'Preencha nome, contato para retorno, assunto e descrição.' });
   }
 
   const apiKey = process.env.RESEND_API_KEY;
@@ -74,6 +74,7 @@ module.exports = async (req, res) => {
   }
 
   const rows = [
+    ['Perfil', data.perfil || '-'],
     ['Nome', data.nome],
     ['Contato para retorno', data.contato],
     ['Tipo de atendimento', data.tipo],
