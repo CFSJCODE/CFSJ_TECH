@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-11-25
+
+### Alterado
+- Posicionamento em camadas: PCs e workstations, NAS e backup, redes e Wi-Fi. Removido "exclusivamente desktops".
+- Menção à QNAP corrigida para "curso Certificação Técnica QNAP concluído".
+- Endereço e WhatsApp confirmados no rodapé, contato e dados estruturados.
+- Fonte do sistema no lugar do Google Fonts; imagens em WebP com tamanhos responsivos.
+- Portfólio (que mostrava "em construção") passa a redirecionar para Serviços.
+
+### Adicionado
+- Gerador `scripts/build_site.py`, JSON-LD completo, Open Graph e `og-image.png`, trilha de navegação.
+- Páginas: perguntas frequentes, links do Instagram, privacidade, termos de uso, 500.
+- Arquivos: favicon.ico, apple-touch-icon, manifest.webmanifest, security.txt, humans.txt, llms-full.txt gerado.
+- `vercel.json`, `site.config.json`, workflows de qualidade, CodeQL e disponibilidade, Dependabot, CODEOWNERS, `.editorconfig`.
+
 ## 2026-06-25
 
 ### Alterado

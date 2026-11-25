@@ -1037,3 +1037,6 @@ main :where(
 .legal-text h2 { margin: 34px 0 10px; font-size: 1.45rem; }
 .legal-text p + p, .legal-text ul { margin-top: 10px; }
 .links-title { font-size: clamp(1.8rem, 6vw, 2.4rem); }
+.container.narrow > h2 { margin-bottom: 18px; }
+.contact-channel address { font-style: normal; color: var(--muted); }
+@media (max-width: 760px) { body:has(.floating-whatsapp) { padding-bottom: 84px; } }
