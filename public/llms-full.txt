@@ -2108,6 +2108,8 @@ Cláudio Francisco dos Santos Júnior é graduando em Engenharia de Computação
 
 Sua trajetória articula prática profissional, formação acadêmica e pesquisa aplicada. Na CFSJ TECH, conduz o projeto, a montagem, a configuração e a validação de workstations e servidores, além de consultorias em redes residenciais e corporativas, organização de ativos tecnológicos e suporte a usuários e pequenas organizações. Na universidade, dedica-se à pesquisa em Inteligência Artificial e Visão Computacional aplicadas à inspeção de infraestruturas industriais.
 
+Seu primeiro contato formal com a informática remonta a 2015, com a conclusão do curso de Operador de Computador da YesBras (115 horas-aula), dedicado aos fundamentos de Windows, Word, PowerPoint, Internet e digitação. Desde então, a formação técnica foi ampliada de modo contínuo, combinando cursos, eventos e prática profissional.
+
 Seus principais interesses técnicos envolvem sistemas embarcados, IoT, Inteligência Artificial, Edge AI, robótica e integração hardware-software.
 
 Formação
@@ -2125,15 +2127,17 @@ Formação que integra computação, matemática aplicada, eletrônica, arquitet
 
 -
 
-2025 – 2026
+2023 – 2026
 
-### Formação complementar em hardware, redes e eletrônica
+### Formação complementar em hardware, redes, sistemas e eletrônica
 
 Cursos e treinamentos técnicos
 
 Em paralelo à graduação, aprofundou a base prática que sustenta sua atuação profissional. Concluiu a Academia do Hardware, do Instituto Alpha (200 horas, 2025), dedicada à montagem e manutenção de desktops e notebooks, à instalação de sistemas Windows e Linux e à montagem de redes cabeadas e sem fio, e o curso Kingston Maker de montagem de computadores (17 horas, 2026), voltado a compatibilidade de componentes, configuração e otimização.
 
-No campo do armazenamento e das redes, concluiu o curso Certificação Técnica QNAP (QNAP Brasil, 12 horas, 2025) e o treinamento ConnectSIX 2025, da SIXCORE (8 horas), que abordou inspeção profunda de pacotes (DPI) com UniFi e otimização de redes sem fio Mikrotik com CAPsMAN. Na eletrônica, concluiu o treinamento de Introdução ao Design de Placas de Circuito Impresso da Plataforma Robô Lúdico, com foco em esquemáticos, layout, posicionamento de componentes e dimensionamento de trilhas.
+No campo do armazenamento e das redes, concluiu o curso Certificação Técnica QNAP (QNAP Brasil, 12 horas, 2025) e o treinamento ConnectSIX 2025, da SIXCORE (8 horas), que abordou inspeção profunda de pacotes (DPI) com UniFi e otimização de redes sem fio Mikrotik com CAPsMAN. Em redes e segurança da informação, participou do 2º Workshop CCNA, da Gustavo Kalau Treinamento (5 horas, 2023), dedicado a redes e protocolos, e da 12ª edição da BHack Conference (18 horas, 2023). Em sistemas operacionais, frequentou o treinamento "Getting Started with Linux Fundamentals (RH104)", da Red Hat Academy (2025).
+
+Na eletrônica, concluiu o treinamento de Introdução ao Design de Placas de Circuito Impresso da Plataforma Robô Lúdico, com foco em esquemáticos, layout, posicionamento de componentes e dimensionamento de trilhas.
 
 -
 
@@ -2144,6 +2148,8 @@ No campo do armazenamento e das redes, concluiu o curso Certificação Técnica 
 Escola SESI Barreiro General Onésimo Becker de Araújo
 
 Formação com ênfase técnica em Ciências Exatas e Tecnologia, voltada ao raciocínio analítico, ao pensamento computacional e à modelagem de soluções para problemas complexos.
+
+Idioma: inglês em nível intermediário, curso concluído na Seed Centro Bilíngue em 2023 (288 horas-aula).
 
 Distinções: Aluno Destaque e Destaque Trajetória Escolar (2024). Certificações nas Olimpíadas de Astronomia (2018 e 2023) e de Biotecnologia.
 
@@ -2196,7 +2202,7 @@ out. 2022 – jul. 2023 · Contagem, MG
 
 codeBuddy (atual SuperGeeks)
 
-Mediação técnico-pedagógica em programa de iniciação tecnológica para jovens de 8 a 15 anos, abrangendo lógica de programação em ambiente visual (Scratch) e introdução a sistemas embarcados e microcontroladores (Arduino). Emprego de metodologias ativas baseadas em projetos, com adaptação da complexidade dos módulos às faixas etárias e aos níveis de proficiência dos participantes.
+Mediação técnico-pedagógica em programa de iniciação tecnológica para jovens de 8 a 15 anos, abrangendo lógica de programação em ambiente visual (Scratch) e introdução a sistemas embarcados e microcontroladores (Arduino). Antes do estágio, concluiu o próprio curso de robótica e programação da Code Buddy, em 2022. Emprego de metodologias ativas baseadas em projetos, com adaptação da complexidade dos módulos às faixas etárias e aos níveis de proficiência dos participantes.
 
 Pesquisa e desenvolvimento
 
@@ -2255,6 +2261,8 @@ ESP32, Arduino, Raspberry Pi, FreeRTOS, C/C++, sensores, comunicação sem fio, 
 
 Python, OpenCV, PyTorch, YOLO, FastAPI, Deep Learning, Transfer Learning e pipelines de treinamento e inferência.
 
+IdiomasPortuguês (nativo) e inglês (intermediário).
+
 Em aprofundamentoFirmware para ESP32, sistemas em tempo real, fusão sensorial, LiDAR, navegação autônoma, EKF-SLAM, visão computacional e computação de alto desempenho.
 
 Extensão e liderança
@@ -2264,7 +2272,7 @@ Extensão e liderança
 
 - PUC Minas: participação em projetos de extensão, como o Hub de Extensão (HUB PROEX) e o ImersãoTec.
 
-- Robótica educacional: suporte técnico à equipe Teen Wolf na FIRST LEGO League (FLL) e participação no material de formação "Primeiros Passos – UNEARTHED – Explore", da FIRST LEGO League Explore (2026), voltado à condução de atividades educacionais e ao desenvolvimento de equipes na metodologia FIRST.
+- Robótica educacional: suporte técnico à equipe Teen Wolf na FIRST LEGO League (FLL) e participação no material de formação "Primeiros Passos – UNEARTHED – Explore", da FIRST LEGO League Explore (2026), voltado à condução de atividades educacionais e ao desenvolvimento de equipes na metodologia FIRST. Participou ainda da masterclass "O Futuro é Agora", do programa Da Lousa à Robótica (RCS Educação & Tecnologia, 3 horas, 2025), sobre oportunidades e carreira docente em robótica educacional.
 
 ## Precisa de suporte técnico ou infraestrutura de TI?
 
