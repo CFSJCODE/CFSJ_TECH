@@ -96,7 +96,7 @@
     menuButton.setAttribute('aria-expanded', String(open));
     menuButton.querySelector('span').textContent = open ? 'Fechar' : 'Menu';
     var use = menuButton.querySelector('use');
-    if (use) use.setAttribute('href', 'assets/icons.svg#' + (open ? 'i-close' : 'i-menu'));
+    if (use) use.setAttribute('href', '#' + (open ? 'i-close' : 'i-menu'));
     nav.classList.toggle('is-open', open);
     document.body.classList.toggle('nav-open', open);
     if (!open) closeSubmenus();
