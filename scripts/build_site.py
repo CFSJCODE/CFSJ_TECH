@@ -602,8 +602,11 @@ def solution_main(s: dict) -> str:
         f'      <div class="card"><h3>{esc(f)}</h3><p>{esc(b[0].upper() + b[1:])}.</p></div>' for f, b in s["benefits"])
     rows = []
     for item, kind, note in s["scope"]:
-        badge = ('<span class="badge badge-direct">CFSJ TECH</span>' if kind == "D"
-                 else '<span class="badge badge-partner">Parceiro habilitado</span>')
+        badge = {
+            "D": '<span class="badge badge-direct">CFSJ TECH</span>',
+            "DP": '<span class="badge badge-direct">CFSJ TECH</span> <span class="badge badge-partner">e parceiro</span>',
+            "P": '<span class="badge badge-partner">Parceiro especializado</span>',
+        }[kind]
         rows.append(f"          <tr><td>{esc(item)}</td><td>{badge}</td><td>{esc(note) if note else '—'}</td></tr>")
     steps = NL.join(f"      <li><h3>{esc(t)}</h3><p>{esc(d)}</p></li>" for t, d in METHOD)
     faqs = NL.join(
@@ -622,6 +625,12 @@ def solution_main(s: dict) -> str:
     if s.get("article"):
         art = next(a for a in ARTICLES if a["slug"] + ".html" == s["article"])
         extra += f'      <p>Leia também: <a href="{s["article"]}">{esc(art["title"])}</a>.</p>\n'
+    if s.get("photo"):
+        f, w, h, alt, cap = s["photo"]
+        extra += (f'      <figure class="figure mt-5"><img src="assets/images/{f}.webp" '
+                  f'srcset="assets/images/{f}-400.webp 400w, assets/images/{f}.webp {w}w" '
+                  f'sizes="(max-width: 860px) 92vw, 640px" alt="{esc(alt)}" width="{w}" height="{h}" loading="lazy" decoding="async">'
+                  f'<figcaption>{esc(cap)} <span class="proof-seal">Foto real de serviço · CFSJ TECH · dados de clientes desfocados</span></figcaption></figure>\n')
     tipo = quote(s["tipo"])
     slug = s["slug"]
     return f"""  <main id="conteudo" data-service="{slug}">
@@ -683,7 +692,7 @@ def solution_main(s: dict) -> str:
 
 <section class="section" aria-labelledby="escopo">
   <div class="container">
-    <div class="section-head"><span class="eyebrow">Escopo</span><h2 id="escopo">O que fazemos e o que depende de parceiro</h2><p>Transparência sobre quem executa cada parte. Quando um item exige profissional legalmente habilitado ou empresa especializada, isso é dito antes da proposta.</p></div>
+    <div class="section-head"><span class="eyebrow">Escopo</span><h2 id="escopo">O que fazemos e o que depende de parceiro</h2><p>Transparência sobre quem executa cada parte. \"CFSJ TECH e parceiro\" indica que o serviço é feito pela CFSJ TECH e, conforme o porte, com parceiro. Quando um item exige parceiro especializado ou profissional legalmente habilitado, isso é dito antes da proposta.</p></div>
     <div class="table-wrap">
       <table class="scope">
         <caption class="sr-only">Escopo de {esc(s['nav'])}</caption>

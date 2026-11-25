@@ -3,9 +3,9 @@
 Regras do acervo: nada de preço, prazo, garantia, cliente, caso, depoimento,
 avaliação, certificação ou número sem documento. O escopo de cada solução
 separa o que é feito diretamente ("D") do que depende de parceiro ou
-profissional legalmente habilitado ("P"). A matriz D/P segue a bio do
-Instagram e o CONTEXTO.md e está pendente de confirmação do Cláudio
-(docs/PLANO_E_PENDENCIAS.md).
+profissional legalmente habilitado ("P"). A matriz D/P/DP foi confirmada
+pelo Cláudio em 25/11/2026 ("DP" = feito pela CFSJ TECH e, conforme o porte,
+com parceiro).
 """
 
 WHATSAPP = "5531997697561"
@@ -27,16 +27,17 @@ METHOD = [
 SOLUTIONS = [
     {
         "slug": "infraestrutura-de-ti",
-        "card": "Racks e cabeamento organizados e documentados, para manter e expandir sem improviso.",
+        "photo": ("organizacao-carrinho-notebooks", 800, 600, "Carrinho de recarga com notebooks e cabos organizados; etiquetas patrimoniais desfocadas", "Organização de cabos em carrinho de recarga de notebooks."),
+        "card": "Racks organizados, sistemas integrados e cabeamento planejado com parceiro especializado.",
         "nav": "Infraestrutura e cabeamento",
-        "nav_desc": "Racks, cabeamento e organização",
+        "nav_desc": "Racks, integração e consultoria",
         "icon": "i-rack",
         "eyebrow": "Infraestrutura de TI",
         "h1": "Infraestrutura organizada para a operação não parar por improviso.",
         "title": "Infraestrutura de TI e cabeamento em Belo Horizonte | CFSJ TECH",
-        "description": "Organização de racks, cabeamento de rede e planejamento de infraestrutura de TI para pequenas empresas e escritórios em Belo Horizonte e região.",
-        "lead": "Cabos sem identificação, equipamentos espalhados e nenhum registro do que está ligado onde tornam qualquer manutenção lenta e arriscada. A CFSJ TECH organiza a base física da sua TI para que ela seja fácil de entender, manter e expandir.",
-        "answer": "A CFSJ TECH planeja e organiza a infraestrutura física de TI de pequenas empresas e escritórios em Belo Horizonte: cabeamento de rede, organização de racks, identificação de cabos e portas e documentação do que foi feito.",
+        "description": "Consultoria, organização de racks, integração de sistemas e planejamento de cabeamento estruturado para pequenas empresas e escritórios em Belo Horizonte e região.",
+        "lead": "Cabos sem identificação, equipamentos espalhados e sistemas que não conversam tornam qualquer manutenção lenta e arriscada. A CFSJ TECH organiza e integra a base da sua TI para que ela seja fácil de entender, manter e expandir.",
+        "answer": "A CFSJ TECH planeja e organiza a infraestrutura física de TI de pequenas empresas e escritórios em Belo Horizonte: levantamento, organização de racks, integração dos equipamentos e consultoria. Projetos de cabeamento estruturado e implantação de racks de maior porte são executados com parceiros especializados, com a CFSJ TECH no planejamento e no acompanhamento.",
         "problems": [
             ("Ninguém sabe qual cabo vai para onde", "Qualquer troca vira tentativa e erro."),
             ("Rack ou armário desorganizado", "Aquecimento, poeira e risco de desligar o equipamento errado."),
@@ -45,27 +46,27 @@ SOLUTIONS = [
         ],
         "impact": "Infraestrutura sem organização aumenta o tempo de cada manutenção, dificulta encontrar a causa de falhas e eleva o risco de interrupções causadas por um cabo solto ou um equipamento desligado por engano.",
         "solution": [
-            "O trabalho começa por um levantamento do que existe: pontos de rede, equipamentos, rack, energia e uso de cada espaço. A partir disso, a CFSJ TECH propõe a organização e executa com identificação de cabos e portas.",
+            "O trabalho começa por um levantamento do que existe: pontos de rede, equipamentos, rack, energia e uso de cada espaço. A partir disso, a CFSJ TECH propõe a organização, organiza racks e equipamentos e integra os sistemas. Quando o projeto exige cabeamento estruturado, ele é executado por parceiro especializado, com a CFSJ TECH no planejamento e na validação.",
             "Ao final, você recebe o registro do que foi feito, para que a próxima manutenção, feita por nós ou por outro técnico, comece com informação.",
         ],
         "applications": ["Escritórios e consultórios", "Pequenas empresas com rack ou armário de rede", "Mudança de sala ou ampliação de pontos", "Residências com rede cabeada"],
         "benefits": [
-            ("Cabeamento identificado", "manutenção mais rápida e menos erro"),
+            ("Cabeamento planejado", "organização, confiabilidade e facilidade de manutenção"),
             ("Rack organizado", "melhor ventilação e acesso seguro aos equipamentos"),
-            ("Documentação", "histórico para decisões e próximas expansões"),
+            ("Integração dos sistemas", "rede, servidores e equipamentos funcionando juntos"),
             ("Planejamento antes da execução", "investimento no que realmente é necessário"),
         ],
         "scope": [
-            ("Levantamento da infraestrutura existente", "D", ""),
-            ("Organização de racks e armários de rede", "D", ""),
-            ("Cabeamento de rede e identificação de pontos e portas", "D", ""),
-            ("Documentação do que foi feito", "D", ""),
+            ("Levantamento e consultoria de infraestrutura", "D", ""),
+            ("Organização de racks e armários de rede", "DP", "Organização feita pela CFSJ TECH; implantação de racks de maior porte com parceiro."),
+            ("Integração de sistemas e equipamentos (rede, servidores, NAS, câmeras)", "D", ""),
+            ("Cabeamento estruturado", "P", "Executado por parceiro especializado; a CFSJ TECH planeja e acompanha."),
             ("Obras civis, eletrocalhas e infraestrutura elétrica", "P", "Executadas por profissional habilitado; a CFSJ TECH ajuda a especificar o que a rede precisa."),
         ],
         "faqs": [
             ("Preciso parar o escritório para organizar a rede?", "Nem sempre. O levantamento define o que pode ser feito com a operação funcionando e o que precisa de uma janela combinada com você."),
             ("Vocês fazem a parte elétrica?", "Não. Instalação elétrica é feita por profissional legalmente habilitado. A CFSJ TECH indica o que a infraestrutura de TI precisa e organiza a parte de rede e equipamentos."),
-            ("Recebo algum registro do que foi feito?", "Sim. A documentação do que foi organizado faz parte do serviço, para facilitar manutenções futuras."),
+            ("Vocês fazem cabeamento estruturado?", "O cabeamento estruturado é executado por parceiro especializado. A CFSJ TECH faz o levantamento, o planejamento e a integração dos equipamentos depois da instalação."),
         ],
         "related": ["redes-e-conectividade", "energia-e-continuidade", "servidores-e-armazenamento"],
         "cta": "Conversar sobre minha infraestrutura",
@@ -75,6 +76,7 @@ SOLUTIONS = [
     },
     {
         "slug": "redes-e-conectividade",
+        "photo": ("rede-switch-cabos", 800, 600, "Switch de rede com três cabos conectados e LEDs de atividade acesos", "Switch conectado e testado durante a organização de uma rede."),
         "card": "Wi-Fi onde as pessoas trabalham, rede de visitantes separada e menos quedas.",
         "nav": "Redes e Wi-Fi",
         "nav_desc": "Wi-Fi, roteadores, switches e cobertura",
@@ -84,7 +86,7 @@ SOLUTIONS = [
         "title": "Redes, Wi-Fi e conectividade em Belo Horizonte | CFSJ TECH",
         "description": "Avaliação e configuração de redes e Wi-Fi para empresas e residências em BH: cobertura, roteadores, switches, access points e rede de convidados.",
         "lead": "Sinal cheio no celular não significa internet boa. Interferência, posição do roteador, equipamento inadequado ou rede mal configurada derrubam a conexão. A CFSJ TECH investiga a causa antes de indicar qualquer compra.",
-        "answer": "A CFSJ TECH avalia e configura redes cabeadas e Wi-Fi em Belo Horizonte e região: cobertura de sinal, roteadores, switches e access points, rede separada para visitantes e organização de senhas e acessos, para residências e pequenas empresas.",
+        "answer": "A CFSJ TECH avalia e configura redes e Wi-Fi em Belo Horizonte e região: cobertura de sinal, roteadores, switches e access points, rede separada para visitantes e organização de senhas e acessos. Projetos de redes corporativas são executados com parceiros especializados, com a CFSJ TECH na avaliação e na configuração.",
         "problems": [
             ("Wi-Fi não chega em parte do imóvel", "Quartos, salas de reunião ou recepção sem sinal útil."),
             ("Internet cai ou fica lenta em horários de uso", "Videochamadas travando e sistemas lentos."),
@@ -105,10 +107,11 @@ SOLUTIONS = [
         ],
         "scope": [
             ("Avaliação de cobertura e desempenho da rede", "D", ""),
-            ("Configuração de roteadores, switches e access points", "D", ""),
+            ("Instalação e configuração de roteadores, switches e access points", "DP", "Feita pela CFSJ TECH; em projetos maiores, com parceiro."),
             ("Rede de visitantes e segmentação básica", "D", ""),
             ("Revisão de senhas e acesso administrativo", "D", ""),
-            ("Cabeamento de rede", "D", "Ver Infraestrutura e cabeamento."),
+            ("Projetos de redes corporativas", "P", "Executados com parceiro especializado."),
+            ("Cabeamento estruturado", "P", "Ver Infraestrutura e cabeamento."),
             ("Contratação ou troca do link de internet", "P", "Feita com a operadora; a CFSJ TECH ajuda a avaliar a necessidade."),
         ],
         "faqs": [
@@ -222,16 +225,16 @@ SOLUTIONS = [
     },
     {
         "slug": "seguranca-e-cftv",
-        "card": "Senhas, segmentação e acesso remoto revisados; câmeras IP configuradas e testadas.",
+        "card": "Senhas, segmentação e acesso remoto revisados; CFTV instalado, configurado e testado.",
         "nav": "Segurança de rede e CFTV",
-        "nav_desc": "Acessos, segmentação e câmeras IP",
+        "nav_desc": "Acessos, segmentação e câmeras",
         "icon": "i-shield",
         "eyebrow": "Segurança e CFTV",
         "h1": "Menos exposição na rede e câmeras configuradas com critério.",
         "title": "Segurança de rede e CFTV em Belo Horizonte | CFSJ TECH",
-        "description": "Revisão de segurança da rede e configuração de CFTV com câmeras IP para empresas e residências em BH: senhas, segmentação, atualizações e acesso remoto.",
+        "description": "Revisão de segurança da rede e instalação de CFTV para empresas e residências em BH: senhas, segmentação, atualizações, câmeras, gravador e acesso remoto.",
         "lead": "Roteador com senha de fábrica, câmeras na mesma rede dos computadores e acesso remoto aberto sem controle são portas de entrada comuns. A CFSJ TECH revisa a rede e configura o CFTV para reduzir a exposição.",
-        "answer": "A CFSJ TECH revisa a segurança básica de redes (senhas, atualizações, segmentação e acesso remoto) e configura sistemas de CFTV com câmeras IP e gravador em Belo Horizonte e região. A instalação elétrica necessária é feita por profissional habilitado.",
+        "answer": "A CFSJ TECH revisa a segurança de redes (senhas, atualizações, segmentação e acesso remoto) e instala e configura sistemas de CFTV em Belo Horizonte e região. Projetos de CFTV de grande porte, demandas avançadas de segurança e a instalação elétrica são feitos com parceiros habilitados.",
         "problems": [
             ("Equipamentos com senha de fábrica", "Roteador, câmeras e gravador vulneráveis."),
             ("Câmeras e computadores na mesma rede", "Um equipamento comprometido alcança os outros."),
@@ -241,7 +244,7 @@ SOLUTIONS = [
         "impact": "Uma rede sem cuidados básicos fica mais exposta a acessos indevidos. No CFTV, câmeras mal configuradas podem expor imagens ou simplesmente não gravar quando algo acontece.",
         "solution": [
             "A revisão de segurança verifica senhas, firmware, contas administrativas, portas abertas e separação entre redes. Os ajustes são feitos e documentados.",
-            "No CFTV, a CFSJ TECH planeja a posição das câmeras com você, configura câmeras IP e gravador, separa o sistema da rede principal quando possível e confere a gravação e o acesso remoto.",
+            "No CFTV, a CFSJ TECH planeja a posição das câmeras com você, instala e configura câmeras e gravador, separa o sistema da rede principal quando possível e confere a gravação e o acesso remoto. Projetos de grande porte são conduzidos com parceiro especializado.",
         ],
         "applications": ["Pequenas empresas e comércios", "Escritórios e consultórios", "Residências com câmeras IP", "Redes com acesso remoto"],
         "benefits": [
@@ -252,13 +255,14 @@ SOLUTIONS = [
         ],
         "scope": [
             ("Revisão de senhas, firmware e contas administrativas", "D", ""),
-            ("Segmentação básica da rede e rede de visitantes", "D", ""),
-            ("Configuração de câmeras IP, gravador e acesso remoto", "D", ""),
+            ("Segmentação da rede e rede de visitantes", "DP", "Feita pela CFSJ TECH; demandas avançadas com parceiro."),
+            ("Instalação e configuração de CFTV (câmeras, gravador e acesso remoto)", "D", ""),
+            ("Projetos de CFTV de grande porte", "P", "Executados com parceiro especializado."),
             ("Instalação elétrica e infraestrutura para câmeras", "P", "Feita por profissional legalmente habilitado."),
             ("Testes de invasão e auditoria de segurança formal", "P", "Exigem empresa especializada."),
         ],
         "faqs": [
-            ("Vocês instalam câmeras?", "A CFSJ TECH planeja e configura o sistema de CFTV com câmeras IP. A parte elétrica é feita por profissional legalmente habilitado."),
+            ("Vocês instalam câmeras?", "Sim. A CFSJ TECH instala e configura sistemas de CFTV. Projetos de grande porte são feitos com parceiro especializado, e a parte elétrica, por profissional legalmente habilitado."),
             ("Posso ver as câmeras pelo celular?", "Na maioria dos sistemas, sim. A configuração do acesso remoto é feita com cuidado para não deixar o sistema exposto."),
             ("Uma revisão de segurança garante que nunca haverá invasão?", "Não existe garantia absoluta. A revisão reduz riscos conhecidos e corrige configurações inadequadas."),
         ],
@@ -270,6 +274,7 @@ SOLUTIONS = [
     },
     {
         "slug": "computadores-e-workstations",
+        "photo": ("montagem-pecas", 720, 1280, "Caixas de placa-mãe ASUS Prime B550M-A, processador AMD Ryzen 5 e dois módulos de memória separados para montagem", "Peças conferidas antes de uma montagem."),
         "card": "Montagem, upgrade e diagnóstico de desktops, notebooks e workstations.",
         "nav": "Computadores e workstations",
         "nav_desc": "Montagem, upgrade e diagnóstico",
@@ -302,7 +307,7 @@ SOLUTIONS = [
             ("Diagnóstico de hardware com multímetro e osciloscópio", "D", ""),
             ("Upgrade de SSD, memória, refrigeração, fonte e placa de vídeo", "D", ""),
             ("Montagem de desktops e workstations", "D", ""),
-            ("Manutenção de notebooks (limpeza, upgrade e diagnóstico)", "D", ""),
+            ("Manutenção de notebooks (limpeza, upgrade e diagnóstico)", "DP", "Feita pela CFSJ TECH; reparos específicos com parceiro."),
             ("Reparo de placa em nível de componente (microsoldagem)", "P", "Encaminhado a laboratório especializado quando necessário."),
         ],
         "faqs": [
@@ -319,6 +324,7 @@ SOLUTIONS = [
     },
     {
         "slug": "suporte-e-manutencao",
+        "photo": ("bancada-manutencao-desktop", 800, 1067, "Interior de um desktop em manutenção, com fonte, cooler do processador e cabos SATA", "Desktop aberto na bancada durante a manutenção."),
         "card": "Manutenção preventiva para reduzir falhas e corretiva com diagnóstico da causa.",
         "nav": "Suporte e manutenção",
         "nav_desc": "Preventiva, corretiva e limpeza",
