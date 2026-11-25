@@ -15,16 +15,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
 REQUIRED = [
-    "index.html", "servicos.html", "diagnostico.html", "solucoes.html", "qnap-nas.html",
-    "perguntas-frequentes.html", "sobre.html", "contato.html", "institucional.html",
-    "metodologia.html", "produtos.html", "privacidade.html", "termos-de-uso.html",
-    "links.html", "portfolio.html", "404.html", "500.html",
-    "assets/css/site.css", "assets/js/site.js", ".nojekyll",
+    "index.html", "solucoes.html", "para-empresas.html", "para-residencias.html", "projetos.html",
+    "conhecimento.html", "diagnostico.html", "perguntas-frequentes.html", "qnap-nas.html", "sobre.html",
+    "contato.html", "privacidade.html", "termos-de-uso.html", "links.html", "404.html", "500.html",
+    "infraestrutura-de-ti.html", "redes-e-conectividade.html", "servidores-e-armazenamento.html",
+    "backup-e-protecao-de-dados.html", "seguranca-e-cftv.html", "computadores-e-workstations.html",
+    "suporte-e-manutencao.html", "energia-e-continuidade.html",
+    "assets/css/site.css", "assets/js/site.js", "assets/icons.svg", ".nojekyll",
     "llms.txt", "llms-full.txt", "manifest.webmanifest", "favicon.svg", "favicon.ico",
     "apple-touch-icon.png", "og-image.png", "robots.txt", "sitemap.xml",
     "security.txt", ".well-known/security.txt", "humans.txt",
 ]
-NOINDEX_OK = {"404.html", "500.html", "em-construcao.html", "links.html", "portfolio.html"}
+NOINDEX_OK = {"404.html", "500.html", "em-construcao.html", "links.html", "portfolio.html", "servicos.html", "institucional.html", "metodologia.html", "produtos.html"}
 # Afirmações que o acervo não comprova (regra: nada sem documento).
 FORBIDDEN = [
     r"exclusivamente desktops",
@@ -97,14 +99,14 @@ def main() -> int:
             errors.append(f"{name}: {p.titles} <title> (esperado 1)")
         m = re.search(r"<title>(.*?)</title>", text, re.S)
         if m:
-            if m.group(1) in titles:
+            if m.group(1) in titles and name not in NOINDEX_OK:
                 errors.append(f"{name}: title repetido de {titles[m.group(1)]}")
             titles[m.group(1)] = name
         d = re.search(r'<meta name="description" content="([^"]*)"', text)
         if not d:
             errors.append(f"{name}: sem meta description")
         else:
-            if d.group(1) in descs:
+            if d.group(1) in descs and name not in NOINDEX_OK:
                 errors.append(f"{name}: description repetida de {descs[d.group(1)]}")
             descs[d.group(1)] = name
             if len(d.group(1)) > 170:
@@ -114,7 +116,11 @@ def main() -> int:
             errors.append(f"{name}: sem canonical")
         if noindex and name not in NOINDEX_OK:
             errors.append(f"{name}: noindex inesperado")
-        if p.h1 != 1 and name != "portfolio.html":
+        if re.search(r'\sstyle="', text):
+            errors.append(f"{name}: atributo style inline (bloqueado pela CSP)")
+        if re.search(r"<script(?![^>]*(src=|application/ld\+json))", text):
+            errors.append(f"{name}: script inline (bloqueado pela CSP)")
+        if p.h1 != 1:
             errors.append(f"{name}: {p.h1} <h1> (esperado 1)")
         for block in p.jsonld:
             try:
