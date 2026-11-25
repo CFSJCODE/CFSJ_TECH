@@ -667,7 +667,7 @@ Policy: https://github.com/CFSJCODE/CFSJ_TECH/blob/main/SECURITY.md
         f = PUBLIC / fname
         if f.exists():
             t = f.read_text(encoding="utf-8")
-            t = re.sub(r"https://(cfsjcode\.github\.io/CFSJ_TECH|cfsjtech\.com\.br)/", BASE, t)
+            t = re.sub(r"https://(cfsjcode\.github\.io/CFSJ_TECH|cfsjtech\.com\.br|cfsjtech\.vercel\.app)/", BASE, t)
             f.write_text(t, encoding="utf-8")
 
 

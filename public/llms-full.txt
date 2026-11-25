@@ -1,11 +1,11 @@
 # CFSJ TECH — conteúdo completo do site
 
-> Versão em texto das páginas públicas de https://cfsjcode.github.io/CFSJ_TECH/. Gerado por scripts/build_site.py em 2026-11-25.
+> Versão em texto das páginas públicas de https://cfsjtech.vercel.app/. Gerado por scripts/build_site.py em 2026-11-25.
 > Diagnóstico definitivo depende da avaliação do equipamento. Não há preços, prazos ou avaliações publicados.
 
 ---
 
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/
+Fonte: https://cfsjtech.vercel.app/
 
 Suporte técnico e soluções em TI · Belo Horizonte
 
@@ -121,7 +121,7 @@ Preencher solicitação
 
 ---
 
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/servicos.html
+Fonte: https://cfsjtech.vercel.app/servicos
 
 Serviços
 # Serviços de TI descritos como você procura.
@@ -243,7 +243,7 @@ Você não precisa saber o nome técnico do defeito. Descreva o comportamento do
 
 ---
 
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/diagnostico.html
+Fonte: https://cfsjtech.vercel.app/diagnostico
 
 Diagnóstico guiado
 # Encontre o tipo provável de atendimento antes de chamar.
@@ -301,7 +301,7 @@ Modelo de mensagem:
 
 ---
 
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/solucoes.html
+Fonte: https://cfsjtech.vercel.app/solucoes
 
 Workstations e desktops
 # Soluções para quem depende do equipamento funcionando.
@@ -351,7 +351,7 @@ Se houver arquivos importantes, a orientação de backup vem antes de qualquer i
 
 ---
 
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/qnap-nas.html
+Fonte: https://cfsjtech.vercel.app/qnap-nas
 
 NAS e backup
 
@@ -444,7 +444,7 @@ Solicitar atendimento QNAP
 
 ---
 
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/perguntas-frequentes.html
+Fonte: https://cfsjtech.vercel.app/perguntas-frequentes
 
 Perguntas frequentes
 # Respostas diretas sobre o atendimento.
@@ -521,7 +521,7 @@ Perguntar no WhatsApp
 
 ---
 
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/sobre.html
+Fonte: https://cfsjtech.vercel.app/sobre
 
 Sobre a CFSJ TECH
 # Suporte técnico com diagnóstico antes da troca.
@@ -570,7 +570,7 @@ Peças e serviços são recomendados com base em compatibilidade, risco e custo-
 
 ---
 
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/metodologia.html
+Fonte: https://cfsjtech.vercel.app/metodologia
 
 Metodologia
 # Um processo simples para transformar sintomas em decisão técnica.
@@ -610,7 +610,7 @@ A primeira mensagem deve dizer o que acontece, quando acontece e se houve alguma
 
 ---
 
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/institucional.html
+Fonte: https://cfsjtech.vercel.app/institucional
 
 Institucional
 # Uma assistência técnica que começa pelo diagnóstico.
@@ -650,7 +650,7 @@ Limpeza, manuseio, desoxidação e montagem com critério técnico.
 
 ---
 
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/produtos.html
+Fonte: https://cfsjtech.vercel.app/produtos
 
 Componentes
 # Orientação para comprar a peça certa.
@@ -688,7 +688,7 @@ Assim é possível indicar se o upgrade faz sentido ou se existe um gargalo mais
 
 ---
 
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/contato.html
+Fonte: https://cfsjtech.vercel.app/contato
 
 Contato
 # Peça uma avaliação técnica.
@@ -720,7 +720,7 @@ Proteja seus dadosAvise se há arquivos importantes no equipamento antes de qual
 
 ---
 
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/privacidade.html
+Fonte: https://cfsjtech.vercel.app/privacidade
 
 Privacidade
 # Política de privacidade
@@ -781,7 +781,7 @@ Esta política pode ser atualizada. A data no topo indica a versão em vigor.
 
 ---
 
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/termos-de-uso.html
+Fonte: https://cfsjtech.vercel.app/termos-de-uso
 
 Termos
 # Termos de uso do site

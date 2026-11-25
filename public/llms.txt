@@ -11,22 +11,22 @@ Fatos verificáveis:
 
 ## Páginas principais
 
-- [Página inicial](https://cfsjcode.github.io/CFSJ_TECH/): visão geral dos serviços e caminhos para pedir avaliação.
-- [Serviços](https://cfsjcode.github.io/CFSJ_TECH/servicos.html): montagem, upgrade, manutenção, diagnóstico, NAS e backup e redes e Wi-Fi.
-- [Diagnóstico guiado](https://cfsjcode.github.io/CFSJ_TECH/diagnostico.html): hipóteses por sintoma (sem vídeo, aquecimento, lentidão, workstation, Wi-Fi e backup).
-- [Workstations e desktops](https://cfsjcode.github.io/CFSJ_TECH/solucoes.html): desktop pessoal, alto desempenho e workstations como HP Z230.
-- [NAS e backup](https://cfsjcode.github.io/CFSJ_TECH/qnap-nas.html): configuração de NAS QNAP e o certificado do curso.
-- [Perguntas frequentes](https://cfsjcode.github.io/CFSJ_TECH/perguntas-frequentes.html): respostas diretas sobre o atendimento.
-- [Contato](https://cfsjcode.github.io/CFSJ_TECH/contato.html): WhatsApp, Direct do Instagram, endereço e formulário.
+- [Página inicial](https://cfsjtech.vercel.app/): visão geral dos serviços e caminhos para pedir avaliação.
+- [Serviços](https://cfsjtech.vercel.app/servicos): montagem, upgrade, manutenção, diagnóstico, NAS e backup e redes e Wi-Fi.
+- [Diagnóstico guiado](https://cfsjtech.vercel.app/diagnostico): hipóteses por sintoma (sem vídeo, aquecimento, lentidão, workstation, Wi-Fi e backup).
+- [Workstations e desktops](https://cfsjtech.vercel.app/solucoes): desktop pessoal, alto desempenho e workstations como HP Z230.
+- [NAS e backup](https://cfsjtech.vercel.app/qnap-nas): configuração de NAS QNAP e o certificado do curso.
+- [Perguntas frequentes](https://cfsjtech.vercel.app/perguntas-frequentes): respostas diretas sobre o atendimento.
+- [Contato](https://cfsjtech.vercel.app/contato): WhatsApp, Direct do Instagram, endereço e formulário.
 
 ## Institucional
 
-- [Sobre](https://cfsjcode.github.io/CFSJ_TECH/sobre.html): quem atende e como verificar a empresa.
-- [Metodologia](https://cfsjcode.github.io/CFSJ_TECH/metodologia.html): triagem, diagnóstico, direcionamento, execução e validação.
-- [Institucional](https://cfsjcode.github.io/CFSJ_TECH/institucional.html): missão, visão, valores e compromissos.
-- [Componentes e upgrades](https://cfsjcode.github.io/CFSJ_TECH/produtos.html): orientação antes de comprar peças.
-- [Privacidade](https://cfsjcode.github.io/CFSJ_TECH/privacidade.html) e [Termos de uso](https://cfsjcode.github.io/CFSJ_TECH/termos-de-uso.html).
+- [Sobre](https://cfsjtech.vercel.app/sobre): quem atende e como verificar a empresa.
+- [Metodologia](https://cfsjtech.vercel.app/metodologia): triagem, diagnóstico, direcionamento, execução e validação.
+- [Institucional](https://cfsjtech.vercel.app/institucional): missão, visão, valores e compromissos.
+- [Componentes e upgrades](https://cfsjtech.vercel.app/produtos): orientação antes de comprar peças.
+- [Privacidade](https://cfsjtech.vercel.app/privacidade) e [Termos de uso](https://cfsjtech.vercel.app/termos-de-uso).
 
 ## Optional
 
-- [Conteúdo completo em texto](https://cfsjcode.github.io/CFSJ_TECH/llms-full.txt): versão consolidada das páginas públicas.
+- [Conteúdo completo em texto](https://cfsjtech.vercel.app/llms-full.txt): versão consolidada das páginas públicas.

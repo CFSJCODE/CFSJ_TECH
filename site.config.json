@@ -1,5 +1,5 @@
 {
-  "_comment": "Endereço público do site. Para a Vercel com domínio próprio, troque para https://cfsjtech.com.br/ e clean_urls para true, depois rode python scripts/build_site.py.",
-  "site_url": "https://cfsjcode.github.io/CFSJ_TECH/",
-  "clean_urls": false
+  "_comment": "Endereço público do site. Decisão do Cláudio (25/11/2026): Vercel gratuita, sem domínio próprio. Depois de alterar, rode python scripts/build_site.py.",
+  "site_url": "https://cfsjtech.vercel.app/",
+  "clean_urls": true
 }

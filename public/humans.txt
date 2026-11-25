@@ -8,5 +8,5 @@ Instagram: @cfsj.tech
 Última atualização: 2026-11-25
 Idioma: pt-BR
 Padrões: HTML5, CSS3, JavaScript sem framework, JSON-LD (schema.org)
-Hospedagem: GitHub Pages
+Hospedagem: Vercel (cfsjtech.vercel.app)
 Código: https://github.com/CFSJCODE/CFSJ_TECH

@@ -2,7 +2,7 @@
 
 Site estático da CFSJ TECH, assistência técnica em Belo Horizonte: PCs e workstations, NAS e backup e redes e Wi-Fi, com diagnóstico antes da troca de peças.
 
-Publicado hoje em https://cfsjcode.github.io/CFSJ_TECH/ (GitHub Pages). A migração para a Vercel com domínio próprio está descrita em [docs/DEPLOY_VERCEL.md](docs/DEPLOY_VERCEL.md).
+Endereço definido: https://cfsjtech.vercel.app (Vercel, gratuito). Até a Vercel entrar no ar, a versão antiga segue em https://cfsjcode.github.io/CFSJ_TECH/. Passos em [docs/DEPLOY_VERCEL.md](docs/DEPLOY_VERCEL.md).
 
 ## Como trabalhar
 
