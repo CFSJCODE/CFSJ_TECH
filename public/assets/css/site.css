@@ -562,3 +562,55 @@ h2 { letter-spacing: -.022em; }
 .export-box h2 { font-size: var(--fs-xl); }
 .export-box p { margin-top: var(--s2); }
 @media (max-width: 760px) { .export-box { grid-template-columns: 1fr; } }
+
+/* Currículo impresso (Ctrl+P / salvar como PDF) segundo a formatação da ABNT (NBR 14724):
+   A4, margens 3 cm (superior e esquerda) e 2 cm (inferior e direita), Times New Roman 12,
+   espaçamento 1,5, corpo justificado com recuo de 1,25 cm, títulos à esquerda em negrito,
+   legendas e notas em tamanho menor. A tela não muda. */
+/* Portfólio na tela, também no padrão ABNT: Times New Roman 12 pt, espaçamento 1,5,
+   texto corrido justificado com recuo de 1,25 cm e títulos em negrito. Cabeçalho e rodapé
+   do site mantêm o estilo do site. */
+.cv-abnt, .cv-abnt h1, .cv-abnt h2, .cv-abnt h3, .cv-abnt h4, .cv-abnt p, .cv-abnt li, .cv-abnt figcaption, .cv-abnt .lead, .cv-abnt .card-tag, .cv-abnt .eyebrow, .cv-abnt .timeline-date, .cv-abnt .timeline-org, .cv-abnt .btn { font-family: "Times New Roman", Times, serif; }
+.cv-abnt h1, .cv-abnt h2, .cv-abnt h3, .cv-abnt h4 { font-weight: 700; text-align: left; letter-spacing: 0; }
+.cv-abnt p, .cv-abnt li, .cv-abnt .lead, .cv-abnt .section-head p { font-size: 12pt; line-height: 1.5; }
+.cv-abnt p, .cv-abnt .lead, .cv-abnt .section-head p { text-align: justify; text-indent: 1.25cm; hyphens: auto; -webkit-hyphens: auto; }
+.cv-abnt li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.cv-abnt .timeline-date, .cv-abnt .timeline-org, .cv-abnt .proof-note, .cv-abnt figcaption, .cv-abnt .export-box p { text-indent: 0; text-align: left; }
+.cv-abnt figcaption, .cv-abnt .proof-note { font-size: 10pt; line-height: 1.3; }
+
+@page abnt { size: A4; margin: 3cm 2cm 2cm 3cm; }
+@media print {
+  body:has(.cv-abnt) { page: abnt; }
+  .cv-abnt .profile-tags li { opacity: 1 !important; }
+  .cv-abnt .founder-photo { border: 0 !important; box-shadow: none !important; }
+  .cv-abnt, .cv-abnt * { font-family: "Times New Roman", Times, serif !important; color: #000 !important; }
+  .cv-abnt .section, .cv-abnt .page-header { padding: 0 !important; margin: 0 0 12pt !important; }
+  .cv-abnt .container, .cv-abnt .container-narrow { max-width: none; padding-inline: 0; }
+  .cv-abnt .section-head { margin: 0 0 6pt !important; }
+  .cv-abnt .eyebrow, .cv-abnt .card-tag, .cv-abnt .icon { display: none !important; }
+  .cv-abnt h1 { font-size: 14pt !important; font-weight: 700; line-height: 1.5; text-align: left; margin: 0 0 6pt; }
+  .cv-abnt h2 { font-size: 12pt !important; font-weight: 700; text-transform: uppercase; line-height: 1.5; text-align: left; margin: 12pt 0 6pt; letter-spacing: 0; }
+  .cv-abnt h3, .cv-abnt h4 { font-size: 12pt !important; font-weight: 700; line-height: 1.5; text-align: left; margin: 6pt 0 0; }
+  .cv-abnt p, .cv-abnt li, .cv-abnt .lead, .cv-abnt .section-head p { font-size: 12pt !important; line-height: 1.5 !important; font-weight: 400; }
+  .cv-abnt p, .cv-abnt .lead, .cv-abnt .section-head p { text-align: justify; text-indent: 1.25cm; margin: 0 !important; max-width: none !important; }
+  .cv-abnt li { text-align: justify; }
+  .cv-abnt .timeline-date, .cv-abnt .timeline-org { text-indent: 0 !important; text-align: left !important; font-size: 12pt !important; text-transform: none; letter-spacing: 0; font-weight: 400; }
+  .cv-abnt .timeline-org { font-style: italic; }
+  .cv-abnt .timeline-list { border-left: 0; margin-left: 0; }
+  .cv-abnt .timeline-list > li { padding: 0 0 8pt !important; }
+  .cv-abnt .timeline-list > li::before { display: none; }
+  .cv-abnt .checklist { padding-left: 1.25cm; list-style: disc; }
+  .cv-abnt .checklist li { padding-left: 0; }
+  .cv-abnt .checklist li::before { display: none; }
+  .cv-abnt .profile-tags { display: block; margin: 6pt 0 0; }
+  .cv-abnt .profile-tags li { display: inline; border: 0 !important; padding: 0; font-size: 12pt !important; }
+  .cv-abnt .profile-tags li + li::before { content: " · "; }
+  .cv-abnt .card, .cv-abnt .note { border: 0 !important; padding: 0 !important; background: none !important; border-radius: 0; }
+  .cv-abnt .note strong { display: block; }
+  .cv-abnt .grid-2, .cv-abnt .grid-3 { display: block; }
+  .cv-abnt .grid-2 > * + *, .cv-abnt .grid-3 > * + * { margin-top: 6pt; }
+  .cv-abnt figcaption, .cv-abnt .proof-note { font-size: 10pt !important; line-height: 1 !important; text-indent: 0 !important; text-align: left !important; }
+  .cv-abnt .proof-note { margin-top: 6pt !important; }
+  .cv-abnt .figure { border: 0 !important; background: none !important; }
+  .cv-abnt a { text-decoration: none; }
+}
