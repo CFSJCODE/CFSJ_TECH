@@ -1,4 +1,8 @@
-# Redirecionamentos para Cloudflare Pages ou Netlify
-/portfolio.html /servicos.html 301
-/portfolio /servicos 301
+# Redirecionamentos para Cloudflare Pages ou Netlify (mesmos do vercel.json)
+/portfolio.html /projetos.html 301
+/servicos.html /solucoes.html 301
+/institucional.html /sobre.html 301
+/metodologia.html /sobre.html#metodo 301
+/produtos.html /computadores-e-workstations.html 301
+/em-construcao.html / 301
 /CFSJ_TECH/* /:splat 301

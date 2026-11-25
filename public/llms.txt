@@ -1,31 +1,44 @@
 # CFSJ TECH
 
-> Assistência técnica em Belo Horizonte (MG) com diagnóstico antes da troca de peças. Atende residências e pequenas empresas em três frentes: PCs e workstations (manutenção, limpeza, upgrade, montagem e diagnóstico de hardware), NAS e backup (instalação e configuração de NAS QNAP e rotinas de backup) e redes e Wi-Fi (avaliação de cobertura e organização da rede e do cabeamento).
+> Empresa de tecnologia de Belo Horizonte (MG) que atende empresas, residências e profissionais com infraestrutura de TI, redes e Wi-Fi, servidores e NAS, backup, segurança de rede e CFTV, computadores e workstations, suporte e manutenção e energia (nobreaks). O atendimento começa por avaliação técnica: primeiro a causa, depois a correção.
 
 Fatos verificáveis:
-- Endereço: R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, CEP 30620-080.
-- Contato principal: WhatsApp (31) 99769-7561. Instagram: @cfsj.tech.
+- Endereço: R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, CEP 30620-080. Atende Belo Horizonte e região metropolitana.
+- Contato principal: WhatsApp (31) 99769-7561. Instagram: @cfsj.tech. Formulário em https://cfsjtech.vercel.app/contato.
 - Responsável técnico: Cláudio Francisco dos Santos Júnior, que concluiu o curso Certificação Técnica QNAP (QNAP Brasil, 16/03/2025, 12 horas). É um certificado de conclusão de curso, não uma parceria ou certificação da empresa.
-- Método: sintoma, hipótese, teste, diagnóstico e correção. Peças só são trocadas depois dos testes e da aprovação do cliente.
-- O site não publica preços, prazos, garantias nem avaliações de clientes. Um diagnóstico definitivo depende da avaliação do equipamento.
+- Instalação elétrica, obras e serviços que exigem habilitação legal são feitos por parceiros habilitados; cada página de solução tem uma tabela de escopo.
+- O site não publica preços, prazos, garantias, clientes, avaliações nem estudos de caso.
 
-## Páginas principais
+## Soluções
 
-- [Página inicial](https://cfsjtech.vercel.app/): visão geral dos serviços e caminhos para pedir avaliação.
-- [Serviços](https://cfsjtech.vercel.app/servicos): montagem, upgrade, manutenção, diagnóstico, NAS e backup e redes e Wi-Fi.
-- [Diagnóstico guiado](https://cfsjtech.vercel.app/diagnostico): hipóteses por sintoma (sem vídeo, aquecimento, lentidão, workstation, Wi-Fi e backup).
-- [Workstations e desktops](https://cfsjtech.vercel.app/solucoes): desktop pessoal, alto desempenho e workstations como HP Z230.
-- [NAS e backup](https://cfsjtech.vercel.app/qnap-nas): configuração de NAS QNAP e o certificado do curso.
-- [Perguntas frequentes](https://cfsjtech.vercel.app/perguntas-frequentes): respostas diretas sobre o atendimento.
-- [Contato](https://cfsjtech.vercel.app/contato): WhatsApp, Direct do Instagram, endereço e formulário.
+- [Infraestrutura e cabeamento](https://cfsjtech.vercel.app/infraestrutura-de-ti): A CFSJ TECH planeja e organiza a infraestrutura física de TI de pequenas empresas e escritórios em Belo Horizonte: levantamento, organização de racks, integração dos equipamentos e consultoria. Projetos de cabeamento estruturado e implantação de racks de maior porte são executados com parceiros especializados, com a CFSJ TECH no planejamento e no acompanhamento.
+- [Redes e Wi-Fi](https://cfsjtech.vercel.app/redes-e-conectividade): A CFSJ TECH avalia e configura redes e Wi-Fi em Belo Horizonte e região: cobertura de sinal, roteadores, switches e access points, rede separada para visitantes e organização de senhas e acessos. Projetos de redes corporativas são executados com parceiros especializados, com a CFSJ TECH na avaliação e na configuração.
+- [Servidores e NAS](https://cfsjtech.vercel.app/servidores-e-armazenamento): A CFSJ TECH instala e configura servidores de arquivos e NAS QNAP para residências e pequenas empresas em Belo Horizonte: volumes, pastas compartilhadas, usuários, permissões, alertas e rotinas de backup. O responsável técnico concluiu o curso Certificação Técnica QNAP (QNAP Brasil, 2025).
+- [Backup e proteção de dados](https://cfsjtech.vercel.app/backup-e-protecao-de-dados): A CFSJ TECH planeja e configura rotinas de backup para residências e pequenas empresas em Belo Horizonte, com cópias em mais de um lugar (por exemplo, NAS e nuvem) e teste de recuperação, para que os arquivos possam ser restaurados quando necessário.
+- [Segurança de rede e CFTV](https://cfsjtech.vercel.app/seguranca-e-cftv): A CFSJ TECH revisa a segurança de redes (senhas, atualizações, segmentação e acesso remoto) e instala e configura sistemas de CFTV em Belo Horizonte e região. Projetos de CFTV de grande porte, demandas avançadas de segurança e a instalação elétrica são feitos com parceiros habilitados.
+- [Computadores e workstations](https://cfsjtech.vercel.app/computadores-e-workstations): A CFSJ TECH faz montagem, upgrade, diagnóstico de hardware e manutenção de desktops, notebooks e workstations em Belo Horizonte, com avaliação do conjunto antes de qualquer troca de peça. O diagnóstico usa ferramentas como multímetro e osciloscópio.
+- [Suporte e manutenção](https://cfsjtech.vercel.app/suporte-e-manutencao): A CFSJ TECH presta suporte técnico e manutenção preventiva e corretiva de computadores e equipamentos de rede em Belo Horizonte e região, incluindo limpeza técnica, troca de pasta térmica, desoxidação de contatos e revisão de temperatura e fluxo de ar.
+- [Energia e continuidade](https://cfsjtech.vercel.app/energia-e-continuidade): A CFSJ TECH dimensiona e configura nobreaks para computadores, servidores, NAS e equipamentos de rede em Belo Horizonte, incluindo o desligamento controlado dos equipamentos. Instalações elétricas, como circuitos dedicados e aterramento, são feitas por profissional legalmente habilitado.
+
+## Público
+
+- [Para empresas](https://cfsjtech.vercel.app/para-empresas): pequenas e médias empresas.
+- [Residências e profissionais](https://cfsjtech.vercel.app/para-residencias): computadores, Wi-Fi, backup e workstations.
+
+## Conhecimento
+
+- [Perguntas frequentes](https://cfsjtech.vercel.app/perguntas-frequentes): região, avaliação, orçamento, escopo e parceiros.
+- [Diagnóstico guiado](https://cfsjtech.vercel.app/diagnostico): hipóteses por sintoma.
+- [Computador liga, mas não dá vídeo: o que pode ser](https://cfsjtech.vercel.app/pc-liga-mas-nao-da-video): Hipóteses comuns, o que observar e por que testar antes de trocar peças.
+- [HD ou SSD: como saber o que seu computador usa e quando vale trocar](https://cfsjtech.vercel.app/hd-ou-ssd): A diferença, como verificar no Windows e quando a troca faz sentido.
+- [Regra 3-2-1 de backup: o que é e como aplicar](https://cfsjtech.vercel.app/backup-regra-3-2-1): Três cópias, duas mídias, uma fora do local, aplicada a casas e empresas.
+- [Wi-Fi com sinal cheio e internet lenta: por que acontece](https://cfsjtech.vercel.app/wifi-sinal-cheio-internet-lenta): Barrinhas cheias não garantem conexão boa. Veja as causas mais comuns.
 
 ## Institucional
 
-- [Sobre](https://cfsjtech.vercel.app/sobre): quem atende e como verificar a empresa.
-- [Metodologia](https://cfsjtech.vercel.app/metodologia): triagem, diagnóstico, direcionamento, execução e validação.
-- [Institucional](https://cfsjtech.vercel.app/institucional): missão, visão, valores e compromissos.
-- [Componentes e upgrades](https://cfsjtech.vercel.app/produtos): orientação antes de comprar peças.
-- [Privacidade](https://cfsjtech.vercel.app/privacidade) e [Termos de uso](https://cfsjtech.vercel.app/termos-de-uso).
+- [Sobre](https://cfsjtech.vercel.app/sobre): quem atende, método e como verificar.
+- [Projetos e bancada](https://cfsjtech.vercel.app/projetos): registros reais de bancada e ferramentas.
+- [Contato](https://cfsjtech.vercel.app/contato), [Privacidade](https://cfsjtech.vercel.app/privacidade), [Termos de uso](https://cfsjtech.vercel.app/termos-de-uso).
 
 ## Optional
 

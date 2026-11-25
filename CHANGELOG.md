@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-11-25 — Reestruturação corporativa
+
+### Alterado
+- Novo Design System (tokens, superfícies claras e escuras, ícones de linha, estados) e novo layout em todas as páginas.
+- Arquitetura por necessidade e por público: menu de soluções, páginas para empresas e residências, central de conhecimento.
+- Formulário com perfil do cliente, validação por campo e alternativa pelo WhatsApp.
+
+### Adicionado
+- 8 páginas de soluções com problema, impacto, solução, benefícios, escopo (direto x parceiro), método, perguntas e chamadas.
+- Projetos e bancada, 4 guias técnicos (Article), página de conhecimento.
+- Camada de eventos de conversão sem rastreadores (`docs/ANALYTICS.md`).
+- Documentação: `docs/REDESIGN_2026-11.md`, `docs/DESIGN_SYSTEM.md`.
+
+### Removido
+- Páginas finas (institucional, metodologia, produtos, serviços, portfólio), agora redirecionadas.
+
 ## 2026-11-25
 
 ### Alterado
