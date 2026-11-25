@@ -463,7 +463,7 @@ Em Belo Horizonte e região. O endereço é R. João Alexandre Píres, 730, Mili
 
 ### Como peço uma avaliação?
 
-O canal principal é o WhatsApp (31) 99769-7561. Também dá para usar o formulário da página de contato, que abre o WhatsApp com a mensagem pronta, ou mandar um Direct para @cfsj.tech no Instagram.
+O canal principal é o WhatsApp (31) 99769-7561. Também dá para enviar o pedido pelo formulário da página de contato, que chega por e-mail, ou mandar um Direct para @cfsj.tech no Instagram.
 
 ### O que devo informar no primeiro contato?
 
@@ -735,9 +735,9 @@ Encarregado pelo tratamento de dados (LGPD, art. 41): [preencher nome]. Contato:
 
 ## 2. O que este site coleta
 
-Este site não usa cookies, não tem ferramentas de análise de tráfego, pixels de anúncio nem cadastro, e não guarda os dados digitados no formulário de contato.
+Este site não usa cookies, não tem ferramentas de análise de tráfego, pixels de anúncio nem cadastro.
 
-O formulário de contato apenas monta uma mensagem e abre o WhatsApp no seu aparelho. Os dados só chegam à CFSJ TECH se você decidir enviar a mensagem.
+O formulário de contato tem duas opções. Em "Enviar pedido", os dados digitados (nome, contato para retorno, tipo de atendimento, equipamento, sintoma e urgência) são enviados por e-mail à CFSJ TECH através do serviço Resend; o site não guarda esses dados em banco de dados. Em "Prefiro enviar pelo WhatsApp", o site só monta a mensagem e abre o WhatsApp no seu aparelho, e os dados só chegam à CFSJ TECH se você decidir enviá-la.
 
 Como qualquer site, a hospedagem registra dados técnicos de acesso (como endereço IP, data e hora e navegador) para segurança e funcionamento. Esse registro é feito pelo provedor de hospedagem, conforme a política dele.
 
@@ -761,7 +761,7 @@ Durante a manutenção, os arquivos do equipamento podem ficar acessíveis. A CF
 
 ## 6. Compartilhamento
 
-As conversas passam pelos serviços que você escolheu usar (WhatsApp e Instagram, da Meta), que têm políticas próprias. Fora isso, os dados só são compartilhados quando a lei exigir.
+As conversas passam pelos serviços que você escolheu usar (WhatsApp e Instagram, da Meta), que têm políticas próprias. Os pedidos enviados pelo formulário passam pela hospedagem do site (Vercel) e pelo serviço de e-mail Resend, que podem processar dados fora do Brasil, com as garantias previstas no art. 33 da LGPD. Fora isso, os dados só são compartilhados quando a lei exigir.
 
 ## 7. Por quanto tempo os dados ficam guardados
 

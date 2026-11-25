@@ -20,6 +20,8 @@ jobs:
           python-version: "3.12"
       - name: Validar páginas, JSON-LD e afirmações proibidas
         run: python scripts/validate_site.py
+      - name: Testar a função do formulário
+        run: node tests/api-contato.test.js
       - name: Testar minificação
         run: |
           cp -r public /tmp/public-min

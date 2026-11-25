@@ -12,12 +12,20 @@ Endereço recomendado: **https://cfsjtech.vercel.app**. Em 25/11/2026, `cfsjtech
 3. A configuração já está no `vercel.json`: sem framework, build `python3 scripts/minify_assets.py`, saída `public`.
 4. Cada PR passa a ter um link de pré-visualização.
 
-## 2. Trocar o endereço no site
+## 2. Formulário de contato por e-mail (Resend)
+O formulário envia o pedido para `api/contato.js`, uma função da Vercel que manda um e-mail pelo Resend. Se a função não estiver configurada (ou no GitHub Pages, que não roda funções), o site mostra a opção de enviar pelo WhatsApp.
+1. Em https://resend.com, crie uma chave de API com permissão só de envio ("Sending access").
+2. Na Vercel, "Settings → Environment Variables" do projeto `cfsjtech`, crie `RESEND_API_KEY` (a chave) e `CONTACT_TO` (o e-mail que recebe os pedidos). Veja `.env.example`.
+3. Sem domínio verificado, o Resend só entrega para o e-mail dono da conta, usando o remetente `onboarding@resend.dev`. Para usar outro remetente é preciso um domínio próprio verificado (pago).
+4. Faça um novo deploy e teste o formulário.
+Proteções: campo isca contra robôs, limite de 5 envios por IP a cada 10 minutos, checagem de origem, limite de tamanho dos campos e escape de HTML. Testes em `tests/api-contato.test.js`.
+
+## 3. Trocar o endereço no site
 1. Em `site.config.json`, mude `site_url` para `https://cfsjtech.vercel.app/` e `clean_urls` para `true`.
 2. Rode `python scripts/build_site.py` e `python scripts/validate_site.py`.
 3. Abra um PR, confira a pré-visualização e mescle.
 
-## 3. Depois da troca
+## 4. Depois da troca
 - Search Console: adicionar a propriedade `https://cfsjtech.vercel.app/` (prefixo de URL, verificação pela meta já presente) e enviar o `sitemap.xml`.
 - Bing Webmaster Tools: importar do Search Console.
 - Instagram: trocar o link da bio para `https://cfsjtech.vercel.app/links`.

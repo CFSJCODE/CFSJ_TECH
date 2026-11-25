@@ -63,24 +63,66 @@
 
   const form = document.querySelector('[data-contact-form]');
   if (form) {
-    form.addEventListener('submit', (event) => {
-      event.preventDefault();
-      const data = new FormData(form);
-      const nome = data.get('nome') || '';
-      const tipo = data.get('tipo') || '';
-      const equipamento = data.get('equipamento') || '';
-      const mensagem = data.get('mensagem') || '';
-      const urgencia = data.get('urgencia') || '';
+    const status = form.querySelector('[data-form-status]');
+    const submitButton = form.querySelector('[data-submit]');
+    const field = (name) => String(new FormData(form).get(name) || '').trim();
+    const whatsappUrl = () => {
       const texto = [
         'Olá, CFSJ TECH.',
-        `Meu nome é ${nome}.`,
-        `Tipo de atendimento: ${tipo}.`,
-        `Equipamento: ${equipamento}.`,
-        `Sintoma ou objetivo: ${mensagem}.`,
-        `Urgência: ${urgencia}.`
+        `Meu nome é ${field('nome')}.`,
+        `Tipo de atendimento: ${field('tipo')}.`,
+        `Equipamento: ${field('equipamento')}.`,
+        `Sintoma ou objetivo: ${field('mensagem')}.`,
+        `Urgência: ${field('urgencia')}.`
       ].join(' ');
-      const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(texto)}`;
-      window.open(url, '_blank', 'noopener,noreferrer');
+      return `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(texto)}`;
+    };
+    const showStatus = (text, withWhatsapp) => {
+      if (!status) return;
+      status.textContent = text;
+      if (withWhatsapp) {
+        const link = document.createElement('a');
+        link.href = whatsappUrl();
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.className = 'text-link';
+        link.textContent = ' Enviar pelo WhatsApp';
+        status.appendChild(link);
+      }
+    };
+    const whatsappButton = form.querySelector('[data-whatsapp-send]');
+    if (whatsappButton) {
+      whatsappButton.addEventListener('click', () => {
+        if (!field('nome') || !field('mensagem')) {
+          form.reportValidity();
+          return;
+        }
+        window.open(whatsappUrl(), '_blank', 'noopener,noreferrer');
+      });
+    }
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const payload = Object.fromEntries(new FormData(form).entries());
+      if (submitButton) submitButton.disabled = true;
+      showStatus('Enviando...');
+      try {
+        const response = await fetch('api/contato', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const result = await response.json().catch(() => ({}));
+        if (response.ok && result.ok) {
+          form.reset();
+          showStatus('Pedido enviado. A CFSJ TECH vai responder pelo contato que você informou.');
+        } else {
+          showStatus((result.erro || 'Não foi possível enviar agora.') + ' Você pode mandar a mesma mensagem pelo WhatsApp:', true);
+        }
+      } catch (error) {
+        showStatus('Não foi possível enviar agora. Você pode mandar a mesma mensagem pelo WhatsApp:', true);
+      } finally {
+        if (submitButton) submitButton.disabled = false;
+      }
     });
   }
 })();

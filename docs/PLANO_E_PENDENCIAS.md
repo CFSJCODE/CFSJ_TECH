@@ -62,7 +62,9 @@ Validação: `scripts/validate_site.py` confere se todo JSON-LD é JSON válido.
 | XSS | Feito: o formulário só monta texto para o WhatsApp com `encodeURIComponent`; CSP bloqueia scripts externos e inline |
 | SRI | N/A: não há scripts ou estilos de terceiros (Google Fonts removido) |
 | Busca de segredos (Gitleaks), CodeQL, Dependabot | Feito em `.github/` |
-| SQL Injection, CSRF, validação no backend, autenticação, MFA de painel, cookies Secure/HttpOnly, rate limiting, CORS, CAPTCHA | N/A: site estático sem backend, sem login e sem cookies |
+| Função de contato (`api/contato.js`) | Validação e limite de tamanho no servidor, escape de HTML no e-mail, checagem de origem (contra envio de outros sites), limite de 5 envios por IP a cada 10 min, campo isca contra robôs, chave só em variável de ambiente |
+| CAPTCHA/Turnstile | Não aplicado por ora: o campo isca e o limite por IP bastam para o volume esperado. Adicionar se aparecer spam |
+| SQL Injection, autenticação, MFA de painel, cookies Secure/HttpOnly | N/A: sem banco de dados, sem login e sem cookies |
 | WAF, DDoS, HTTPS com renovação automática | Hospedagem (Vercel e GitHub Pages incluem proteção de borda e certificados automáticos) |
 | MFA na conta do GitHub, Vercel e Registro.br | Você: ativar autenticação em dois fatores nas três contas |
 | Backups e teste de restauração | O repositório Git é o backup do site. Você: manter uma cópia local e testar uma restauração por ano |
@@ -103,7 +105,7 @@ Feito (rascunho): `privacidade.html` e `termos-de-uso.html`, linkadas no rodapé
 ## 9. Engenharia
 
 Feito: README, CHANGELOG, SECURITY, CONTRIBUTING (já existiam), `.github/CODEOWNERS`, `docs/ARQUITETURA.md`, `docs/DEPLOY_VERCEL.md`, `.editorconfig`, `.gitattributes`, `.gitignore`, `dependabot.yml`.
-N/A: `.env.example` (não há variáveis), `package.json`/lock, `tsconfig`, ESLint, Prettier (não há Node nem TypeScript no projeto; os scripts são Python sem dependências), Dockerfile e compose (site estático; não agrega).
+`.env.example` (variáveis da função de contato). N/A: `package.json`/lock, `tsconfig`, ESLint, Prettier (não há Node nem TypeScript no projeto; os scripts são Python sem dependências), Dockerfile e compose (site estático; não agrega).
 LICENSE: mantido "todos os direitos reservados". **Você** decide se quer outra.
 
 ## 10. CI/CD e qualidade
@@ -119,4 +121,4 @@ Ver `docs/OBSERVABILIDADE.md`. Prioridade: Search Console (já verificado), Bing
 ## 12. Hospedagem e domínio
 
 Decisão do Cláudio: endereço **gratuito**. Recomendado: `cfsjtech.vercel.app` (parecia livre em 25/11/2026). Como o plano gratuito da Vercel é para uso não comercial, a alternativa gratuita com uso comercial permitido é o Cloudflare Pages (`cfsjtech.pages.dev`), já preparado com `public/_headers` e `public/_redirects`. Passos em `docs/DEPLOY_VERCEL.md`.
-**Você:** escolher a plataforma e aprovar a criação do projeto. O deploy do GitHub Pages continua ativo até lá.
+Feito: projeto `cfsjtech` criado na Vercel (pausado até o OK do Cláudio). **Você:** criar a chave do Resend e as variáveis `RESEND_API_KEY` e `CONTACT_TO` na Vercel (ver `docs/DEPLOY_VERCEL.md`) e autorizar a publicação. O deploy do GitHub Pages continua ativo até lá.
