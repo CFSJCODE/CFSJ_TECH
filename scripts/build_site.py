@@ -323,13 +323,13 @@ def founder() -> dict:
         "knowsAbout": ["Infraestrutura de TI", "Suporte técnico", "Hardware, servidores e workstations", "Sistemas embarcados", "Internet das Coisas", "Visão computacional", "Inteligência Artificial", "Robótica educacional"],
         "image": BASE + "assets/images/claudio-responsavel-tecnico-480.webp",
         "worksFor": {"@id": ORG_ID},
-        "hasCredential": {
-            "@type": "EducationalOccupationalCredential",
-            "name": "Certificação Técnica QNAP (certificado de conclusão de curso, 12 horas)",
-            "credentialCategory": "Certificado de conclusão de curso",
-            "dateCreated": "2025-03-16",
-            "recognizedBy": {"@type": "Organization", "name": "QNAP Brasil"},
-        },
+        "hasCredential": [
+            {"@type": "EducationalOccupationalCredential", "name": "Certificação Técnica QNAP (certificado de conclusão de curso, 12 horas)", "credentialCategory": "Certificado de conclusão de curso", "dateCreated": "2025-03-16", "recognizedBy": {"@type": "Organization", "name": "QNAP Brasil"}},
+            {"@type": "EducationalOccupationalCredential", "name": "ConnectSIX 2025 (8 horas)", "credentialCategory": "Certificado de conclusão", "dateCreated": "2025-08-23", "recognizedBy": {"@type": "Organization", "name": "SIXCORE"}},
+            {"@type": "EducationalOccupationalCredential", "name": "Academia do Hardware (200 horas)", "credentialCategory": "Certificado de conclusão", "dateCreated": "2025-11-26", "recognizedBy": {"@type": "Organization", "name": "Instituto Alpha"}},
+            {"@type": "EducationalOccupationalCredential", "name": "Kingston Maker – Montagem de PC Gamer (17 horas)", "credentialCategory": "Certificado de conclusão", "dateCreated": "2026-07-17", "recognizedBy": {"@type": "Organization", "name": "Kingston Maker"}},
+            {"@type": "EducationalOccupationalCredential", "name": "Introdução ao Design de Placas de Circuito Impresso", "credentialCategory": "Certificado de conclusão", "recognizedBy": {"@type": "Organization", "name": "Plataforma Robô Lúdico"}}
+        ],
     }
 
 
