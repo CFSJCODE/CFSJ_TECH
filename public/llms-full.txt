@@ -2125,6 +2125,18 @@ Formação que integra computação, matemática aplicada, eletrônica, arquitet
 
 -
 
+2025 – 2026
+
+### Formação complementar em hardware, redes e eletrônica
+
+Cursos e treinamentos técnicos
+
+Em paralelo à graduação, aprofundou a base prática que sustenta sua atuação profissional. Concluiu a Academia do Hardware, do Instituto Alpha (200 horas, 2025), dedicada à montagem e manutenção de desktops e notebooks, à instalação de sistemas Windows e Linux e à montagem de redes cabeadas e sem fio, e o curso Kingston Maker de montagem de computadores (17 horas, 2026), voltado a compatibilidade de componentes, configuração e otimização.
+
+No campo do armazenamento e das redes, concluiu o curso Certificação Técnica QNAP (QNAP Brasil, 12 horas, 2025) e o treinamento ConnectSIX 2025, da SIXCORE (8 horas), que abordou inspeção profunda de pacotes (DPI) com UniFi e otimização de redes sem fio Mikrotik com CAPsMAN. Na eletrônica, concluiu o treinamento de Introdução ao Design de Placas de Circuito Impresso da Plataforma Robô Lúdico, com foco em esquemáticos, layout, posicionamento de componentes e dimensionamento de trilhas.
+
+-
+
 2018 – 2024
 
 ### Ensino Médio com itinerário formativo BETA
@@ -2152,7 +2164,7 @@ Direção técnica de microempresa individual de serviços de tecnologia para pe
 
 - Suporte técnico e infraestrutura de TI: falhas de hardware, software, sistemas operacionais, periféricos e recursos de infraestrutura.
 
-- Manutenção preventiva e corretiva de desktops, notebooks e workstations, incluindo diagnóstico, limpeza técnica, substituição de componentes e otimização de desempenho.
+- Manutenção preventiva e corretiva de desktops, notebooks e workstations, incluindo diagnóstico, limpeza técnica, substituição de componentes e otimização de desempenho. No diagnóstico de notebooks, a prática é complementada pela participação no evento "O Segredo dos Notebooks: Do Diagnóstico ao Lucro" (João Tec Treinamentos, 10 horas, 2026).
 
 - Instalação e configuração de sistemas operacionais, programas, drivers, ferramentas de segurança, impressoras e demais recursos.
 
@@ -2208,6 +2220,8 @@ Pesquisa e desenvolvimento em colaboração com a startup DRONECAMP, com foco em
 
 Projeto: DRONECAMP — Plataforma Inteligente de Inspeção Industrial com IA.
 
+Para fortalecer a base teórica da pesquisa, participou do evento Matemática para Machine Learning, da Sigmoidal, conduzido pelo prof. Carlos Melo (8 horas, outubro e novembro de 2026).
+
 Projetos
 ## Projetos em destaque
 
@@ -2220,6 +2234,11 @@ Visão computacional
 ### DRONECAMP
 
 Visão computacional e aprendizado profundo para detectar, segmentar e classificar anomalias em coberturas industriais, no âmbito da Iniciação Tecnológica da PUC Minas.
+
+Hackathon
+### STARASO
+
+Projeto desenvolvido na participação no NASA International Space Apps Challenge 2026, em Belo Horizonte (14 e 15 de novembro, 20 horas), hackathon internacional promovido pela NASA com organização local do Colégio Santa Maria Minas e da PUC Minas, envolvendo pesquisa científica, desenvolvimento de software e colaboração interdisciplinar.
 
 Competências
 ## Competências técnicas
@@ -2238,101 +2257,6 @@ Python, OpenCV, PyTorch, YOLO, FastAPI, Deep Learning, Transfer Learning e pipel
 
 Em aprofundamentoFirmware para ESP32, sistemas em tempo real, fusão sensorial, LiDAR, navegação autônoma, EKF-SLAM, visão computacional e computação de alto desempenho.
 
-Formação complementar
-## Formação complementar e certificações
-
-Em ordem cronológica inversa. Títulos, instituições, datas e cargas horárias conforme os próprios certificados; "participação" e "conclusão" seguem o que cada documento informa.
-
--
-
-14–15/11/2026
-
-### NASA International Space Apps Challenge 2026 – Belo Horizonte
-
-Certificado de participação · 20 horas
-
-Hackathon internacional promovido pela NASA, com organização local do Colégio Santa Maria Minas e da PUC Minas. Participação com o projeto STARASO, envolvendo pesquisa científica, desenvolvimento de software e colaboração interdisciplinar.
-
--
-
-27/10 – 04/11/2026
-
-### Matemática para Machine Learning
-
-Sigmoidal, com o prof. Carlos Melo · Certificado de participação · 8 horas · emitido em 06/11/2026
-
-Fundamentos matemáticos aplicados ao aprendizado de máquina, em complemento à atuação em Iniciação Tecnológica na PUC Minas.
-
--
-
-28/08/2026
-
-### Primeiros Passos – UNEARTHED – Explore (material EAD)
-
-FIRST LEGO League Explore · Certificado de participação · concluído em 28/08/2026
-
-Preparação para a condução de atividades educacionais de robótica e o desenvolvimento de equipes na metodologia FIRST.
-
--
-
-20–23/07/2026
-
-### O Segredo dos Notebooks: Do Diagnóstico ao Lucro
-
-João Tec Treinamentos · Certificado de participação · 10 horas (4 aulas)
-
-Diagnóstico técnico e manutenção de notebooks e estratégias para a prestação profissional de serviços na área.
-
--
-
-17/07/2026
-
-### Kingston Maker – Montagem de PC Gamer
-
-Kingston, Terabyte e CNB Academy · Certificado de conclusão · 17 horas (74 aulas, 3 módulos)
-
-Montagem, configuração, compatibilidade de componentes e otimização de computadores.
-
--
-
-26/11/2025
-
-### Academia do Hardware
-
-Instituto Alpha · Certificado de conclusão · 200 horas
-
-Montagem e manutenção de computadores desktop e notebooks, instalação de sistemas Windows e Linux e montagem de redes cabeadas e sem fio.
-
--
-
-23/08/2025
-
-### ConnectSIX 2025
-
-SIXCORE · Certificado de conclusão · 8 horas
-
-Treinamento em infraestrutura de redes, com tópicos como inspeção profunda de pacotes (DPI) com UniFi e otimização de redes sem fio Mikrotik (CAPsMAN).
-
--
-
-16/03/2025
-
-### Certificação Técnica QNAP
-
-QNAP Brasil · Certificado de conclusão de curso · 12 horas
-
-Instalação, configuração e administração de sistemas de armazenamento em rede (NAS). Ver certificado.
-
--
-
-Sem data no certificado
-
-### Introdução ao Design de Placas de Circuito Impresso
-
-Plataforma Robô Lúdico, com o prof. Diego Moreira · Certificado de conclusão
-
-Esquemáticos eletrônicos, geração de layout, posicionamento de componentes, dimensionamento de trilhas e processo de fabricação e montagem de placas de circuito impresso.
-
 Extensão e liderança
 ## Atividades de extensão
 
@@ -2340,7 +2264,7 @@ Extensão e liderança
 
 - PUC Minas: participação em projetos de extensão, como o Hub de Extensão (HUB PROEX) e o ImersãoTec.
 
-- Robótica educacional: suporte técnico à equipe Teen Wolf na FIRST LEGO League (FLL).
+- Robótica educacional: suporte técnico à equipe Teen Wolf na FIRST LEGO League (FLL) e participação no material de formação "Primeiros Passos – UNEARTHED – Explore", da FIRST LEGO League Explore (2026), voltado à condução de atividades educacionais e ao desenvolvimento de equipes na metodologia FIRST.
 
 ## Precisa de suporte técnico ou infraestrutura de TI?
 
