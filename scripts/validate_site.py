@@ -17,7 +17,7 @@ PUBLIC = ROOT / "public"
 REQUIRED = [
     "index.html", "solucoes.html", "para-empresas.html", "para-residencias.html", "projetos.html",
     "conhecimento.html", "diagnostico.html", "perguntas-frequentes.html", "qnap-nas.html", "sobre.html",
-    "contato.html", "privacidade.html", "termos-de-uso.html", "links.html", "404.html", "500.html",
+    "contato.html", "privacidade.html", "termos-de-uso.html", "links.html", "404.html", "500.html", "claudio-francisco-dos-santos-junior.html",
     "infraestrutura-de-ti.html", "redes-e-conectividade.html", "servidores-e-armazenamento.html",
     "backup-e-protecao-de-dados.html", "seguranca-e-cftv.html", "computadores-e-workstations.html",
     "suporte-e-manutencao.html", "energia-e-continuidade.html",
