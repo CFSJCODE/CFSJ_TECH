@@ -64,7 +64,7 @@
   --shadow-3: 0 16px 40px rgba(1, 10, 19, .18);
 
   /* Grid */
-  --max: 1200px;
+  --max: 1320px;
   --gutter: clamp(16px, 4vw, 32px);
   --header-h: 68px;
 
@@ -85,6 +85,8 @@
   background: var(--bg);
   color: var(--text);
 }
+
+.icon-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 
 /* 2. Base ----------------------------------------------------------------- */
 *, *::before, *::after { box-sizing: border-box; }

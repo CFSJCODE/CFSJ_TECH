@@ -58,7 +58,7 @@ def esc(text: str) -> str:
 
 
 def icon(name: str, cls: str = "icon") -> str:
-    return f'<svg class="{cls}" aria-hidden="true" focusable="false"><use href="assets/icons.svg#{name}"></use></svg>'
+    return f'<svg class="{cls}" aria-hidden="true" focusable="false"><use href="#{name}"></use></svg>'
 
 
 # ---------------------------------------------------------------------------
@@ -813,6 +813,23 @@ def fill_generated(text: str) -> str:
     return re.sub(r"<!-- gerado:([a-z-]+) -->.*?<!-- /gerado -->", repl, text, flags=re.S)
 
 
+SPRITE_PATH = PUBLIC / "assets" / "icons.svg"
+
+
+def sprite() -> str:
+    """Sprite de ícones embutido na página (funciona também em file:// e sem requisição extra)."""
+    svg = SPRITE_PATH.read_text(encoding="utf-8")
+    svg = re.sub(r"<!--.*?-->", "", svg, flags=re.S)
+    svg = re.sub(r"\s*\n\s*", "", svg)
+    svg = svg.replace('<svg xmlns="http://www.w3.org/2000/svg">', '<svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" focusable="false">', 1)
+    return svg
+
+
+def inject_sprite(text: str) -> str:
+    text = re.sub(r'\n?<svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite".*?</svg>', "", text, count=1, flags=re.S)
+    return re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + NL + sprite(), text, count=1)
+
+
 def build_page(name: str) -> None:
     path = PUBLIC / name
     if name in REDIRECTS:
@@ -842,6 +859,8 @@ def build_page(name: str) -> None:
             text = re.sub(r'\n\s*<a class="whatsapp-fab".*?</a>', "", text, flags=re.S)
         else:
             text = re.sub(r'<a class="whatsapp-fab".*?</a>', lambda m: fab(name), text, count=1, flags=re.S)
+    text = re.sub(r'href="assets/icons\.svg#', 'href="#', text)
+    text = inject_sprite(text)
     body = text
     text = re.sub(r"<head>.*?</head>", lambda m: head(name, body), text, count=1, flags=re.S)
     path.write_text(text, encoding="utf-8")
