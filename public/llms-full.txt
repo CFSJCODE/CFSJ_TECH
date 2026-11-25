@@ -2248,6 +2248,27 @@ Hackathon
 
 Projeto desenvolvido na participação no NASA International Space Apps Challenge 2026, em Belo Horizonte (14 e 15 de novembro, 20 horas), hackathon internacional promovido pela NASA com organização local do Colégio Santa Maria Minas e da PUC Minas, envolvendo pesquisa científica, desenvolvimento de software e colaboração interdisciplinar.
 
+Projeto em desenvolvimento
+## Veículo Terrestre Não Tripulado (UGV) da classe AMR
+
+Plataforma robótica móvel da classe AMR (Autonomous Mobile Robot), concebida para o estudo de robótica móvel, sensoriamento e integração hardware-software.
+
+Vista em perspectiva.
+Vista lateral.
+Vista superior, sem o LiDAR.
+
+### Arquitetura de hardware
+
+- Plataforma de locomoção: chassi esteirado Rocket Tank, da Robocore Tecnologia (aproximadamente 175 × 152 mm e 405 g, segundo o desenho técnico do fabricante).
+
+- Controle: placa Robocore Vespa, baseada no microcontrolador ESP32.
+
+- Percepção: sensor LiDAR rotativo, montado em suporte elevado sobre o chassi, e um módulo de sensor adicional.
+
+- Energia: porta-baterias para células de íon de lítio no formato 18650.
+
+Em desenvolvimentoO projeto está em fase de desenvolvimento. Objetivos, software embarcado, algoritmos e resultados serão descritos nesta página conforme forem documentados.
+
 Competências
 ## Competências técnicas
 
