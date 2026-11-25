@@ -158,12 +158,14 @@ PAGES: dict[str, dict] = {
         "description": "Como a CFSJ TECH trata dados pessoais no site e no atendimento, de acordo com a LGPD. O site não usa cookies nem ferramentas de rastreamento.",
         "crumb": "Privacidade",
         "wa": "Olá, CFSJ TECH. Tenho uma dúvida sobre meus dados pessoais.",
+            "robots": "noindex, follow",  # rascunho até o preenchimento dos dados e revisão jurídica
     },
     "termos-de-uso.html": {
         "title": "Termos de uso do site | CFSJ TECH",
         "description": "Condições de uso do site da CFSJ TECH: conteúdo informativo, orçamentos, propriedade intelectual e links externos.",
         "crumb": "Termos de uso",
         "wa": "Olá, CFSJ TECH. Tenho uma dúvida sobre os termos do site.",
+            "robots": "noindex, follow",  # rascunho até o preenchimento dos dados e revisão jurídica
     },
     "links.html": {
         "title": "CFSJ TECH | Links do Instagram",
