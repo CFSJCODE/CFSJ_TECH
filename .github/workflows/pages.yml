@@ -40,7 +40,7 @@ jobs:
         run: python scripts/minify_assets.py
 
       - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Upload static artifact
         uses: actions/upload-pages-artifact@v3
