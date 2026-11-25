@@ -71,6 +71,13 @@
     });
   }, { passive: true });
 
+  var headerEl = document.querySelector('[data-header]');
+  if (headerEl) {
+    var onScroll = function () { headerEl.classList.toggle('is-scrolled', window.scrollY > 8); };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+  }
+
   /* 2. Menu ---------------------------------------------------------------- */
   var menuButton = document.querySelector('[data-menu-button]');
   var nav = document.querySelector('[data-nav]');
