@@ -2244,7 +2244,7 @@ Visão computacional
 Visão computacional e aprendizado profundo para detectar, segmentar e classificar anomalias em coberturas industriais, no âmbito da Iniciação Tecnológica da PUC Minas.
 
 Robótica e IoT
-### Prowl
+### Veículo Terrestre Não Tripulado (UGV) da classe AMR
 
 UGV acadêmico da classe AMR com navegação baseada em LiDAR e telemetria ambiental via MQTT. Ver detalhes.
 
@@ -2254,7 +2254,7 @@ Hackathon
 Projeto desenvolvido na participação no NASA International Space Apps Challenge 2026, em Belo Horizonte (14 e 15 de novembro, 20 horas), hackathon internacional promovido pela NASA com organização local do Colégio Santa Maria Minas e da PUC Minas, envolvendo pesquisa científica, desenvolvimento de software e colaboração interdisciplinar.
 
 Projeto acadêmico · PUC Minas
-## Prowl: Veículo Terrestre Não Tripulado (UGV) da classe AMR
+## Veículo Terrestre Não Tripulado (UGV) da classe AMR (Autonomous Mobile Robot)
 
 Protótipo de UGV acadêmico, desenvolvido na disciplina Internet das Coisas I do curso de Engenharia de Computação da PUC Minas, que integra robótica móvel, navegação baseada em LiDAR e monitoramento ambiental com telemetria IoT.
 
@@ -2282,7 +2282,7 @@ Vista superior, sem o LiDAR.
 
 - Pipelines em Python: coleta, preparação de dados para Inteligência Artificial e exportação no formato do Bosch BME AI-Studio.
 
-O projeto segue em desenvolvimento; a descrição reflete o que está implementado no repositório. Código-fonte: github.com/CFSJCODE/Prowl.
+O projeto segue em desenvolvimento; a descrição reflete o que está implementado no repositório. Código-fonte: repositório do projeto no GitHub.
 
 Competências
 ## Competências técnicas
