@@ -4,7 +4,7 @@ Decisão do Cláudio (25/11/2026): o endereço deve ser **gratuito**. Domínios 
 
 Endereço recomendado: **https://cfsjtech.vercel.app**. Em 25/11/2026, `cfsjtech.vercel.app`, `cfsj-tech.vercel.app` e `cfsjtech-informatica.vercel.app` respondiam 404 (sem projeto publicado), o que indica que estão livres. A confirmação só vem ao criar o projeto.
 
-Nada disso foi executado. Cada passo depende de aprovação do Cláudio.
+**Feito em 25/11/2026, a pedido do Cláudio:** projeto `cfsjtech` criado na equipe CFSJTECH da Vercel e ligado a `CFSJCODE/CFSJ_TECH` (ramo de produção `main`). Cada PR gera uma prévia; a produção em `cfsjtech.vercel.app` só é publicada quando o PR for mesclado no `main`.
 
 ## 1. Criar o projeto na Vercel (plano Hobby, gratuito)
 1. Em https://vercel.com, entre com a conta do GitHub e ative a autenticação em dois fatores.
