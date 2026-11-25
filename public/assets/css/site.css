@@ -406,8 +406,33 @@ address { font-style: normal; }
   .js [data-reveal] { opacity: 1; transform: none; }
 }
 @media print {
-  .site-header, .whatsapp-fab, .site-footer, .breadcrumbs, .cta-band { display: none !important; }
-  body { color: #000; background: #fff; }
+  @page { size: A4; margin: 14mm 14mm 16mm; }
+  .site-header, .whatsapp-fab, .site-footer, .breadcrumbs, .cta-band, .no-print, .icon-sprite { display: none !important; }
+  html, body { color: #000; background: #fff; font-size: 10.5pt; }
+  .surface-dark, .section, .section-alt, .page-header, .hero { --bg: #fff; --bg-alt: #fff; --text: #0e1a26; --text-muted: #333; --link: #00566e; --border: #ccd5dd; background: #fff !important; color: #0e1a26 !important; }
+  .section, .page-header { padding-block: 10pt !important; }
+  .section-head { margin-bottom: 8pt; }
+  h1 { font-size: 22pt; } h2 { font-size: 15pt; } h3 { font-size: 11.5pt; }
+  .eyebrow { color: #00566e; }
+  .profile-tags li { border-color: #999 !important; color: #333 !important; }
+  .founder-photo { width: 90pt !important; height: 90pt !important; box-shadow: none; border: 1pt solid #ccc; }
+  .profile-hero { grid-template-columns: 90pt 1fr; gap: 16pt; }
+  .card, .note, .figure { break-inside: avoid; box-shadow: none; }
+  .timeline-list > li { padding-bottom: 10pt; }
+  h2, h3, .timeline-date, .eyebrow { break-after: avoid; }
+  .section-head { max-width: none; break-inside: avoid; }
+  .section-head h2 { max-width: none !important; }
+  .split > * + * { margin-top: 10pt; }
+  .checklist { display: block; }
+  .checklist li + li { margin-top: 5pt; }
+  li, p { orphans: 3; widows: 3; }
+  .timeline-list > li::before { box-shadow: none; }
+  .grid-3, .grid-2 { grid-template-columns: 1fr 1fr; gap: 8pt; }
+  .split { grid-template-columns: 1fr; gap: 6pt; }
+  .ugv-grid { grid-template-columns: repeat(3, 1fr); gap: 6pt; }
+  .ugv-grid img { max-height: 150pt; object-fit: contain; }
+  a { color: #00566e; text-decoration: none; }
+  .js [data-reveal] { opacity: 1 !important; transform: none !important; }
 }
 
 /* ==========================================================================
@@ -531,3 +556,9 @@ h2 { letter-spacing: -.022em; }
 .ugv-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s5); align-items: start; }
 .ugv-grid img { aspect-ratio: 3 / 4; object-fit: cover; }
 @media (max-width: 760px) { .ugv-grid { grid-template-columns: 1fr 1fr; } .ugv-grid figure:last-child { grid-column: 1 / -1; } .ugv-grid figure:last-child img { aspect-ratio: 4 / 3; } }
+
+/* Exportação do currículo */
+.export-box { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s5); align-items: center; padding: var(--s6); border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--bg-alt); }
+.export-box h2 { font-size: var(--fs-xl); }
+.export-box p { margin-top: var(--s2); }
+@media (max-width: 760px) { .export-box { grid-template-columns: 1fr; } }
