@@ -3,8 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>CFSJ TECH | Suporte técnico e soluções em TI em Belo Horizonte</title>
-  <meta name="description" content="Manutenção, upgrade e montagem de PCs e workstations, NAS e backup e redes Wi-Fi para residências e pequenas empresas em Belo Horizonte. Diagnóstico antes da troca de peças.">
+  <meta name="description" content="Manutenção, upgrade e montagem de PCs e workstations, NAS e backup e redes Wi-Fi em Belo Horizonte. Diagnóstico antes da troca de peças.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://cfsjcode.github.io/CFSJ_TECH/">
   <meta name="google-site-verification" content="qpdubDpjluAAwqTiNbh7W0tYYKwAMb3COZQ6ntawjfA">
@@ -16,33 +18,35 @@
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="CFSJ TECH">
   <meta property="og:title" content="CFSJ TECH | Suporte técnico e soluções em TI em Belo Horizonte">
-  <meta property="og:description" content="Manutenção, upgrade e montagem de PCs e workstations, NAS e backup e redes Wi-Fi para residências e pequenas empresas em Belo Horizonte. Diagnóstico antes da troca de peças.">
+  <meta property="og:description" content="Manutenção, upgrade e montagem de PCs e workstations, NAS e backup e redes Wi-Fi em Belo Horizonte. Diagnóstico antes da troca de peças.">
   <meta property="og:url" content="https://cfsjcode.github.io/CFSJ_TECH/">
-  <meta property="og:image" content="https://cfsjcode.github.io/CFSJ_TECH/assets/images/og-cfsj-tech.jpg">
+  <meta property="og:image" content="https://cfsjcode.github.io/CFSJ_TECH/og-image.png">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="CFSJ TECH: suporte técnico e soluções em TI. PCs, workstations, NAS e backup e redes em Belo Horizonte e região.">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/images/logo-192.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="manifest" href="manifest.json">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="alternate" type="text/plain" href="llms.txt" title="Resumo do site para modelos de linguagem">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "ProfessionalService",
+        "@type": [
+          "Organization",
+          "ProfessionalService"
+        ],
         "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa",
         "name": "CFSJ TECH",
         "url": "https://cfsjcode.github.io/CFSJ_TECH/",
         "logo": "https://cfsjcode.github.io/CFSJ_TECH/assets/images/logo-512.png",
-        "image": "https://cfsjcode.github.io/CFSJ_TECH/assets/images/og-cfsj-tech.jpg",
+        "image": "https://cfsjcode.github.io/CFSJ_TECH/og-image.png",
         "description": "Assistência técnica em Belo Horizonte com diagnóstico antes da troca de peças: manutenção, upgrade e montagem de PCs e workstations, NAS e backup e redes.",
         "telephone": "+55-31-99769-7561",
         "address": {
@@ -69,6 +73,118 @@
         ],
         "founder": {
           "@id": "https://cfsjcode.github.io/CFSJ_TECH/sobre.html#fundador"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Serviços da CFSJ TECH",
+          "itemListElement": [
+            {
+              "@type": "OfferCatalog",
+              "name": "PCs e workstations",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Diagnóstico de hardware",
+                    "url": "https://cfsjcode.github.io/CFSJ_TECH/diagnostico.html",
+                    "provider": {
+                      "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+                    }
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Manutenção preventiva e corretiva",
+                    "url": "https://cfsjcode.github.io/CFSJ_TECH/servicos.html#manutencao",
+                    "provider": {
+                      "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+                    }
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Upgrade de computadores",
+                    "url": "https://cfsjcode.github.io/CFSJ_TECH/servicos.html#upgrade",
+                    "provider": {
+                      "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+                    }
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Montagem de desktops",
+                    "url": "https://cfsjcode.github.io/CFSJ_TECH/servicos.html#montagem",
+                    "provider": {
+                      "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+                    }
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Manutenção e upgrade de workstations",
+                    "url": "https://cfsjcode.github.io/CFSJ_TECH/solucoes.html",
+                    "provider": {
+                      "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "NAS e backup",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Instalação e configuração de NAS QNAP",
+                    "url": "https://cfsjcode.github.io/CFSJ_TECH/qnap-nas.html",
+                    "provider": {
+                      "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+                    }
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Rotinas de backup e sincronização",
+                    "url": "https://cfsjcode.github.io/CFSJ_TECH/qnap-nas.html",
+                    "provider": {
+                      "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Redes",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Avaliação e organização de rede e Wi-Fi",
+                    "url": "https://cfsjcode.github.io/CFSJ_TECH/servicos.html#redes",
+                    "provider": {
+                      "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
         },
         "knowsAbout": [
           "Diagnóstico de hardware",
@@ -124,7 +240,7 @@
         "@id": "https://cfsjcode.github.io/CFSJ_TECH/#pagina",
         "url": "https://cfsjcode.github.io/CFSJ_TECH/",
         "name": "CFSJ TECH | Suporte técnico e soluções em TI em Belo Horizonte",
-        "description": "Manutenção, upgrade e montagem de PCs e workstations, NAS e backup e redes Wi-Fi para residências e pequenas empresas em Belo Horizonte. Diagnóstico antes da troca de peças.",
+        "description": "Manutenção, upgrade e montagem de PCs e workstations, NAS e backup e redes Wi-Fi em Belo Horizonte. Diagnóstico antes da troca de peças.",
         "inLanguage": "pt-BR",
         "isPartOf": {
           "@id": "https://cfsjcode.github.io/CFSJ_TECH/#site"
@@ -169,62 +285,94 @@
 <section class="hero hero-home">
   <div class="container hero-grid">
     <div class="hero-content">
-      <span class="eyebrow">Atendimento direto para quem precisa resolver o problema</span>
-      <h1>Seu desktop parou, perdeu desempenho ou precisa de upgrade?</h1>
-      <p class="hero-lead">A CFSJ TECH atende exclusivamente desktops e workstations. Você explica o sintoma, eu avalio o cenário e direciono o serviço correto: montagem, upgrade, manutenção, limpeza técnica, troca de pasta térmica, desoxidação ou diagnóstico avançado de hardware.</p>
+      <span class="eyebrow">Suporte técnico e soluções em TI · Belo Horizonte</span>
+      <h1>Computador, dados e rede funcionando, com diagnóstico antes da troca.</h1>
+      <p class="hero-lead">A CFSJ TECH cuida de PCs e workstations, configura NAS e rotinas de backup e organiza redes e Wi-Fi para residências e pequenas empresas em Belo Horizonte e região. Você descreve o problema, a gente investiga a causa e só depois indica o que fazer.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Meu%20desktop%20ou%20workstation%20precisa%20de%20diagn%C3%B3stico." target="_blank" rel="noopener noreferrer">Falar agora no WhatsApp</a>
+        <a class="btn btn-primary" href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica." target="_blank" rel="noopener noreferrer" data-cta="whatsapp-hero">Pedir avaliação no WhatsApp</a>
         <a class="btn btn-secondary" href="diagnostico.html">Identificar meu problema</a>
       </div>
-      <dl class="hero-metrics" aria-label="Principais serviços">
-        <div><dt>Montagem</dt><dd>Desktop sob medida</dd></div>
-        <div><dt>Upgrade</dt><dd>Mais desempenho e vida útil</dd></div>
-        <div><dt>Diagnóstico</dt><dd>Multímetro e osciloscópio</dd></div>
+      <dl class="hero-metrics" aria-label="Áreas de atendimento">
+        <div><dt>PCs e workstations</dt><dd>Manutenção, upgrade e montagem</dd></div>
+        <div><dt>NAS e backup</dt><dd>Arquivos organizados e protegidos</dd></div>
+        <div><dt>Redes e Wi-Fi</dt><dd>Casa e pequeno escritório</dd></div>
       </dl>
     </div>
     <figure class="hero-card image-card">
-      <img src="assets/images/hero-workstation.webp" alt="Placa-mãe sobre embalagem antiestática na bancada, antes da montagem" width="820" height="1093" fetchpriority="high" decoding="async">
-      <figcaption><strong>Seu equipamento é analisado antes de qualquer troca de peças.</strong><span>O objetivo é reduzir tentativa e erro, preservar seu orçamento e resolver a causa provável.</span></figcaption>
+      <img src="assets/images/hero-workstation.webp" srcset="assets/images/hero-workstation-410.webp 410w, assets/images/hero-workstation.webp 820w" sizes="(max-width: 1120px) 92vw, 460px" alt="Placa-mãe sobre embalagem antiestática na bancada, antes da montagem" width="820" height="1093" fetchpriority="high" decoding="async">
+      <figcaption><strong>O equipamento é analisado antes de qualquer troca de peça.</strong><span>Menos tentativa e erro, orçamento preservado e foco na causa provável.</span></figcaption>
     </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <h2>O que a CFSJ TECH faz?</h2>
+    <div class="answer-box">
+      <p>A CFSJ TECH é uma assistência técnica de Belo Horizonte que faz manutenção, limpeza, upgrade e montagem de PCs e workstations, diagnóstico de hardware, configuração de NAS QNAP e de rotinas de backup e organização de redes e Wi-Fi. O atendimento começa pela avaliação do conjunto: primeiro a causa, depois a correção.</p>
+    </div>
   </div>
 </section>
 
 <section class="section section-muted">
   <div class="container split-heading">
     <div><span class="eyebrow">Escolha pelo problema</span><h2>O caminho mais rápido é começar pelo sintoma.</h2></div>
-    <p>Escolha a situação que mais se parece com o seu problema e avance direto para o atendimento pelo WhatsApp.</p>
+    <p>Escolha a situação mais parecida com a sua. Cada uma leva a uma orientação e a um pedido de atendimento.</p>
   </div>
   <div class="container card-grid three problem-grid">
-    <article class="service-card"><span class="card-number">01</span><h3>Computador liga, mas não dá vídeo</h3><p>Indicado para falhas de POST, memória, placa de vídeo, fonte, placa-mãe, processador ou mau contato.</p><a href="diagnostico.html#sem-video">Ver orientação</a></article>
-    <article class="service-card"><span class="card-number">02</span><h3>Aquecendo, travando ou desligando</h3><p>Indicado para limpeza, troca de pasta térmica, revisão de coolers, fluxo de ar e testes sob carga.</p><a href="diagnostico.html#aquecimento">Ver orientação</a></article>
-    <article class="service-card"><span class="card-number">03</span><h3>Preciso melhorar desempenho</h3><p>Indicado para upgrade de SSD, RAM, fonte, refrigeração, placa de vídeo ou montagem de desktop novo.</p><a href="servicos.html#upgrade">Ver serviços</a></article>
+    <article class="service-card"><span class="card-number">01</span><h3>Computador liga, mas não dá vídeo</h3><p>Pode envolver memória, placa de vídeo, fonte, placa-mãe, processador, cabo, monitor ou mau contato.</p><a href="diagnostico.html#sem-video">Ver orientação</a></article>
+    <article class="service-card"><span class="card-number">02</span><h3>Aquecendo, travando ou desligando</h3><p>Pode pedir limpeza, troca de pasta térmica, revisão de coolers, fluxo de ar e testes sob carga.</p><a href="diagnostico.html#aquecimento">Ver orientação</a></article>
+    <article class="service-card"><span class="card-number">03</span><h3>Wi-Fi fraco ou arquivos sem backup</h3><p>Cobertura ruim, rede desorganizada ou dados importantes guardados em um lugar só.</p><a href="diagnostico.html#rede-backup">Ver orientação</a></article>
   </div>
 </section>
 
 <section class="section">
   <div class="container section-heading centered">
-    <span class="eyebrow">Serviços com intenção clara</span>
-    <h2>Você não precisa saber o nome técnico do defeito.</h2>
-    <p>Você descreve o que está acontecendo e recebe um direcionamento técnico para o serviço mais adequado.</p>
+    <span class="eyebrow">Serviços em três frentes</span>
+    <h2>Do computador à rede, com o mesmo método.</h2>
+    <p>Você não precisa saber o nome técnico do defeito. Descreva o que acontece e receba o direcionamento para o serviço certo.</p>
   </div>
-  <div class="container card-grid four">
-    <article class="compact-card"><h3>Montagem de desktop</h3><p>Escolha de peças, compatibilidade, montagem, organização interna e validação inicial.</p></article>
-    <article class="compact-card"><h3>Upgrade planejado</h3><p>Indicação de melhorias que realmente fazem sentido para o seu uso e orçamento.</p></article>
-    <article class="compact-card"><h3>Manutenção preventiva</h3><p>Limpeza técnica, pasta térmica, inspeção de contatos, temperatura e fluxo de ar.</p></article>
-    <article class="compact-card"><h3>Diagnóstico avançado</h3><p>Análise de falhas com ferramentas adequadas, incluindo multímetro e osciloscópio.</p></article>
+  <div class="container card-grid three">
+    <article class="compact-card"><h3>PCs e workstations</h3><p>Manutenção preventiva e corretiva, limpeza técnica, pasta térmica, upgrade de SSD e RAM, montagem e diagnóstico com multímetro e osciloscópio.</p><a class="text-link" href="servicos.html">Ver serviços de PC</a></article>
+    <article class="compact-card"><h3>NAS e backup</h3><p>Instalação e configuração de NAS QNAP: volumes, pastas, usuários, permissões, backup, sincronização e alertas.</p><a class="text-link" href="qnap-nas.html">Ver NAS e backup</a></article>
+    <article class="compact-card"><h3>Redes e Wi-Fi</h3><p>Avaliação da cobertura Wi-Fi e organização da rede e do cabeamento em casas e pequenos escritórios.</p><a class="text-link" href="servicos.html#redes">Ver redes e Wi-Fi</a></article>
   </div>
 </section>
 
 <section class="section section-muted">
   <div class="container proof-grid">
-    <figure class="image-card horizontal"><img src="assets/images/maintenance.webp" alt="Interior de um desktop montado, com cooler do processador, memórias com iluminação e SSDs (etiquetas desfocadas)" width="1200" height="675" loading="lazy" decoding="async"><figcaption><strong>Atendimento orientado a decisão.</strong><span>Antes de aprovar, você entende o provável problema, o risco e o caminho recomendado.</span></figcaption></figure>
-    <div class="proof-content"><span class="eyebrow">Por que isso importa</span><h2>Você recebe orientação clara antes de autorizar qualquer serviço.</h2><ul class="check-list"><li>Você informa o sintoma e recebe direcionamento técnico.</li><li>O orçamento é orientado pelo diagnóstico, não por troca aleatória de peças.</li><li>O serviço considera compatibilidade, temperatura, alimentação e vida útil.</li><li>O atendimento é focado em desktops e workstations, sem dispersão de escopo.</li><li>Quando o investimento não compensa, a recomendação deve ser objetiva.</li></ul></div>
+    <figure class="image-card horizontal"><img src="assets/images/maintenance.webp" srcset="assets/images/maintenance-600.webp 600w, assets/images/maintenance.webp 1200w" sizes="(max-width: 1120px) 92vw, 560px" alt="Interior de um desktop montado, com cooler do processador, memórias com iluminação e SSDs (etiquetas desfocadas)" width="1200" height="675" loading="lazy" decoding="async"><figcaption><strong>Atendimento orientado a decisão.</strong><span>Antes de aprovar, você entende o provável problema, o risco e o caminho recomendado.</span></figcaption></figure>
+    <div class="proof-content"><span class="eyebrow">Como trabalhamos</span><h2>Primeiro a causa. Depois a correção.</h2><ul class="check-list"><li><strong>Sintoma:</strong> o que você observa no equipamento.</li><li><strong>Hipótese:</strong> as causas possíveis, sem tratar suposição como certeza.</li><li><strong>Teste:</strong> como cada hipótese é verificada.</li><li><strong>Diagnóstico:</strong> a conclusão baseada em evidência.</li><li><strong>Correção:</strong> o serviço, só depois da sua aprovação.</li></ul><a class="text-link" href="metodologia.html">Conhecer a metodologia</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container section-heading centered">
+    <span class="eyebrow">Por que confiar</span>
+    <h2>Informações que você pode conferir.</h2>
+  </div>
+  <div class="container card-grid three">
+    <article class="compact-card"><h3>Responsável identificado</h3><p>O atendimento é conduzido por Cláudio Francisco dos Santos Júnior, responsável técnico da CFSJ TECH.</p><a class="text-link" href="sobre.html">Sobre a empresa</a></article>
+    <article class="compact-card"><h3>Curso QNAP concluído</h3><p>Certificado de conclusão do curso Certificação Técnica QNAP, emitido pela QNAP Brasil em 2025. O documento está publicado no site.</p><a class="text-link" href="qnap-nas.html#certificado">Ver o certificado</a></article>
+    <article class="compact-card"><h3>Conteúdo técnico aberto</h3><p>No Instagram @cfsj.tech há dicas, bastidores de bancada e explicações sobre diagnóstico, upgrade e redes.</p><a class="text-link" href="https://www.instagram.com/cfsj.tech/" target="_blank" rel="noopener noreferrer me" data-cta="instagram-home">Abrir o Instagram</a></article>
+  </div>
+</section>
+
+<section class="section section-muted">
+  <div class="container narrow">
+    <div class="section-heading"><span class="eyebrow">Perguntas rápidas</span><h2>Dúvidas comuns antes de chamar.</h2></div>
+    <div class="faq-list">
+      <details class="faq-item"><summary>Vocês trocam peças sem testar antes?</summary><div class="faq-answer"><p>Não. O atendimento começa pela avaliação do conjunto. A troca só é indicada quando os testes apontam a causa e só é feita depois da sua aprovação.</p></div></details>
+      <details class="faq-item"><summary>Onde a CFSJ TECH atende?</summary><div class="faq-answer"><p>Em Belo Horizonte e região. O endereço é R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG.</p></div></details>
+      <details class="faq-item"><summary>Como peço uma avaliação?</summary><div class="faq-answer"><p>Pelo WhatsApp (31) 99769-7561 ou pelo formulário de contato. Informe o equipamento, o sintoma e quando ele aparece.</p></div></details>
+    </div>
+    <p class="proof-note"><a class="text-link" href="perguntas-frequentes.html">Ver todas as perguntas frequentes</a></p>
   </div>
 </section>
 
 <section class="section">
   <div class="container conversion-panel">
-    <div><span class="eyebrow">Pronto para iniciar?</span><h2>Envie uma descrição curta do problema.</h2><p>Exemplo: “Meu desktop liga, os fans giram, mas não aparece imagem. Já testei outro cabo HDMI.” Quanto mais contexto, melhor o primeiro direcionamento.</p></div>
+    <div><span class="eyebrow">Pronto para começar?</span><h2>Envie uma descrição curta do problema.</h2><p>Exemplo: “Meu desktop liga, os fans giram, mas não aparece imagem. Já testei outro cabo HDMI.” Quanto mais contexto, melhor o primeiro direcionamento.</p></div>
     <a class="btn btn-primary" href="contato.html">Preencher solicitação</a>
   </div>
 </section>
@@ -259,6 +407,8 @@
           <a href="produtos.html">Componentes e upgrades</a>
           <a href="institucional.html">Institucional</a>
           <a href="links.html">Links do Instagram</a>
+          <a href="privacidade.html">Privacidade</a>
+          <a href="termos-de-uso.html">Termos de uso</a>
         </div>
       </div>
       <div>

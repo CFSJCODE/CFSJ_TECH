@@ -24,14 +24,17 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
-BASE = "https://cfsjcode.github.io/CFSJ_TECH/"
+CONFIG = json.loads((ROOT / "site.config.json").read_text(encoding="utf-8"))
+BASE = CONFIG["site_url"].rstrip("/") + "/"
+CLEAN_URLS = bool(CONFIG.get("clean_urls"))
+BASE_PATH = "/" + BASE.split("://", 1)[1].split("/", 1)[1] if BASE.count("/") > 3 else "/"
 TODAY = dt.date.today().isoformat()
 
 WHATSAPP = "5531997697561"
 WHATSAPP_DISPLAY = "(31) 99769-7561"
 INSTAGRAM = "https://www.instagram.com/cfsj.tech/"
 INSTAGRAM_DM = "https://ig.me/m/cfsj.tech"
-OG_IMAGE = BASE + "assets/images/og-cfsj-tech.jpg"
+OG_IMAGE = BASE + "og-image.png"
 TAGLINE = "PCs • Workstations • NAS e redes"
 ADDRESS = {
     "street": "R. João Alexandre Píres, 730",
@@ -43,6 +46,16 @@ ADDRESS = {
 ADDRESS_LINE = "R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, 30620-080"
 MAPS_URL = "https://www.google.com/maps/search/?api=1&query=" + quote(ADDRESS_LINE)
 GOOGLE_VERIFICATION = "qpdubDpjluAAwqTiNbh7W0tYYKwAMb3COZQ6ntawjfA"
+
+
+# Política de segurança de conteúdo: o site só carrega recursos próprios.
+# Na Vercel os mesmos valores vão como cabeçalho HTTP (vercel.json), que também
+# permite frame-ancestors; aqui fica a versão por meta para o GitHub Pages.
+CSP = (
+    "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; "
+    "font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; "
+    "form-action 'self'; upgrade-insecure-requests"
+)
 
 
 def wa(text: str) -> str:
@@ -66,6 +79,8 @@ FOOTER_MORE = [
     ("Componentes e upgrades", "produtos.html"),
     ("Institucional", "institucional.html"),
     ("Links do Instagram", "links.html"),
+    ("Privacidade", "privacidade.html"),
+    ("Termos de uso", "termos-de-uso.html"),
 ]
 
 # Configuração por página.
@@ -74,7 +89,7 @@ FOOTER_MORE = [
 PAGES: dict[str, dict] = {
     "index.html": {
         "title": "CFSJ TECH | Suporte técnico e soluções em TI em Belo Horizonte",
-        "description": "Manutenção, upgrade e montagem de PCs e workstations, NAS e backup e redes Wi-Fi para residências e pequenas empresas em Belo Horizonte. Diagnóstico antes da troca de peças.",
+        "description": "Manutenção, upgrade e montagem de PCs e workstations, NAS e backup e redes Wi-Fi em Belo Horizonte. Diagnóstico antes da troca de peças.",
         "crumb": None,
         "wa_text": "Olá, CFSJ TECH. Quero solicitar uma avaliação técnica.",
     },
@@ -164,6 +179,26 @@ PAGES: dict[str, dict] = {
         "parent": "servicos.html",
         "wa_text": "Olá, CFSJ TECH. Quero orientação antes de comprar peças.",
     },
+    "privacidade.html": {
+        "title": "Política de privacidade | CFSJ TECH",
+        "description": "Como a CFSJ TECH trata dados pessoais no site e no atendimento, de acordo com a LGPD. O site não usa cookies nem ferramentas de rastreamento.",
+        "crumb": "Privacidade",
+        "wa_text": "Olá, CFSJ TECH. Tenho uma dúvida sobre meus dados pessoais.",
+    },
+    "termos-de-uso.html": {
+        "title": "Termos de uso do site | CFSJ TECH",
+        "description": "Condições de uso do site da CFSJ TECH: conteúdo informativo, orçamentos, propriedade intelectual e links externos.",
+        "crumb": "Termos de uso",
+        "wa_text": "Olá, CFSJ TECH. Tenho uma dúvida sobre os termos do site.",
+    },
+    "500.html": {
+        "title": "Erro temporário | CFSJ TECH",
+        "description": "O site da CFSJ TECH teve um erro temporário.",
+        "crumb": None,
+        "robots": "noindex, nofollow",
+        "base": "BASE_PATH",
+        "wa_text": "Olá, CFSJ TECH. Quero solicitar uma avaliação técnica.",
+    },
     "links.html": {
         "title": "CFSJ TECH | Links do Instagram",
         "description": "Atalhos da CFSJ TECH para pedir avaliação, enviar Direct, consultar o diagnóstico guiado e conhecer os serviços.",
@@ -192,7 +227,7 @@ PAGES: dict[str, dict] = {
         "description": "A página procurada não foi encontrada no site da CFSJ TECH.",
         "crumb": None,
         "robots": "noindex, nofollow",
-        "base": "/CFSJ_TECH/",
+        "base": "BASE_PATH",
         "wa_text": "Olá, CFSJ TECH. Quero solicitar uma avaliação técnica.",
     },
 }
@@ -204,7 +239,7 @@ FOUNDER_ID = BASE + "sobre.html#fundador"
 
 def organization() -> dict:
     return {
-        "@type": "ProfessionalService",
+        "@type": ["Organization", "ProfessionalService"],
         "@id": ORG_ID,
         "name": "CFSJ TECH",
         "url": BASE,
@@ -227,6 +262,7 @@ def organization() -> dict:
         "hasMap": MAPS_URL,
         "sameAs": [INSTAGRAM],
         "founder": {"@id": FOUNDER_ID},
+        "hasOfferCatalog": offer_catalog(),
         "knowsAbout": [
             "Diagnóstico de hardware",
             "Manutenção de computadores",
@@ -245,6 +281,46 @@ def organization() -> dict:
                 "url": wa("Olá, CFSJ TECH. Quero solicitar uma avaliação técnica."),
                 "availableLanguage": "pt-BR",
             }
+        ],
+    }
+
+
+CATALOG = [
+    ("PCs e workstations", [
+        ("Diagnóstico de hardware", "diagnostico.html"),
+        ("Manutenção preventiva e corretiva", "servicos.html#manutencao"),
+        ("Upgrade de computadores", "servicos.html#upgrade"),
+        ("Montagem de desktops", "servicos.html#montagem"),
+        ("Manutenção e upgrade de workstations", "solucoes.html"),
+    ]),
+    ("NAS e backup", [
+        ("Instalação e configuração de NAS QNAP", "qnap-nas.html"),
+        ("Rotinas de backup e sincronização", "qnap-nas.html"),
+    ]),
+    ("Redes", [
+        ("Avaliação e organização de rede e Wi-Fi", "servicos.html#redes"),
+    ]),
+]
+
+
+def offer_catalog() -> dict:
+    """Catálogo de serviços sem preço: nenhum valor foi confirmado."""
+    return {
+        "@type": "OfferCatalog",
+        "name": "Serviços da CFSJ TECH",
+        "itemListElement": [
+            {
+                "@type": "OfferCatalog",
+                "name": group,
+                "itemListElement": [
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {"@type": "Service", "name": name, "url": url_of(href.split("#")[0]) + ("#" + href.split("#")[1] if "#" in href else ""), "provider": {"@id": ORG_ID}},
+                    }
+                    for name, href in items
+                ],
+            }
+            for group, items in CATALOG
         ],
     }
 
@@ -278,7 +354,11 @@ def breadcrumb_items(name: str) -> list[tuple[str, str]]:
 
 
 def url_of(name: str) -> str:
-    return BASE if name == "index.html" else BASE + name
+    if name == "index.html":
+        return BASE
+    if CLEAN_URLS:
+        return BASE + name.replace(".html", "")
+    return BASE + name
 
 
 def json_ld(name: str) -> str:
@@ -298,7 +378,7 @@ def json_ld(name: str) -> str:
                 "publisher": {"@id": ORG_ID},
             },
         ]
-    elif name == "sobre.html":
+    elif name in ("sobre.html", "contato.html"):
         graph += [organization(), founder()]
     page = {
         "@type": cfg.get("page_type", "WebPage"),
@@ -340,6 +420,21 @@ def json_ld(name: str) -> str:
         )
     if cfg.get("faq"):
         graph.append(faq_schema(name))
+    if name == "qnap-nas.html":
+        graph.append(founder())
+        graph.append(
+            {
+                "@type": "ImageObject",
+                "@id": page_url + "#certificado",
+                "contentUrl": BASE + "assets/images/certificado-qnap.jpg",
+                "name": "Certificado de conclusão do curso Certificação Técnica QNAP",
+                "description": "Emitido pela QNAP Brasil em 16/03/2025, 12 horas, em nome de Cláudio Francisco dos Santos Júnior.",
+                "width": 1286,
+                "height": 923,
+                "about": {"@id": FOUNDER_ID},
+            }
+        )
+        page["primaryImageOfPage"] = {"@id": page_url + "#certificado"}
     data = {"@context": "https://schema.org", "@graph": graph}
     return json.dumps(data, ensure_ascii=False, indent=2)
 
@@ -370,9 +465,11 @@ def head(name: str) -> str:
     robots = cfg.get("robots", "index, follow, max-image-preview:large")
     lines = ["<head>", '  <meta charset="utf-8">']
     if cfg.get("base"):
-        lines.append(f'  <base href="{cfg["base"]}">')
+        lines.append(f'  <base href="{BASE_PATH}">')
     lines += [
         '  <meta name="viewport" content="width=device-width, initial-scale=1">',
+        f'  <meta http-equiv="Content-Security-Policy" content="{CSP}">',
+        '  <meta name="referrer" content="strict-origin-when-cross-origin">',
         f"  <title>{title}</title>",
         f'  <meta name="description" content="{desc}">',
         f'  <meta name="robots" content="{robots}">',
@@ -395,18 +492,17 @@ def head(name: str) -> str:
         f'  <meta property="og:description" content="{desc}">',
         f'  <meta property="og:url" content="{canonical}">',
         f'  <meta property="og:image" content="{OG_IMAGE}">',
+        '  <meta property="og:image:type" content="image/png">',
         '  <meta property="og:image:width" content="1200">',
         '  <meta property="og:image:height" content="630">',
         '  <meta property="og:image:alt" content="CFSJ TECH: suporte técnico e soluções em TI. PCs, workstations, NAS e backup e redes em Belo Horizonte e região.">',
         '  <meta name="twitter:card" content="summary_large_image">',
+        '  <link rel="icon" href="favicon.ico" sizes="32x32">',
         '  <link rel="icon" type="image/svg+xml" href="favicon.svg">',
         '  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/logo-192.png">',
         '  <link rel="apple-touch-icon" href="apple-touch-icon.png">',
-        '  <link rel="manifest" href="manifest.json">',
+        '  <link rel="manifest" href="manifest.webmanifest">',
         '  <link rel="alternate" type="text/plain" href="llms.txt" title="Resumo do site para modelos de linguagem">',
-        '  <link rel="preconnect" href="https://fonts.googleapis.com">',
-        '  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
-        '  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">',
         '  <link rel="stylesheet" href="assets/css/site.css">',
     ]
     if cfg.get("preload"):
@@ -543,6 +639,88 @@ def build_sitemap() -> None:
     (PUBLIC / "sitemap.xml").write_text(xml, encoding="utf-8")
 
 
+def build_text_files() -> None:
+    robots = f"""# CFSJ TECH — {BASE}
+User-agent: *
+Allow: /
+
+# Buscadores e assistentes de IA podem ler o conteúdo público.
+# Resumo para modelos de linguagem: {BASE}llms.txt
+
+Sitemap: {BASE}sitemap.xml
+"""
+    (PUBLIC / "robots.txt").write_text(robots, encoding="utf-8")
+    expires = (dt.date.today() + dt.timedelta(days=365)).isoformat()
+    security = f"""# Canal para relatar vulnerabilidades no site da CFSJ TECH.
+# Contato confirmado pelo responsável: WhatsApp oficial da empresa.
+Contact: https://wa.me/{WHATSAPP}
+Expires: {expires}T00:00:00.000Z
+Preferred-Languages: pt-BR, en
+Canonical: {BASE}.well-known/security.txt
+Policy: https://github.com/CFSJCODE/CFSJ_TECH/blob/main/SECURITY.md
+"""
+    (PUBLIC / ".well-known").mkdir(exist_ok=True)
+    (PUBLIC / ".well-known" / "security.txt").write_text(security, encoding="utf-8")
+    (PUBLIC / "security.txt").write_text(security, encoding="utf-8")
+    # Troca o endereço base nos arquivos para LLMs
+    for fname in ("llms.txt", "llms-full.txt"):
+        f = PUBLIC / fname
+        if f.exists():
+            t = f.read_text(encoding="utf-8")
+            t = re.sub(r"https://(cfsjcode\.github\.io/CFSJ_TECH|cfsjtech\.com\.br)/", BASE, t)
+            f.write_text(t, encoding="utf-8")
+
+
+LLMS_ORDER = [
+    "index.html", "servicos.html", "diagnostico.html", "solucoes.html", "qnap-nas.html",
+    "perguntas-frequentes.html", "sobre.html", "metodologia.html", "institucional.html",
+    "produtos.html", "contato.html", "privacidade.html", "termos-de-uso.html",
+]
+
+
+NL = "\n"
+
+
+def main_text(name: str) -> str:
+    """Converte o <main> de uma página em Markdown simples."""
+    t = (PUBLIC / name).read_text(encoding="utf-8")
+    m = re.search(r"<main[^>]*>(.*?)</main>", t, re.S)
+    body = m.group(1) if m else ""
+    body = re.sub(r'<nav class="breadcrumbs".*?</nav>', "", body, flags=re.S)
+    body = re.sub(r"<(script|style|form)[^>]*>.*?</\1>", "", body, flags=re.S)
+    body = re.sub(r"<h1[^>]*>(.*?)</h1>", lambda x: NL + "# " + x.group(1) + NL, body, flags=re.S)
+    body = re.sub(r"<h2[^>]*>(.*?)</h2>", lambda x: NL + "## " + x.group(1) + NL, body, flags=re.S)
+    body = re.sub(r"<(h3|summary)[^>]*>(.*?)</\1>", lambda x: NL + "### " + x.group(2) + NL, body, flags=re.S)
+    body = re.sub(r"<li[^>]*>", NL + "- ", body)
+    body = re.sub(r"<(p|div|article|section|address|dt|dd|br)[^>]*>", NL, body)
+    body = re.sub(r"<[^>]+>", "", body)
+    body = html.unescape(body)
+    lines = [re.sub(r"[ \t]+", " ", line).strip() for line in body.splitlines()]
+    out, prev_blank = [], False
+    for line in lines:
+        if not line:
+            if not prev_blank:
+                out.append("")
+            prev_blank = True
+        else:
+            out.append(line)
+            prev_blank = False
+    return NL.join(out).strip()
+
+
+def build_llms_full() -> None:
+    parts = [
+        "# CFSJ TECH — conteúdo completo do site",
+        "",
+        f"> Versão em texto das páginas públicas de {BASE}. Gerado por scripts/build_site.py em {TODAY}.",
+        "> Diagnóstico definitivo depende da avaliação do equipamento. Não há preços, prazos ou avaliações publicados.",
+    ]
+    for name in LLMS_ORDER:
+        if (PUBLIC / name).exists():
+            parts += ["", "---", "", f"Fonte: {url_of(name)}", "", main_text(name)]
+    (PUBLIC / "llms-full.txt").write_text(NL.join(parts) + NL, encoding="utf-8")
+
+
 def main() -> None:
     for name in PAGES:
         if (PUBLIC / name).exists():
@@ -550,6 +728,8 @@ def main() -> None:
         else:
             print(f"Aviso: {name} não existe")
     build_sitemap()
+    build_text_files()
+    build_llms_full()
     print(f"{len(PAGES)} páginas processadas; sitemap.xml atualizado ({TODAY}).")
 
 

@@ -1,0 +1,12 @@
+/* EQUIPE */
+Responsável técnico e conteúdo: Cláudio Francisco dos Santos Júnior
+Empresa: CFSJ TECH
+Local: Belo Horizonte, MG, Brasil
+Instagram: @cfsj.tech
+
+/* SITE */
+Última atualização: 2026-11-25
+Idioma: pt-BR
+Padrões: HTML5, CSS3, JavaScript sem framework, JSON-LD (schema.org)
+Hospedagem: GitHub Pages
+Código: https://github.com/CFSJCODE/CFSJ_TECH

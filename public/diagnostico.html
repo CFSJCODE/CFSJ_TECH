@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Diagnóstico guiado: PC sem vídeo, aquecendo ou lento | CFSJ TECH</title>
   <meta name="description" content="Descubra o tipo de atendimento pelo sintoma: computador sem vídeo, aquecendo, travando, desligando ou lento. Orientação para pedir avaliação técnica em BH.">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -17,19 +19,18 @@
   <meta property="og:title" content="Diagnóstico guiado: PC sem vídeo, aquecendo ou lento | CFSJ TECH">
   <meta property="og:description" content="Descubra o tipo de atendimento pelo sintoma: computador sem vídeo, aquecendo, travando, desligando ou lento. Orientação para pedir avaliação técnica em BH.">
   <meta property="og:url" content="https://cfsjcode.github.io/CFSJ_TECH/diagnostico.html">
-  <meta property="og:image" content="https://cfsjcode.github.io/CFSJ_TECH/assets/images/og-cfsj-tech.jpg">
+  <meta property="og:image" content="https://cfsjcode.github.io/CFSJ_TECH/og-image.png">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="CFSJ TECH: suporte técnico e soluções em TI. PCs, workstations, NAS e backup e redes em Belo Horizonte e região.">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/images/logo-192.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="manifest" href="manifest.json">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="alternate" type="text/plain" href="llms.txt" title="Resumo do site para modelos de linguagem">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
   <script type="application/ld+json">
   {
@@ -119,12 +120,13 @@
   <main id="conteudo">
     <nav class="breadcrumbs" aria-label="Trilha de navegação"><div class="container"><ol><li><a href="index.html">Início</a></li><li aria-current="page">Diagnóstico</li></ol></div></nav>
 
-<section class="page-hero"><div class="container narrow"><span class="eyebrow">Diagnóstico guiado</span><h1>Encontre o tipo provável de atendimento antes de chamar.</h1><p>Encontre a situação mais parecida com o problema do seu desktop ou workstation e envie uma solicitação de diagnóstico com mais precisão.</p></div></section>
+<section class="page-hero"><div class="container narrow"><span class="eyebrow">Diagnóstico guiado</span><h1>Encontre o tipo provável de atendimento antes de chamar.</h1><p>Escolha a situação mais parecida com o seu problema e envie o pedido com as informações que aceleram a avaliação.</p><div class="answer-box"><p>Um sintoma pode ter mais de uma causa. As orientações abaixo indicam hipóteses e o que informar. O diagnóstico só é fechado depois dos testes no equipamento.</p></div></div></section>
 <section class="section"><div class="container diagnostic-grid">
-  <article id="sem-video" class="diagnostic-card"><span>01</span><h2>Liga, mas não dá vídeo</h2><p>Pode envolver memória RAM, placa de vídeo, fonte, placa-mãe, processador, BIOS, cabo, monitor ou mau contato.</p><ul><li>Informe se os fans giram.</li><li>Informe se há beep ou LED de erro.</li><li>Informe se já testou outro monitor/cabo.</li></ul><a class="btn btn-primary" href="contato.html?tipo=Desktop%20sem%20v%C3%ADdeo">Solicitar análise</a></article>
-  <article id="aquecimento" class="diagnostic-card"><span>02</span><h2>Aquece, trava ou desliga</h2><p>Pode exigir limpeza técnica, troca de pasta térmica, revisão de airflow, cooler, fonte ou teste de estabilidade.</p><ul><li>Informe quando ocorre.</li><li>Informe se acontece em jogos, edição ou uso leve.</li><li>Informe há quanto tempo não faz limpeza.</li></ul><a class="btn btn-primary" href="contato.html?tipo=Aquecimento%20ou%20travamento">Solicitar manutenção</a></article>
-  <article id="lento" class="diagnostic-card"><span>03</span><h2>Está lento ou limitado</h2><p>Pode ser gargalo de SSD, RAM, armazenamento cheio, temperatura, hardware antigo ou configuração inadequada.</p><ul><li>Informe configuração do PC.</li><li>Informe o uso principal.</li><li>Informe o orçamento aproximado, se já tiver.</li></ul><a class="btn btn-primary" href="contato.html?tipo=Upgrade%20ou%20desempenho">Planejar upgrade</a></article>
-  <article id="workstation" class="diagnostic-card"><span>04</span><h2>Workstation HP Z230 ou similar</h2><p>Atendimento para manutenção, upgrade e diagnóstico de plataformas profissionais com foco em estabilidade.</p><ul><li>Informe modelo exato.</li><li>Informe processador, RAM e armazenamento.</li><li>Informe o software ou carga de trabalho usada.</li></ul><a class="btn btn-primary" href="contato.html?tipo=Workstation%20HP%20Z230%20ou%20similar">Solicitar atendimento</a></article>
+  <article id="sem-video" class="diagnostic-card"><span>01</span><h2>Liga, mas não dá vídeo</h2><p>Pode envolver memória RAM, placa de vídeo, fonte, placa-mãe, processador, BIOS, cabo, monitor ou mau contato.</p><ul><li>Informe se os fans giram.</li><li>Informe se há bipe ou LED de erro.</li><li>Informe se já testou outro monitor ou cabo.</li></ul><a class="btn btn-primary" href="contato.html?tipo=Diagn%C3%B3stico%20avan%C3%A7ado%20de%20hardware">Solicitar análise</a></article>
+  <article id="aquecimento" class="diagnostic-card"><span>02</span><h2>Aquece, trava ou desliga</h2><p>Pode exigir limpeza técnica, troca de pasta térmica, revisão de fluxo de ar, cooler, fonte ou teste de estabilidade.</p><ul><li>Informe quando ocorre.</li><li>Informe se acontece em jogos, edição ou uso leve.</li><li>Informe há quanto tempo não faz limpeza.</li></ul><a class="btn btn-primary" href="contato.html?tipo=Manuten%C3%A7%C3%A3o%20corretiva">Solicitar manutenção</a></article>
+  <article id="lento" class="diagnostic-card"><span>03</span><h2>Está lento ou limitado</h2><p>Pode ser gargalo de SSD, RAM, armazenamento cheio, temperatura, hardware antigo ou configuração inadequada.</p><ul><li>Informe a configuração do PC.</li><li>Informe o uso principal.</li><li>Informe o orçamento aproximado, se já tiver.</li></ul><a class="btn btn-primary" href="contato.html?tipo=Upgrade%20de%20desktop">Planejar upgrade</a></article>
+  <article id="workstation" class="diagnostic-card"><span>04</span><h2>Workstation HP Z230 ou similar</h2><p>Manutenção, upgrade e diagnóstico de plataformas profissionais com foco em estabilidade.</p><ul><li>Informe o modelo exato.</li><li>Informe processador, RAM e armazenamento.</li><li>Informe o software ou a carga de trabalho usada.</li></ul><a class="btn btn-primary" href="contato.html?tipo=Workstation%20HP%20Z230%20ou%20similar">Solicitar atendimento</a></article>
+  <article id="rede-backup" class="diagnostic-card"><span>05</span><h2>Wi-Fi fraco ou arquivos sem backup</h2><p>Pode envolver posição do roteador, interferência, falta de cabo ou de outro ponto de acesso. No caso dos arquivos, cópia única em um só disco é um risco.</p><ul><li>Informe em quais cômodos o sinal falha.</li><li>Informe o modelo do roteador, se souber.</li><li>Para backup, informe onde os arquivos ficam hoje.</li></ul><a class="btn btn-primary" href="contato.html?tipo=Rede%20e%20Wi-Fi">Solicitar avaliação</a></article>
 </div></section>
 <section class="section section-muted"><div class="container split-heading"><div><span class="eyebrow">Como pedir atendimento</span><h2>Uma mensagem boa acelera o diagnóstico.</h2></div><p>Informe o modelo do equipamento, o sintoma, quando o problema aparece, se houve troca recente de peças e qual resultado você espera.</p></div><div class="container message-example"><strong>Modelo de mensagem:</strong><p>“Olá, CFSJ TECH. Tenho um desktop com Ryzen 5, 16 GB de RAM e SSD. Ele liga, mas não dá vídeo. Já testei outro cabo HDMI. Gostaria de diagnóstico.”</p><a class="btn btn-primary" href="contato.html">Montar minha mensagem</a></div></section>
 
@@ -158,6 +160,8 @@
           <a href="produtos.html">Componentes e upgrades</a>
           <a href="institucional.html">Institucional</a>
           <a href="links.html">Links do Instagram</a>
+          <a href="privacidade.html">Privacidade</a>
+          <a href="termos-de-uso.html">Termos de uso</a>
         </div>
       </div>
       <div>

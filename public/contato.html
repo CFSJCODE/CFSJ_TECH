@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Contato e pedido de avaliação técnica | CFSJ TECH</title>
   <meta name="description" content="Peça uma avaliação técnica pelo WhatsApp ou pelo Direct do @cfsj.tech. Informe equipamento, sintoma e objetivo. Atendimento em Belo Horizonte e região.">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -17,24 +19,211 @@
   <meta property="og:title" content="Contato e pedido de avaliação técnica | CFSJ TECH">
   <meta property="og:description" content="Peça uma avaliação técnica pelo WhatsApp ou pelo Direct do @cfsj.tech. Informe equipamento, sintoma e objetivo. Atendimento em Belo Horizonte e região.">
   <meta property="og:url" content="https://cfsjcode.github.io/CFSJ_TECH/contato.html">
-  <meta property="og:image" content="https://cfsjcode.github.io/CFSJ_TECH/assets/images/og-cfsj-tech.jpg">
+  <meta property="og:image" content="https://cfsjcode.github.io/CFSJ_TECH/og-image.png">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="CFSJ TECH: suporte técnico e soluções em TI. PCs, workstations, NAS e backup e redes em Belo Horizonte e região.">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/images/logo-192.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="manifest" href="manifest.json">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="alternate" type="text/plain" href="llms.txt" title="Resumo do site para modelos de linguagem">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "ProfessionalService"
+        ],
+        "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa",
+        "name": "CFSJ TECH",
+        "url": "https://cfsjcode.github.io/CFSJ_TECH/",
+        "logo": "https://cfsjcode.github.io/CFSJ_TECH/assets/images/logo-512.png",
+        "image": "https://cfsjcode.github.io/CFSJ_TECH/og-image.png",
+        "description": "Assistência técnica em Belo Horizonte com diagnóstico antes da troca de peças: manutenção, upgrade e montagem de PCs e workstations, NAS e backup e redes.",
+        "telephone": "+55-31-99769-7561",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "R. João Alexandre Píres, 730, Milionários",
+          "postalCode": "30620-080",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "addressCountry": "BR"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Belo Horizonte"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Região Metropolitana de Belo Horizonte"
+          }
+        ],
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=R.%20Jo%C3%A3o%20Alexandre%20P%C3%ADres%2C%20730%2C%20Milion%C3%A1rios%2C%20Belo%20Horizonte%2C%20MG%2C%2030620-080",
+        "sameAs": [
+          "https://www.instagram.com/cfsj.tech/"
+        ],
+        "founder": {
+          "@id": "https://cfsjcode.github.io/CFSJ_TECH/sobre.html#fundador"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Serviços da CFSJ TECH",
+          "itemListElement": [
+            {
+              "@type": "OfferCatalog",
+              "name": "PCs e workstations",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Diagnóstico de hardware",
+                    "url": "https://cfsjcode.github.io/CFSJ_TECH/diagnostico.html",
+                    "provider": {
+                      "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+                    }
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Manutenção preventiva e corretiva",
+                    "url": "https://cfsjcode.github.io/CFSJ_TECH/servicos.html#manutencao",
+                    "provider": {
+                      "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+                    }
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Upgrade de computadores",
+                    "url": "https://cfsjcode.github.io/CFSJ_TECH/servicos.html#upgrade",
+                    "provider": {
+                      "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+                    }
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Montagem de desktops",
+                    "url": "https://cfsjcode.github.io/CFSJ_TECH/servicos.html#montagem",
+                    "provider": {
+                      "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+                    }
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Manutenção e upgrade de workstations",
+                    "url": "https://cfsjcode.github.io/CFSJ_TECH/solucoes.html",
+                    "provider": {
+                      "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "NAS e backup",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Instalação e configuração de NAS QNAP",
+                    "url": "https://cfsjcode.github.io/CFSJ_TECH/qnap-nas.html",
+                    "provider": {
+                      "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+                    }
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Rotinas de backup e sincronização",
+                    "url": "https://cfsjcode.github.io/CFSJ_TECH/qnap-nas.html",
+                    "provider": {
+                      "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Redes",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Avaliação e organização de rede e Wi-Fi",
+                    "url": "https://cfsjcode.github.io/CFSJ_TECH/servicos.html#redes",
+                    "provider": {
+                      "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "knowsAbout": [
+          "Diagnóstico de hardware",
+          "Manutenção de computadores",
+          "Upgrade de computadores",
+          "Montagem de desktops",
+          "Workstations",
+          "NAS QNAP",
+          "Backup de dados",
+          "Redes Wi-Fi"
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "telephone": "+55-31-99769-7561",
+            "url": "https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica.",
+            "availableLanguage": "pt-BR"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://cfsjcode.github.io/CFSJ_TECH/sobre.html#fundador",
+        "name": "Cláudio Francisco dos Santos Júnior",
+        "jobTitle": "Técnico responsável",
+        "worksFor": {
+          "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+        },
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Certificação Técnica QNAP (certificado de conclusão de curso, 12 horas)",
+          "credentialCategory": "Certificado de conclusão de curso",
+          "dateCreated": "2025-03-16",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "QNAP Brasil"
+          }
+        }
+      },
       {
         "@type": "BreadcrumbList",
         "@id": "https://cfsjcode.github.io/CFSJ_TECH/contato.html#trilha",
@@ -104,9 +293,22 @@
   <main id="conteudo">
     <nav class="breadcrumbs" aria-label="Trilha de navegação"><div class="container"><ol><li><a href="index.html">Início</a></li><li aria-current="page">Contato</li></ol></div></nav>
 
-<section class="page-hero"><div class="container narrow"><span class="eyebrow">Contato</span><h1>Solicite atendimento para seu desktop ou workstation.</h1><p>Informe o equipamento, o sintoma e o objetivo do serviço para iniciar o atendimento com mais precisão.</p></div></section>
-<section class="section"><div class="container contact-grid"><form class="contact-form" data-contact-form><label>Nome<input type="text" name="nome" placeholder="Seu nome" required></label><label>Tipo de atendimento<select name="tipo" required><option value="">Selecione</option><option>Montagem de desktop</option><option>Upgrade de desktop</option><option>Manutenção preventiva</option><option>Manutenção corretiva</option><option>Diagnóstico avançado de hardware</option><option>Workstation HP Z230 ou similar</option><option>Orientação antes de comprar peças</option></select></label><label>Equipamento<input type="text" name="equipamento" placeholder="Ex.: desktop Ryzen 5, HP Z230, PC gamer, workstation..." required></label><label>Sintoma ou objetivo<textarea name="mensagem" rows="6" placeholder="Ex.: liga mas não dá vídeo; reinicia sob carga; quero trocar SSD/RAM; preciso montar um desktop..." required></textarea></label><label>Urgência<select name="urgencia"><option>Sem urgência definida</option><option>Preciso resolver o quanto antes</option><option>Uso para trabalho/estudo</option><option>Quero apenas orçamento/orientação</option></select></label><button class="btn btn-primary" type="submit">Enviar mensagem pelo WhatsApp</button><p class="form-note">Ao enviar, uma conversa será aberta no WhatsApp com as informações preenchidas para agilizar seu atendimento.</p></form><aside class="contact-panel"><h2>Informações que aceleram o atendimento</h2><ul class="check-list"><li>Modelo do desktop ou workstation.</li><li>Processador, memória RAM, SSD/HD, placa de vídeo e fonte, se souber.</li><li>Sintoma principal e quando ocorre.</li><li>Peças trocadas recentemente ou manutenção anterior.</li><li>Fotos ou vídeos do erro, se possível.</li></ul><div class="contact-box"><strong>Atendimento CFSJ TECH</strong><span>Montagem, upgrade, manutenção e diagnóstico avançado de desktops e workstations.</span></div></aside></div></section>
-<section class="section section-muted"><div class="container section-heading centered"><span class="eyebrow">Antes do atendimento</span><h2>Prepare o básico para evitar retrabalho.</h2></div><div class="container card-grid three"><article class="compact-card"><h3>Descreva o sintoma</h3><p>Evite apenas “não funciona”. Informe o comportamento exato do equipamento.</p></article><article class="compact-card"><h3>Informe alterações recentes</h3><p>Troca de peça, queda de energia, limpeza anterior ou atualização podem mudar o diagnóstico.</p></article><article class="compact-card"><h3>Proteja seus dados</h3><p>Avise se há arquivos críticos antes de qualquer intervenção em armazenamento.</p></article></div></section>
+<section class="page-hero"><div class="container narrow"><span class="eyebrow">Contato</span><h1>Peça uma avaliação técnica.</h1><p>Informe o equipamento, o sintoma ou o objetivo. O WhatsApp é o canal principal de atendimento.</p></div></section>
+<section class="section"><div class="container contact-channels">
+  <article class="contact-channel"><h2 class="h3">WhatsApp</h2><p>Canal principal. Abre uma conversa com a mensagem inicial pronta.</p><a href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica." target="_blank" rel="noopener noreferrer" data-cta="whatsapp-contato">(31) 99769-7561</a></article>
+  <article class="contact-channel"><h2 class="h3">Instagram</h2><p>Também é possível mandar uma mensagem pelo Direct do perfil.</p><a href="https://ig.me/m/cfsj.tech" target="_blank" rel="noopener noreferrer" data-cta="direct-contato">Enviar Direct para @cfsj.tech</a></article>
+  <article class="contact-channel"><h2 class="h3">Endereço</h2><address>R. João Alexandre Píres, 730<br>Milionários, Belo Horizonte, MG<br>CEP 30620-080</address><a href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Jo%C3%A3o%20Alexandre%20P%C3%ADres%2C%20730%2C%20Milion%C3%A1rios%2C%20Belo%20Horizonte%2C%20MG%2C%2030620-080" target="_blank" rel="noopener noreferrer" data-cta="mapa-contato">Abrir no mapa</a></article>
+</div></section>
+<section class="section section-muted"><div class="container contact-grid"><form class="contact-form" data-contact-form aria-describedby="form-nota">
+  <h2>Monte sua mensagem</h2>
+  <label for="f-nome">Nome<input id="f-nome" type="text" name="nome" autocomplete="name" placeholder="Seu nome" required></label>
+  <label for="f-tipo">Tipo de atendimento<select id="f-tipo" name="tipo" required><option value="">Selecione</option><option>Montagem de desktop</option><option>Upgrade de desktop</option><option>Manutenção preventiva</option><option>Manutenção corretiva</option><option>Diagnóstico avançado de hardware</option><option>Workstation HP Z230 ou similar</option><option>NAS QNAP - instalação e configuração</option><option>Backup de arquivos</option><option>Rede e Wi-Fi</option><option>Orientação antes de comprar peças</option></select></label>
+  <label for="f-equip">Equipamento<input id="f-equip" type="text" name="equipamento" placeholder="Ex.: desktop Ryzen 5, HP Z230, NAS QNAP de 2 discos, roteador..." required></label>
+  <label for="f-msg">Sintoma ou objetivo<textarea id="f-msg" name="mensagem" rows="6" placeholder="Ex.: liga mas não dá vídeo; reinicia sob carga; Wi-Fi não chega no quarto; quero configurar backup..." required></textarea></label>
+  <label for="f-urg">Urgência<select id="f-urg" name="urgencia"><option>Sem urgência definida</option><option>Preciso resolver o quanto antes</option><option>Uso para trabalho ou estudo</option><option>Quero apenas orientação</option></select></label>
+  <button class="btn btn-primary" type="submit">Enviar mensagem pelo WhatsApp</button>
+  <p class="form-note" id="form-nota">Ao enviar, o WhatsApp abre com as informações preenchidas. Nada é guardado por este site. Veja a <a class="text-link" href="privacidade.html">política de privacidade</a>.</p>
+</form><aside class="contact-panel"><h2>Informações que aceleram o atendimento</h2><ul class="check-list"><li>Modelo do equipamento.</li><li>Processador, memória RAM, SSD ou HD, placa de vídeo e fonte, se souber.</li><li>Sintoma principal e quando ocorre.</li><li>Peças trocadas recentemente ou manutenção anterior.</li><li>Fotos ou vídeos do erro, se possível.</li></ul><div class="contact-box"><strong>Proteja seus dados</strong><span>Avise se há arquivos importantes no equipamento antes de qualquer intervenção em armazenamento.</span></div></aside></div></section>
 
   </main>
 
@@ -138,6 +340,8 @@
           <a href="produtos.html">Componentes e upgrades</a>
           <a href="institucional.html">Institucional</a>
           <a href="links.html">Links do Instagram</a>
+          <a href="privacidade.html">Privacidade</a>
+          <a href="termos-de-uso.html">Termos de uso</a>
         </div>
       </div>
       <div>

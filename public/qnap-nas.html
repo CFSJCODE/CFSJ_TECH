@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Configuração de NAS QNAP e backup em Belo Horizonte | CFSJ TECH</title>
   <meta name="description" content="Instalação, configuração e revisão de NAS QNAP: volumes, pastas, usuários, permissões, backup e alertas. Técnico com o curso Certificação Técnica QNAP concluído.">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -17,19 +19,18 @@
   <meta property="og:title" content="Configuração de NAS QNAP e backup em Belo Horizonte | CFSJ TECH">
   <meta property="og:description" content="Instalação, configuração e revisão de NAS QNAP: volumes, pastas, usuários, permissões, backup e alertas. Técnico com o curso Certificação Técnica QNAP concluído.">
   <meta property="og:url" content="https://cfsjcode.github.io/CFSJ_TECH/qnap-nas.html">
-  <meta property="og:image" content="https://cfsjcode.github.io/CFSJ_TECH/assets/images/og-cfsj-tech.jpg">
+  <meta property="og:image" content="https://cfsjcode.github.io/CFSJ_TECH/og-image.png">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="CFSJ TECH: suporte técnico e soluções em TI. PCs, workstations, NAS e backup e redes em Belo Horizonte e região.">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/images/logo-192.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="manifest" href="manifest.json">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="alternate" type="text/plain" href="llms.txt" title="Resumo do site para modelos de linguagem">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
   <script type="application/ld+json">
   {
@@ -69,6 +70,9 @@
         "dateModified": "2026-11-25",
         "breadcrumb": {
           "@id": "https://cfsjcode.github.io/CFSJ_TECH/qnap-nas.html#trilha"
+        },
+        "primaryImageOfPage": {
+          "@id": "https://cfsjcode.github.io/CFSJ_TECH/qnap-nas.html#certificado"
         }
       },
       {
@@ -85,6 +89,37 @@
           "name": "Belo Horizonte"
         },
         "url": "https://cfsjcode.github.io/CFSJ_TECH/qnap-nas.html"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://cfsjcode.github.io/CFSJ_TECH/sobre.html#fundador",
+        "name": "Cláudio Francisco dos Santos Júnior",
+        "jobTitle": "Técnico responsável",
+        "worksFor": {
+          "@id": "https://cfsjcode.github.io/CFSJ_TECH/#empresa"
+        },
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Certificação Técnica QNAP (certificado de conclusão de curso, 12 horas)",
+          "credentialCategory": "Certificado de conclusão de curso",
+          "dateCreated": "2025-03-16",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "QNAP Brasil"
+          }
+        }
+      },
+      {
+        "@type": "ImageObject",
+        "@id": "https://cfsjcode.github.io/CFSJ_TECH/qnap-nas.html#certificado",
+        "contentUrl": "https://cfsjcode.github.io/CFSJ_TECH/assets/images/certificado-qnap.jpg",
+        "name": "Certificado de conclusão do curso Certificação Técnica QNAP",
+        "description": "Emitido pela QNAP Brasil em 16/03/2025, 12 horas, em nome de Cláudio Francisco dos Santos Júnior.",
+        "width": 1286,
+        "height": 923,
+        "about": {
+          "@id": "https://cfsjcode.github.io/CFSJ_TECH/sobre.html#fundador"
+        }
       }
     ]
   }
@@ -121,9 +156,9 @@
     <nav class="breadcrumbs" aria-label="Trilha de navegação"><div class="container"><ol><li><a href="index.html">Início</a></li><li aria-current="page">NAS e backup</li></ol></div></nav>
     <section class="page-hero qnap-hero">
       <div class="container narrow">
-        <span class="eyebrow">NAS QNAP certificado</span>
-        <h1>Instalação, configuração e manutenção de armazenamento em rede.</h1>
-        <p>Serviço certificado para preparar o NAS QNAP com organização de usuários, permissões, volumes, pastas compartilhadas, backups, sincronização, alertas e boas práticas de manutenção operacional.</p>
+        <span class="eyebrow">NAS e backup</span>
+        <h1>Configuração de NAS QNAP e rotinas de backup.</h1>
+        <p>Preparação do NAS QNAP com volumes, pastas compartilhadas, usuários, permissões, backup, sincronização, alertas e boas práticas de manutenção. Atendimento em Belo Horizonte e região.</p><div class="answer-box"><p>Um NAS é um equipamento de armazenamento ligado à rede que centraliza arquivos para várias pessoas e computadores. A CFSJ TECH instala e configura NAS QNAP e organiza rotinas de backup para residências e pequenas empresas.</p></div>
       </div>
     </section>
 
@@ -143,11 +178,11 @@
           <a class="btn btn-primary" href="contato.html?tipo=NAS%20QNAP%20-%20instala%C3%A7%C3%A3o%20e%20configura%C3%A7%C3%A3o">Solicitar configuração QNAP</a>
         </div>
 
-        <figure class="image-card certificate-card">
+        <figure class="image-card certificate-card" id="certificado">
           <a href="assets/images/certificado-qnap.jpg" target="_blank" rel="noopener"><img src="assets/images/certificado-qnap.webp" alt="Certificado de conclusão do curso Certificação Técnica QNAP, emitido pela QNAP Brasil em 16/03/2025, com 12 horas, em nome de Cláudio Francisco dos Santos Júnior" width="1000" height="718" loading="lazy" decoding="async"></a>
           <figcaption>
-            <strong>Certificação Técnica QNAP.</strong>
-            <span>Certificação emitida pela QNAP Brasil, validando habilidades em configuração, gerenciamento e manutenção de soluções de armazenamento em rede.</span>
+            <strong>Curso Certificação Técnica QNAP concluído.</strong>
+            <span>Certificado de conclusão de curso emitido pela QNAP Brasil em 16/03/2025, com carga horária de 12 horas, em nome do responsável técnico Cláudio Francisco dos Santos Júnior. Clique na imagem para ver o documento em tamanho original.</span>
           </figcaption>
         </figure>
       </div>
@@ -223,6 +258,8 @@
           <a href="produtos.html">Componentes e upgrades</a>
           <a href="institucional.html">Institucional</a>
           <a href="links.html">Links do Instagram</a>
+          <a href="privacidade.html">Privacidade</a>
+          <a href="termos-de-uso.html">Termos de uso</a>
         </div>
       </div>
       <div>

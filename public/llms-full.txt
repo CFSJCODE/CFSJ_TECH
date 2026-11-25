@@ -1,527 +1,817 @@
-# CFSJ TECH — Conteúdo público completo
+# CFSJ TECH — conteúdo completo do site
 
-> Conteúdo consolidado das páginas públicas indexáveis da CFSJ TECH, sem menus, rodapés repetidos ou elementos meramente visuais.
-
-Site: https://cfsjcode.github.io/CFSJ_TECH/
-
-A CFSJ TECH presta atendimento especializado em desktops, workstations e NAS QNAP. Os serviços apresentados no site incluem montagem, upgrade, manutenção preventiva e corretiva, limpeza técnica, troca de pasta térmica, desoxidação de contatos, diagnóstico avançado de hardware e configuração de armazenamento em rede.
+> Versão em texto das páginas públicas de https://cfsjcode.github.io/CFSJ_TECH/. Gerado por scripts/build_site.py em 2026-11-25.
+> Diagnóstico definitivo depende da avaliação do equipamento. Não há preços, prazos ou avaliações publicados.
 
 ---
-
-## Página inicial
 
 Fonte: https://cfsjcode.github.io/CFSJ_TECH/
 
-> Atendimento especializado em desktops e workstations: montagem, upgrades, manutenção preventiva e corretiva, desoxidação e diagnóstico avançado de hardware.
+Suporte técnico e soluções em TI · Belo Horizonte
 
-### Seu desktop parou, perdeu desempenho ou precisa de upgrade?
+# Computador, dados e rede funcionando, com diagnóstico antes da troca.
 
-A CFSJ TECH atende exclusivamente desktops e workstations. Você explica o sintoma, eu avalio o cenário e direciono o serviço correto: montagem, upgrade, manutenção, limpeza técnica, troca de pasta térmica, desoxidação ou diagnóstico avançado de hardware.
+A CFSJ TECH cuida de PCs e workstations, configura NAS e rotinas de backup e organiza redes e Wi-Fi para residências e pequenas empresas em Belo Horizonte e região. Você descreve o problema, a gente investiga a causa e só depois indica o que fazer.
 
-[Identificar meu problema](https://cfsjcode.github.io/CFSJ_TECH/diagnostico.html)
+Pedir avaliação no WhatsApp
+Identificar meu problema
 
-Principais serviços:
+PCs e workstations
+Manutenção, upgrade e montagem
 
-- **Montagem:** desktop sob medida.
-- **Upgrade:** mais desempenho e vida útil.
-- **Diagnóstico:** multímetro e osciloscópio.
+NAS e backup
+Arquivos organizados e protegidos
 
-Seu equipamento é analisado antes de qualquer troca de peças. O objetivo é reduzir tentativa e erro, preservar seu orçamento e resolver a causa provável.
+Redes e Wi-Fi
+Casa e pequeno escritório
 
-### O caminho mais rápido é começar pelo sintoma
+O equipamento é analisado antes de qualquer troca de peça.Menos tentativa e erro, orçamento preservado e foco na causa provável.
 
-Escolha a situação que mais se parece com o seu problema e avance direto para o atendimento pelo WhatsApp.
+## O que a CFSJ TECH faz?
 
-- **Computador liga, mas não dá vídeo:** indicado para falhas de POST, memória, placa de vídeo, fonte, placa-mãe, processador ou mau contato. [Ver orientação](https://cfsjcode.github.io/CFSJ_TECH/diagnostico.html#sem-video)
-- **Aquecendo, travando ou desligando:** indicado para limpeza, troca de pasta térmica, revisão de coolers, fluxo de ar e testes sob carga. [Ver orientação](https://cfsjcode.github.io/CFSJ_TECH/diagnostico.html#aquecimento)
-- **Preciso melhorar desempenho:** indicado para upgrade de SSD, RAM, fonte, refrigeração, placa de vídeo ou montagem de desktop novo. [Ver serviços](https://cfsjcode.github.io/CFSJ_TECH/servicos.html#upgrade)
+A CFSJ TECH é uma assistência técnica de Belo Horizonte que faz manutenção, limpeza, upgrade e montagem de PCs e workstations, diagnóstico de hardware, configuração de NAS QNAP e de rotinas de backup e organização de redes e Wi-Fi. O atendimento começa pela avaliação do conjunto: primeiro a causa, depois a correção.
 
-### Você não precisa saber o nome técnico do defeito
+Escolha pelo problema
+## O caminho mais rápido é começar pelo sintoma.
 
-Você descreve o que está acontecendo e recebe um direcionamento técnico para o serviço mais adequado.
+Escolha a situação mais parecida com a sua. Cada uma leva a uma orientação e a um pedido de atendimento.
 
-- **Montagem de desktop:** escolha de peças, compatibilidade, montagem, organização interna e validação inicial.
-- **Upgrade planejado:** indicação de melhorias que realmente fazem sentido para o seu uso e orçamento.
-- **Manutenção preventiva:** limpeza técnica, pasta térmica, inspeção de contatos, temperatura e fluxo de ar.
-- **Diagnóstico avançado:** análise de falhas com ferramentas adequadas, incluindo multímetro e osciloscópio.
+01
+### Computador liga, mas não dá vídeo
 
-### Você recebe orientação clara antes de autorizar qualquer serviço
+Pode envolver memória, placa de vídeo, fonte, placa-mãe, processador, cabo, monitor ou mau contato.Ver orientação
 
-Antes de aprovar, você entende o provável problema, o risco e o caminho recomendado.
+02
+### Aquecendo, travando ou desligando
 
-- Você informa o sintoma e recebe direcionamento técnico.
-- O orçamento é orientado pelo diagnóstico, não por troca aleatória de peças.
-- O serviço considera compatibilidade, temperatura, alimentação e vida útil.
-- O atendimento é focado em desktops e workstations, sem dispersão de escopo.
-- Quando o investimento não compensa, a recomendação deve ser objetiva.
+Pode pedir limpeza, troca de pasta térmica, revisão de coolers, fluxo de ar e testes sob carga.Ver orientação
 
-### Envie uma descrição curta do problema
+03
+### Wi-Fi fraco ou arquivos sem backup
 
-Exemplo: “Meu desktop liga, os fans giram, mas não aparece imagem. Já testei outro cabo HDMI.”
+Cobertura ruim, rede desorganizada ou dados importantes guardados em um lugar só.Ver orientação
 
-Quanto mais contexto, melhor o primeiro direcionamento.
+Serviços em três frentes
 
-[Preencher solicitação](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
+## Do computador à rede, com o mesmo método.
+
+Você não precisa saber o nome técnico do defeito. Descreva o que acontece e receba o direcionamento para o serviço certo.
+
+### PCs e workstations
+
+Manutenção preventiva e corretiva, limpeza técnica, pasta térmica, upgrade de SSD e RAM, montagem e diagnóstico com multímetro e osciloscópio.Ver serviços de PC
+
+### NAS e backup
+
+Instalação e configuração de NAS QNAP: volumes, pastas, usuários, permissões, backup, sincronização e alertas.Ver NAS e backup
+
+### Redes e Wi-Fi
+
+Avaliação da cobertura Wi-Fi e organização da rede e do cabeamento em casas e pequenos escritórios.Ver redes e Wi-Fi
+
+Atendimento orientado a decisão.Antes de aprovar, você entende o provável problema, o risco e o caminho recomendado.
+
+Como trabalhamos
+## Primeiro a causa. Depois a correção.
+
+- Sintoma: o que você observa no equipamento.
+- Hipótese: as causas possíveis, sem tratar suposição como certeza.
+- Teste: como cada hipótese é verificada.
+- Diagnóstico: a conclusão baseada em evidência.
+- Correção: o serviço, só depois da sua aprovação.Conhecer a metodologia
+
+Por que confiar
+
+## Informações que você pode conferir.
+
+### Responsável identificado
+
+O atendimento é conduzido por Cláudio Francisco dos Santos Júnior, responsável técnico da CFSJ TECH.Sobre a empresa
+
+### Curso QNAP concluído
+
+Certificado de conclusão do curso Certificação Técnica QNAP, emitido pela QNAP Brasil em 2025. O documento está publicado no site.Ver o certificado
+
+### Conteúdo técnico aberto
+
+No Instagram @cfsj.tech há dicas, bastidores de bancada e explicações sobre diagnóstico, upgrade e redes.Abrir o Instagram
+
+Perguntas rápidas
+## Dúvidas comuns antes de chamar.
+
+### Vocês trocam peças sem testar antes?
+
+Não. O atendimento começa pela avaliação do conjunto. A troca só é indicada quando os testes apontam a causa e só é feita depois da sua aprovação.
+
+### Onde a CFSJ TECH atende?
+
+Em Belo Horizonte e região. O endereço é R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG.
+
+### Como peço uma avaliação?
+
+Pelo WhatsApp (31) 99769-7561 ou pelo formulário de contato. Informe o equipamento, o sintoma e quando ele aparece.
+
+Ver todas as perguntas frequentes
+
+Pronto para começar?
+## Envie uma descrição curta do problema.
+
+Exemplo: “Meu desktop liga, os fans giram, mas não aparece imagem. Já testei outro cabo HDMI.” Quanto mais contexto, melhor o primeiro direcionamento.
+Preencher solicitação
 
 ---
-
-## Serviços
 
 Fonte: https://cfsjcode.github.io/CFSJ_TECH/servicos.html
 
-> Montagem, upgrade, manutenção preventiva e corretiva e diagnóstico avançado para desktops e workstations.
+Serviços
+# Serviços de TI descritos como você procura.
 
-### Serviços para desktops e workstations, descritos como o cliente procura
+Escolha pelo objetivo: montar, melhorar desempenho, resolver defeito, reduzir aquecimento, investigar uma falha, proteger arquivos ou melhorar a rede.
 
-Escolha o serviço pelo objetivo: montar, melhorar desempenho, resolver defeito, reduzir aquecimento ou diagnosticar falha crítica.
+A CFSJ TECH atende em Belo Horizonte e região com montagem, upgrade, manutenção preventiva e corretiva, limpeza técnica e diagnóstico de PCs e workstations, configuração de NAS QNAP e backup e organização de redes e Wi-Fi. Todo serviço começa pela avaliação do equipamento.
 
-### Montagem de desktop sob medida
+Montagem
+## Montagem de desktop sob medida.
 
-Para quem quer um computador novo, organizado e compatível com o uso pretendido.
+Para quem quer um computador novo, organizado e compatível com o uso pretendido.Solicitar montagem
 
-- **Compatibilidade:** verificação de placa-mãe, processador, memória, fonte, gabinete, refrigeração e armazenamento.
-- **Montagem física:** instalação limpa dos componentes, organização de cabos e validação de funcionamento inicial.
-- **Entrega orientada:** indicação de cuidados de uso, temperatura e futuras possibilidades de upgrade.
+### Compatibilidade
 
-[Solicitar montagem](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
+Verificação de placa-mãe, processador, memória, fonte, gabinete, refrigeração e armazenamento.
 
-### Mais desempenho sem trocar tudo
+### Montagem física
 
-Para desktops lentos, limitados ou incompatíveis com a carga atual de uso.
+Instalação limpa dos componentes, organização de cabos e validação de funcionamento inicial.
 
-- **SSD e armazenamento:** melhoria de responsividade, expansão de capacidade e orientação de organização de dados.
-- **Memória RAM:** avaliação de capacidade, frequência, compatibilidade e necessidade real para multitarefa.
-- **Fonte, refrigeração e GPU:** análise de consumo, espaço físico, temperatura e equilíbrio entre peças.
+### Entrega orientada
 
-[Solicitar upgrade](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
+Indicação de cuidados de uso, temperatura e futuras possibilidades de upgrade.
 
-### Manutenção preventiva e corretiva para desktop
+Upgrade
+## Mais desempenho sem trocar tudo.
 
-Para quem percebe aquecimento, ruído, travamento, desligamento, mau contato ou queda de desempenho.
-
-- **Limpeza técnica:** remoção de poeira, inspeção visual, organização interna e redução de risco térmico.
-- **Troca de pasta térmica:** aplicação adequada em CPU ou GPU quando necessário, considerando temperatura antes e depois.
-- **Desoxidação de contatos:** limpeza de contatos de memória RAM, SSD e outros conectores quando houver sintoma compatível.
-- **Substituição e reparo simples:** troca de peças e correções simples de hardware dentro do escopo seguro do atendimento.
-
-[Solicitar manutenção](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
-
-### Quando o defeito exige investigação
-
-O diagnóstico avançado é indicado para ausência de vídeo, suspeita de processador queimado, falha em placa-mãe, reinicialização, fonte instável ou defeitos intermitentes.
-
-- **Falha de POST e ausência de vídeo:** sequência de testes para isolar memória, placa de vídeo, alimentação, placa-mãe e processador.
-- **Instrumentação:** uso de multímetro e osciloscópio para apoiar verificações compatíveis com o escopo do serviço.
-- **Workstations como HP Z230:** manutenção, upgrade e diagnóstico para plataformas profissionais com foco em confiabilidade.
-
-[Solicitar diagnóstico](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
-
-### Descreva o sintoma. Eu direciono o caminho.
-
-Sem certeza do serviço? Você não precisa saber o nome técnico do defeito. Descreva o comportamento do equipamento e eu indico o melhor caminho.
-
-[Identificar meu problema](https://cfsjcode.github.io/CFSJ_TECH/diagnostico.html)
-
----
-
-## Diagnóstico guiado
-
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/diagnostico.html
-
-> Página para identificar sintomas de desktops e workstations e solicitar atendimento técnico com mais clareza.
-
-### Encontre o tipo provável de atendimento antes de chamar
-
-Encontre a situação mais parecida com o problema do seu desktop ou workstation e envie uma solicitação de diagnóstico com mais precisão.
-
-### Liga, mas não dá vídeo
-
-Pode envolver memória RAM, placa de vídeo, fonte, placa-mãe, processador, BIOS, cabo, monitor ou mau contato.
-
-Informe:
-
-- Informe se os fans giram.
-- Informe se há beep ou LED de erro.
-- Informe se já testou outro monitor/cabo.
-
-[Solicitar análise](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
-
-### Aquece, trava ou desliga
-
-Pode exigir limpeza técnica, troca de pasta térmica, revisão de airflow, cooler, fonte ou teste de estabilidade.
-
-Informe:
-
-- Informe quando ocorre.
-- Informe se acontece em jogos, edição ou uso leve.
-- Informe há quanto tempo não faz limpeza.
-
-[Solicitar manutenção](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
-
-### Está lento ou limitado
-
-Pode ser gargalo de SSD, RAM, armazenamento cheio, temperatura, hardware antigo ou configuração inadequada.
-
-Informe:
-
-- Informe configuração do PC.
-- Informe o uso principal.
-- Informe o orçamento aproximado, se já tiver.
-
-[Planejar upgrade](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
-
-### Workstation HP Z230 ou similar
-
-Atendimento para manutenção, upgrade e diagnóstico de plataformas profissionais com foco em estabilidade.
-
-Informe:
-
-- Informe modelo exato.
-- Informe processador, RAM e armazenamento.
-- Informe o software ou carga de trabalho usada.
-
-[Solicitar atendimento](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
-
-### Uma mensagem boa acelera o diagnóstico
-
-Informe o modelo do equipamento, o sintoma, quando o problema aparece, se houve troca recente de peças e qual resultado você espera.
-
-Modelo de mensagem:
-
-“Olá, CFSJ TECH. Tenho um desktop com Ryzen 5, 16 GB de RAM e SSD. Ele liga, mas não dá vídeo. Já testei outro cabo HDMI. Gostaria de diagnóstico.”
-
-[Montar minha mensagem](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
-
----
-
-## Workstations e desktops
-
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/solucoes.html
-
-> Soluções para desktop pessoal, desktop de alto desempenho e workstation profissional, incluindo HP Z230.
-
-### Soluções para quem depende do equipamento funcionando
-
-Se você precisa de um desktop ou workstation confiável para estudar, trabalhar ou produzir, esta página mostra as soluções certas para montar, reparar, atualizar e manter seu equipamento com segurança técnica.
-
-### Desktop pessoal
-
-Manutenção, limpeza técnica, troca de pasta térmica e recuperação de desempenho para uso cotidiano.
-
-Indicado para:
-
-- Uso doméstico.
-- Estudos.
-- Rotina diária.
-
-[Solicitar atendimento](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
-
-### Desktop de alto desempenho
-
-Montagem, upgrade e otimização térmica para jogos, edição, desenvolvimento e multitarefa.
-
-Inclui:
-
-- Upgrade planejado.
-- Melhor fluxo de ar.
-- Verificação de compatibilidade.
-
-[Solicitar atendimento](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
-
-### Workstation profissional
-
-Manutenção, upgrade e diagnóstico de plataformas como HP Z230, com foco em estabilidade e vida útil.
-
-Indicado para:
-
-- HP Z230.
-- Produtividade.
-- Uso profissional.
-
-[Solicitar atendimento](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
-
-### Decisão técnica com foco no custo-benefício
-
-- **Menos compra errada:** compatibilidade e gargalo são verificados antes da recomendação.
-- **Mais vida útil:** limpeza, refrigeração e fonte adequada reduzem risco de falhas.
-- **Mais clareza:** você entende o motivo da recomendação antes de aprovar.
-- **Escopo especializado:** atuação focada em desktops e workstations, sem atendimento genérico.
-
----
-
-## NAS QNAP
-
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/qnap-nas.html
-
-> Serviços certificados para NAS QNAP: instalação, configuração, ativação, gerenciamento, manutenção, backup e armazenamento em rede.
-
-### Instalação, configuração e manutenção de armazenamento em rede
-
-Serviço certificado para preparar o NAS QNAP com organização de usuários, permissões, volumes, pastas compartilhadas, backups, sincronização, alertas e boas práticas de manutenção operacional.
-
-### Seu NAS preparado para armazenar, compartilhar e proteger dados
-
-O atendimento é indicado para residências, profissionais autônomos, pequenos negócios e ambientes que precisam centralizar arquivos, organizar backups e controlar acesso aos dados com mais segurança.
-
-Serviços:
-
-- Instalação física, inicialização e configuração básica do equipamento.
-- Configuração de volumes, pools de armazenamento e pastas compartilhadas.
-- Criação de usuários, grupos, permissões e regras de acesso.
-- Configuração de backup, sincronização e rotinas de proteção de dados.
-- Revisão de saúde dos discos, atualizações, alertas e boas práticas de manutenção.
-
-[Solicitar configuração QNAP](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
-
-### Certificação técnica QNAP
-
-A página apresenta certificado QNAP Brasil de conclusão de curso de Cláudio Francisco dos Santos Júnior.
-
-A certificação foi emitida pela QNAP Brasil e valida habilidades em configuração, gerenciamento e manutenção de soluções de armazenamento em rede.
-
-### Situações em que o serviço QNAP é indicado
-
-O atendimento pode ser solicitado quando o NAS ainda precisa ser ativado, quando o armazenamento precisa ser reorganizado ou quando a operação exige revisão técnica.
-
-- **Primeira configuração:** ativação do NAS, rede, usuário administrador, volumes, pastas e permissões iniciais.
-- **Backup e sincronização:** planejamento de rotinas para reduzir risco de perda de dados em desktops, workstations ou ambientes locais.
-- **Compartilhamento seguro:** organização de usuários, grupos e permissões para acesso aos arquivos em rede.
-- **Manutenção e revisão:** verificação de discos, alertas, atualizações e serviços ativos para melhorar a confiabilidade operacional.
-
-### Configuração com etapas claras e validação final
-
-O objetivo é entregar um NAS funcional, organizado e compreensível para quem vai utilizar o armazenamento no dia a dia.
-
-1. **Levantamento:** identificação do modelo QNAP, quantidade de discos, capacidade, objetivo de uso e cenário de rede.
-2. **Configuração:** criação de volumes, pastas, usuários, permissões e rotinas compatíveis com o uso pretendido.
-3. **Proteção de dados:** orientação de backup, sincronização, alertas e boas práticas para reduzir risco operacional.
-4. **Validação:** teste de acesso, revisão de permissões, verificação de alertas e orientação básica para operação.
-
-### Informe o modelo do NAS e o que você precisa configurar
-
-Exemplo: “Tenho um QNAP com dois discos e preciso configurar backup, usuários e acesso aos arquivos pela rede local.”
-
-[Solicitar atendimento QNAP](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
-
----
-
-## Componentes e upgrades
-
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/produtos.html
-
-> Orientação técnica para compra de SSD, RAM, fonte, refrigeração, GPU e componentes de workstations.
-
-### Orientação para comprar a peça certa
-
-Antes de investir em hardware, é necessário verificar compatibilidade, gargalo real e custo-benefício.
+Para computadores lentos, limitados ou incompatíveis com a carga atual de uso.Solicitar upgrade
 
 ### SSD e armazenamento
 
-Escolha de SSD SATA, NVMe, HD e estratégia de organização de dados.
-
-Foco: desempenho e confiabilidade.
+Melhoria de responsividade, expansão de capacidade e orientação de organização de dados.
 
 ### Memória RAM
 
-Capacidade, frequência, canais, compatibilidade e uso real.
+Avaliação de capacidade, frequência, compatibilidade e necessidade real para multitarefa.
 
-Foco: multitarefa e estabilidade.
+### Fonte, refrigeração e GPU
 
-### Fonte
+Análise de consumo, espaço físico, temperatura e equilíbrio entre peças.
 
-Dimensionamento, qualidade, conectores, segurança e margem para upgrade.
+Manutenção
+## Manutenção preventiva e corretiva.
 
-Foco: proteção do sistema.
+Para quem percebe aquecimento, ruído, travamento, desligamento, mau contato ou queda de desempenho.Solicitar manutenção
 
-### Refrigeração
+### Limpeza técnica
 
-Coolers, fans, fluxo de ar, pasta térmica e controle de temperatura.
+Remoção de poeira, inspeção visual, organização interna e redução de risco térmico.
 
-Foco: vida útil.
+### Troca de pasta térmica
 
-### GPU
+Aplicação em CPU ou GPU quando necessário, considerando a temperatura antes e depois.
 
-Compatibilidade física, consumo, fonte, ventilação e objetivo de uso.
+### Desoxidação de contatos
 
-Foco: desempenho equilibrado.
+Limpeza de contatos de memória RAM, SSD e outros conectores quando houver sintoma compatível.
 
-### Workstations
+### Substituição e reparo simples
 
-Upgrades para plataformas profissionais, incluindo HP Z230 e similares.
+Troca de peças e correções simples de hardware dentro do escopo seguro do atendimento.
 
-Foco: produtividade e longevidade.
+Diagnóstico avançado
+## Quando o defeito exige investigação.
 
-### Antes de comprar
+Para ausência de vídeo, suspeita de componente queimado, falha em placa-mãe, reinicialização, fonte instável ou defeitos intermitentes.Solicitar diagnóstico
 
-Envie a configuração e o objetivo. Assim é possível indicar se o upgrade faz sentido ou se existe um gargalo mais importante.
+### Falha de POST e ausência de vídeo
 
-[Pedir orientação](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
+Sequência de testes para isolar memória, placa de vídeo, alimentação, placa-mãe e processador.
+
+### Instrumentação
+
+Uso de multímetro e osciloscópio para apoiar verificações compatíveis com o escopo do serviço.
+
+### Workstations como HP Z230
+
+Manutenção, upgrade e diagnóstico para plataformas profissionais com foco em confiabilidade.
+
+NAS e backup
+## Arquivos organizados e com cópia.
+
+Para casas e pequenas empresas que guardam arquivos importantes em um só computador ou precisam compartilhar pastas com controle de acesso.Ver NAS e backup
+
+### Configuração de NAS QNAP
+
+Volumes, pastas compartilhadas, usuários, grupos e permissões.
+
+### Rotinas de backup
+
+Planejamento de backup e sincronização para reduzir o risco de perda de dados.
+
+### Revisão periódica
+
+Saúde dos discos, atualizações e alertas.
+
+Redes e Wi-Fi
+## Rede de casa e de escritório sem improviso.
+
+Para quem tem Wi-Fi fraco em parte do imóvel, quedas de conexão ou uma rede montada aos poucos, sem organização.Solicitar avaliação de rede
+
+### Avaliação da cobertura
+
+Verificação de onde o sinal chega, posição do roteador e pontos que precisam de cabo ou de outro ponto de acesso.
+
+### Organização da rede
+
+Revisão de roteador, equipamentos conectados e senhas de acesso.
+
+### Cabeamento
+
+Organização de cabos de rede em casas e pequenos escritórios.
+
+Sem certeza do serviço?
+## Descreva o sintoma. A gente indica o caminho.
+
+Você não precisa saber o nome técnico do defeito. Descreva o comportamento do equipamento e receba a orientação.Identificar meu problema
 
 ---
 
-## Sobre a CFSJ TECH
+Fonte: https://cfsjcode.github.io/CFSJ_TECH/diagnostico.html
+
+Diagnóstico guiado
+# Encontre o tipo provável de atendimento antes de chamar.
+
+Escolha a situação mais parecida com o seu problema e envie o pedido com as informações que aceleram a avaliação.
+
+Um sintoma pode ter mais de uma causa. As orientações abaixo indicam hipóteses e o que informar. O diagnóstico só é fechado depois dos testes no equipamento.
+
+01
+## Liga, mas não dá vídeo
+
+Pode envolver memória RAM, placa de vídeo, fonte, placa-mãe, processador, BIOS, cabo, monitor ou mau contato.
+- Informe se os fans giram.
+- Informe se há bipe ou LED de erro.
+- Informe se já testou outro monitor ou cabo.Solicitar análise
+
+02
+## Aquece, trava ou desliga
+
+Pode exigir limpeza técnica, troca de pasta térmica, revisão de fluxo de ar, cooler, fonte ou teste de estabilidade.
+- Informe quando ocorre.
+- Informe se acontece em jogos, edição ou uso leve.
+- Informe há quanto tempo não faz limpeza.Solicitar manutenção
+
+03
+## Está lento ou limitado
+
+Pode ser gargalo de SSD, RAM, armazenamento cheio, temperatura, hardware antigo ou configuração inadequada.
+- Informe a configuração do PC.
+- Informe o uso principal.
+- Informe o orçamento aproximado, se já tiver.Planejar upgrade
+
+04
+## Workstation HP Z230 ou similar
+
+Manutenção, upgrade e diagnóstico de plataformas profissionais com foco em estabilidade.
+- Informe o modelo exato.
+- Informe processador, RAM e armazenamento.
+- Informe o software ou a carga de trabalho usada.Solicitar atendimento
+
+05
+## Wi-Fi fraco ou arquivos sem backup
+
+Pode envolver posição do roteador, interferência, falta de cabo ou de outro ponto de acesso. No caso dos arquivos, cópia única em um só disco é um risco.
+- Informe em quais cômodos o sinal falha.
+- Informe o modelo do roteador, se souber.
+- Para backup, informe onde os arquivos ficam hoje.Solicitar avaliação
+
+Como pedir atendimento
+## Uma mensagem boa acelera o diagnóstico.
+
+Informe o modelo do equipamento, o sintoma, quando o problema aparece, se houve troca recente de peças e qual resultado você espera.
+Modelo de mensagem:
+“Olá, CFSJ TECH. Tenho um desktop com Ryzen 5, 16 GB de RAM e SSD. Ele liga, mas não dá vídeo. Já testei outro cabo HDMI. Gostaria de diagnóstico.”Montar minha mensagem
+
+---
+
+Fonte: https://cfsjcode.github.io/CFSJ_TECH/solucoes.html
+
+Workstations e desktops
+# Soluções para quem depende do equipamento funcionando.
+
+Se você precisa de um desktop ou workstation confiável para estudar, trabalhar ou produzir, esta página mostra as soluções certas para montar, reparar, atualizar e manter seu equipamento com segurança técnica.
+
+## Desktop pessoal
+
+Manutenção, limpeza técnica, troca de pasta térmica e recuperação de desempenho para uso cotidiano.
+- Uso doméstico
+- Estudos
+- Rotina diáriaSolicitar atendimento
+
+Mais procurado
+## Desktop de alto desempenho
+
+Montagem, upgrade e otimização térmica para jogos, edição, desenvolvimento e multitarefa.
+- Upgrade planejado
+- Melhor fluxo de ar
+- CompatibilidadeSolicitar atendimento
+
+## Workstation profissional
+
+Manutenção, upgrade e diagnóstico de plataformas como HP Z230, com foco em estabilidade e vida útil.
+- HP Z230
+- Produtividade
+- Uso profissionalSolicitar atendimento
+
+O que o cliente ganha
+## Decisão técnica com foco no custo-benefício.
+
+### Menos compra errada
+
+Compatibilidade e gargalo são verificados antes da recomendação.
+
+### Mais vida útil
+
+Limpeza, refrigeração e fonte adequada reduzem risco de falhas.
+
+### Mais clareza
+
+Você entende o motivo da recomendação antes de aprovar.
+
+### Dados protegidos
+
+Se houver arquivos importantes, a orientação de backup vem antes de qualquer intervenção no armazenamento.
+
+---
+
+Fonte: https://cfsjcode.github.io/CFSJ_TECH/qnap-nas.html
+
+NAS e backup
+
+# Configuração de NAS QNAP e rotinas de backup.
+
+Preparação do NAS QNAP com volumes, pastas compartilhadas, usuários, permissões, backup, sincronização, alertas e boas práticas de manutenção. Atendimento em Belo Horizonte e região.
+
+Um NAS é um equipamento de armazenamento ligado à rede que centraliza arquivos para várias pessoas e computadores. A CFSJ TECH instala e configura NAS QNAP e organiza rotinas de backup para residências e pequenas empresas.
+
+Serviços QNAP
+
+## Seu NAS preparado para armazenar, compartilhar e proteger dados.
+
+O atendimento é indicado para residências, profissionais autônomos, pequenos negócios e ambientes que precisam centralizar arquivos, organizar backups e controlar acesso aos dados com mais segurança.
+
+- Instalação física, inicialização e configuração básica do equipamento.
+
+- Configuração de volumes, pools de armazenamento e pastas compartilhadas.
+
+- Criação de usuários, grupos, permissões e regras de acesso.
+
+- Configuração de backup, sincronização e rotinas de proteção de dados.
+
+- Revisão de saúde dos discos, atualizações, alertas e boas práticas de manutenção.
+
+Solicitar configuração QNAP
+
+Curso Certificação Técnica QNAP concluído.
+Certificado de conclusão de curso emitido pela QNAP Brasil em 16/03/2025, com carga horária de 12 horas, em nome do responsável técnico Cláudio Francisco dos Santos Júnior. Clique na imagem para ver o documento em tamanho original.
+
+Quando solicitar
+
+## Situações em que o serviço QNAP é indicado.
+
+O atendimento pode ser solicitado quando o NAS ainda precisa ser ativado, quando o armazenamento precisa ser reorganizado ou quando a operação exige revisão técnica.
+
+### Primeira configuração
+
+Ativação do NAS, rede, usuário administrador, volumes, pastas e permissões iniciais.
+
+### Backup e sincronização
+
+Planejamento de rotinas para reduzir risco de perda de dados em desktops, workstations ou ambientes locais.
+
+### Compartilhamento seguro
+
+Organização de usuários, grupos e permissões para acesso aos arquivos em rede.
+
+### Manutenção e revisão
+
+Verificação de discos, alertas, atualizações e serviços ativos para melhorar a confiabilidade operacional.
+
+Fluxo de atendimento
+
+## Configuração com etapas claras e validação final.
+
+O objetivo é entregar um NAS funcional, organizado e compreensível para quem vai utilizar o armazenamento no dia a dia.
+
+1
+
+### Levantamento
+
+Identificação do modelo QNAP, quantidade de discos, capacidade, objetivo de uso e cenário de rede.
+
+2
+
+### Configuração
+
+Criação de volumes, pastas, usuários, permissões e rotinas compatíveis com o uso pretendido.
+
+3
+
+### Proteção de dados
+
+Orientação de backup, sincronização, alertas e boas práticas para reduzir risco operacional.
+
+4
+
+### Validação
+
+Teste de acesso, revisão de permissões, verificação de alertas e orientação básica para operação.
+
+Solicitação objetiva
+
+## Informe o modelo do NAS e o que você precisa configurar.
+
+Exemplo: “Tenho um QNAP com dois discos e preciso configurar backup, usuários e acesso aos arquivos pela rede local.”
+
+Solicitar atendimento QNAP
+
+---
+
+Fonte: https://cfsjcode.github.io/CFSJ_TECH/perguntas-frequentes.html
+
+Perguntas frequentes
+# Respostas diretas sobre o atendimento.
+
+O que a CFSJ TECH faz, onde atende, como funciona o diagnóstico e como pedir uma avaliação.
+
+## Sobre o atendimento
+
+### O que a CFSJ TECH faz?
+
+É uma assistência técnica de Belo Horizonte que faz manutenção, limpeza, upgrade e montagem de PCs e workstations, diagnóstico de hardware, configuração de NAS QNAP e de rotinas de backup e avaliação e organização de redes e Wi-Fi para residências e pequenas empresas.
+
+### Onde a CFSJ TECH atende?
+
+Em Belo Horizonte e região. O endereço é R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, CEP 30620-080.
+
+### Como peço uma avaliação?
+
+O canal principal é o WhatsApp (31) 99769-7561. Também dá para usar o formulário da página de contato, que abre o WhatsApp com a mensagem pronta, ou mandar um Direct para @cfsj.tech no Instagram.
+
+### O que devo informar no primeiro contato?
+
+O modelo do equipamento, o sintoma, quando ele aparece, se houve troca recente de peças e o que você espera do serviço. Fotos ou vídeos do erro ajudam.
+
+### Vocês trocam peças sem testar antes?
+
+Não. O atendimento começa pela avaliação do conjunto. A troca só é indicada quando os testes apontam a causa, e só é feita depois da sua aprovação.
+
+### Como funciona o diagnóstico?
+
+Em cinco etapas: o sintoma é o que você observa; a hipótese é uma causa possível; o teste verifica a hipótese; o diagnóstico é a conclusão baseada em evidência; a correção é o serviço feito depois da sua aprovação. Hipótese não é tratada como diagnóstico.
+
+### Quanto custa o serviço?
+
+O valor depende do equipamento e do que a avaliação encontrar. Por isso o orçamento é passado depois da análise do caso, antes de qualquer execução.
+
+## Computadores e workstations
+
+### Meu computador liga, mas não dá vídeo. O que pode ser?
+
+Pode envolver memória RAM, placa de vídeo, fonte, placa-mãe, processador, BIOS, cabo, monitor ou mau contato. Só os testes no equipamento separam a causa. Informe se os fans giram, se há bipe ou LED de erro e se já testou outro cabo ou monitor. Veja o diagnóstico guiado.
+
+### Meu PC esquenta, trava ou desliga sozinho. Precisa de limpeza?
+
+Às vezes. Poeira, pasta térmica ressecada, cooler com defeito, fluxo de ar ruim ou fonte instável podem causar esses sintomas. A avaliação verifica temperatura e componentes antes de indicar limpeza, troca de pasta térmica ou outra correção.
+
+### Vale a pena fazer upgrade em vez de comprar um PC novo?
+
+Depende do gargalo e do uso. Quando o limite está no armazenamento ou na memória, um SSD ou mais RAM pode resolver a lentidão. Quando o investimento não compensa, a recomendação é dita de forma objetiva. Veja componentes e upgrades.
+
+### Vocês atendem workstations como a HP Z230?
+
+Sim. Manutenção, upgrade e diagnóstico de workstations profissionais, incluindo a HP Z230 e similares.
+
+## NAS, backup e redes
+
+### Vocês configuram NAS QNAP?
+
+Sim. Instalação, volumes, pastas compartilhadas, usuários, permissões, backup, sincronização e revisão de alertas. O responsável técnico concluiu o curso Certificação Técnica QNAP, da QNAP Brasil, em 2025. Veja NAS e backup.
+
+### Por que ter backup se o computador está funcionando?
+
+Porque um disco pode falhar sem aviso, e arquivos também se perdem por exclusão acidental ou vírus. Manter cópias em mais de um lugar reduz o risco de perda.
+
+### O Wi-Fi não chega em todos os cômodos. Vocês resolvem?
+
+A avaliação verifica onde o sinal chega, a posição do roteador e os pontos que precisam de cabo ou de outro ponto de acesso, e então indica a solução. Informe em quais cômodos o sinal falha.
+
+Não achou sua dúvida?
+## Pergunte direto.
+
+Mande sua pergunta pelo WhatsApp ou pelo Direct do @cfsj.tech.
+Perguntar no WhatsApp
+
+---
 
 Fonte: https://cfsjcode.github.io/CFSJ_TECH/sobre.html
 
-> Conheça o posicionamento da CFSJ TECH em montagem, upgrade, manutenção e diagnóstico de desktops e workstations.
+Sobre a CFSJ TECH
+# Suporte técnico com diagnóstico antes da troca.
 
-### Um atendimento especializado, direto e orientado a solução
+A CFSJ TECH é uma assistência técnica de Belo Horizonte que atende residências e pequenas empresas em três frentes: PCs e workstations, NAS e backup e redes e Wi-Fi.
 
-A CFSJ TECH não tenta atender tudo. O foco é claro: desktops e workstations.
+CFSJ TECHSuporte técnico e soluções em TI em Belo Horizonte.
+Como trabalhamos
+## Antes de aprovar o serviço, você recebe uma explicação clara do problema, das alternativas e dos riscos.
 
-### Posicionamento
+O processo começa pelo entendimento do sintoma e segue para testes, orçamento coerente e execução somente depois da sua autorização.
+Você pode solicitar montagem, upgrade, limpeza técnica, troca de pasta térmica, substituição de hardware, desoxidação de contatos, diagnóstico avançado, configuração de NAS QNAP e backup e avaliação de rede e Wi-Fi.
+PCsWorkstationsNAS e backupRedes e Wi-FiDiagnóstico
 
-Antes de aprovar o serviço, você recebe uma explicação clara do problema, das alternativas e dos riscos.
+Quem atende
+## Cláudio Francisco dos Santos Júnior
 
-O processo começa pelo entendimento do sintoma e segue para análise técnica, orçamento coerente e execução somente após sua autorização.
+Responsável técnico da CFSJ TECH. Concluiu o curso Certificação Técnica QNAP, da QNAP Brasil, em 16/03/2025, com carga horária de 12 horas. O certificado está publicado na página de NAS e backup.
 
-Você pode solicitar montagem de desktop, upgrade, limpeza técnica, troca de pasta térmica, substituição de hardware, desoxidação de contatos e diagnóstico avançado para desktops e workstations.
+Como verificar
+## Dados da empresa em um só lugar.
 
-Áreas de atuação:
+### Endereço
 
-- Montagem.
-- Upgrades.
-- Manutenção.
-- Diagnóstico.
-- HP Z230.
+R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, CEP 30620-080.
 
-### Princípios do atendimento
+### Canais oficiais
 
-- **Clareza:** o atendimento começa pelo sintoma e avança para a recomendação técnica.
-- **Especialização:** foco em desktops e workstations, não em uma assistência genérica de informática.
-- **Critério:** peças e serviços são recomendados com base em compatibilidade, risco e custo-benefício.
+WhatsApp (31) 99769-7561 e Instagram @cfsj.tech.
 
----
+### Método publicado
 
-## Institucional
+Sintoma, hipótese, teste, diagnóstico e correção. Veja a metodologia e os compromissos.
 
-Fonte: https://cfsjcode.github.io/CFSJ_TECH/institucional.html
+### Clareza
 
-> Missão, visão, valores e compromissos da CFSJ TECH para assistência técnica especializada em desktops e workstations.
+O atendimento começa pelo sintoma e avança para a recomendação técnica.
 
-### Uma assistência técnica criada para gerar confiança antes do primeiro contato
+### Rigor
 
-O usuário precisa perceber especialização, clareza e segurança desde a primeira tela.
+Hipótese não é tratada como diagnóstico. A conclusão vem dos testes.
 
-### Missão
+### Critério
 
-Resolver problemas de desktops e workstations com diagnóstico claro, execução responsável e recomendação proporcional à necessidade real do cliente.
-
-### Visão
-
-Ser referência em montagem, upgrade, manutenção e diagnóstico avançado de hardware para desktops e workstations.
-
-### Valores
-
-Transparência, precisão diagnóstica, segurança, ética, organização de bancada e respeito ao orçamento do cliente.
-
-### O que o cliente pode esperar
-
-- **Sem troca aleatória:** o diagnóstico orienta a decisão antes da substituição de peças.
-- **Comunicação objetiva:** o cliente entende sintomas, riscos e possibilidades de solução.
-- **Escopo claro:** atuação focada em desktops e workstations.
-- **Cuidado com hardware:** limpeza, manuseio, desoxidação e montagem com critério técnico.
+Peças e serviços são recomendados com base em compatibilidade, risco e custo-benefício.
 
 ---
-
-## Metodologia
 
 Fonte: https://cfsjcode.github.io/CFSJ_TECH/metodologia.html
 
-> Processo de triagem, diagnóstico, direcionamento, execução e validação para desktops e workstations.
-
-### Um processo simples para transformar sintomas em decisão técnica
+Metodologia
+# Um processo simples para transformar sintomas em decisão técnica.
 
 Cada fase reduz incerteza e ajuda o cliente a entender o caminho recomendado.
 
-1. **Triagem:** coleta do sintoma, configuração do equipamento, histórico de manutenção e objetivo do cliente.
-2. **Diagnóstico:** inspeção física, testes de inicialização, temperatura, memória, armazenamento, fonte, contatos e comportamento elétrico.
-3. **Direcionamento:** explicação do provável problema, alternativas, riscos e custo-benefício de cada caminho.
-4. **Execução:** montagem, upgrade, limpeza, troca de pasta térmica, substituição ou desoxidação conforme aprovado.
-5. **Validação:** teste final e orientação preventiva para reduzir recorrência do problema.
+01
 
-### Comece pela triagem
+## Triagem
 
-Informe o sintoma principal do equipamento.
+Coleta do sintoma, configuração do equipamento, histórico de manutenção e objetivo do cliente.
+02
 
-A primeira mensagem deve dizer o que acontece, quando acontece e se houve alguma alteração recente de hardware.
+## Diagnóstico
 
-[Enviar solicitação](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
+Inspeção física, testes de inicialização, temperatura, memória, armazenamento, fonte, contatos e comportamento elétrico.
+03
+
+## Direcionamento
+
+Explicação do provável problema, alternativas, riscos e custo-benefício de cada caminho.
+04
+
+## Execução
+
+Montagem, upgrade, limpeza, troca de pasta térmica, substituição ou desoxidação conforme aprovado.
+05
+
+## Validação
+
+Teste final e orientação preventiva para reduzir recorrência do problema.
+
+Comece pela triagem
+## Informe o sintoma principal do equipamento.
+
+A primeira mensagem deve dizer o que acontece, quando acontece e se houve alguma alteração recente de hardware.Enviar solicitação
 
 ---
 
-## Contato
+Fonte: https://cfsjcode.github.io/CFSJ_TECH/institucional.html
+
+Institucional
+# Uma assistência técnica que começa pelo diagnóstico.
+
+Missão, visão, valores e compromissos da CFSJ TECH com quem confia o computador, os dados e a rede ao atendimento.
+
+## Missão
+
+Resolver problemas de computadores, armazenamento e redes com diagnóstico claro, execução responsável e recomendação proporcional à necessidade real do cliente.
+
+## Visão
+
+Ser referência em Belo Horizonte em suporte técnico com diagnóstico antes da troca de peças.
+
+## Valores
+
+Transparência, precisão diagnóstica, segurança, ética, organização de bancada e respeito ao orçamento do cliente.
+
+Compromissos
+## O que o cliente pode esperar.
+
+### Sem troca aleatória
+
+O diagnóstico orienta a decisão antes da substituição de peças.
+
+### Comunicação objetiva
+
+O cliente entende sintomas, riscos e possibilidades de solução.
+
+### Escopo claro
+
+PCs e workstations, NAS e backup e redes e Wi-Fi. O que estiver fora disso é dito no primeiro contato.
+
+### Cuidado com hardware
+
+Limpeza, manuseio, desoxidação e montagem com critério técnico.
+
+---
+
+Fonte: https://cfsjcode.github.io/CFSJ_TECH/produtos.html
+
+Componentes
+# Orientação para comprar a peça certa.
+
+Antes de investir em hardware, é necessário verificar compatibilidade, gargalo real e custo-benefício.
+
+## SSD e armazenamento
+
+Escolha de SSD SATA, NVMe, HD e estratégia de organização de dados.Foco: desempenho e confiabilidade
+
+## Memória RAM
+
+Capacidade, frequência, canais, compatibilidade e uso real.Foco: multitarefa e estabilidade
+
+## Fonte
+
+Dimensionamento, qualidade, conectores, segurança e margem para upgrade.Foco: proteção do sistema
+
+## Refrigeração
+
+Coolers, fans, fluxo de ar, pasta térmica e controle de temperatura.Foco: vida útil
+
+## GPU
+
+Compatibilidade física, consumo, fonte, ventilação e objetivo de uso.Foco: desempenho equilibrado
+
+## Workstations
+
+Upgrades para plataformas profissionais, incluindo HP Z230 e similares.Foco: produtividade e longevidade
+
+Antes de comprar
+## Envie a configuração e o objetivo.
+
+Assim é possível indicar se o upgrade faz sentido ou se existe um gargalo mais importante.Pedir orientação
+
+---
 
 Fonte: https://cfsjcode.github.io/CFSJ_TECH/contato.html
 
-> Solicite atendimento técnico para desktop ou workstation com uma mensagem objetiva pelo WhatsApp.
+Contato
+# Peça uma avaliação técnica.
 
-### Solicite atendimento para seu desktop ou workstation
+Informe o equipamento, o sintoma ou o objetivo. O WhatsApp é o canal principal de atendimento.
 
-Informe o equipamento, o sintoma e o objetivo do serviço para iniciar o atendimento com mais precisão.
+## WhatsApp
 
-### Informações solicitadas no formulário
+Canal principal. Abre uma conversa com a mensagem inicial pronta.(31) 99769-7561
 
-- **Nome:** nome de quem solicita o atendimento.
-- **Tipo de atendimento:** escolha do serviço desejado.
-- **Equipamento:** identificação do desktop ou workstation.
-- **Sintoma ou objetivo:** descrição do comportamento do equipamento ou do resultado desejado.
-- **Urgência:** indicação da prioridade do atendimento.
+## Instagram
 
-Tipos de atendimento disponíveis:
+Também é possível mandar uma mensagem pelo Direct do perfil.Enviar Direct para @cfsj.tech
 
-- Montagem de desktop.
-- Upgrade de desktop.
-- Manutenção preventiva.
-- Manutenção corretiva.
-- Diagnóstico avançado de hardware.
-- Workstation HP Z230 ou similar.
-- Orientação antes de comprar peças.
+## Endereço
 
-Exemplos de identificação do equipamento:
+R. João Alexandre Píres, 730
+Milionários, Belo Horizonte, MG
+CEP 30620-080Abrir no mapa
 
-- Desktop Ryzen 5.
-- HP Z230.
-- PC gamer.
-- Workstation.
+## Informações que aceleram o atendimento
 
-Exemplos de sintoma ou objetivo:
-
-- Liga, mas não dá vídeo.
-- Reinicia sob carga.
-- Quero trocar SSD ou memória RAM.
-- Preciso montar um desktop.
-
-Opções de urgência:
-
-- Sem urgência definida.
-- Preciso resolver o quanto antes.
-- Uso para trabalho ou estudo.
-- Quero apenas orçamento ou orientação.
-
-Ao enviar, uma conversa será aberta no WhatsApp com as informações preenchidas para agilizar seu atendimento.
-
-[Abrir formulário de contato](https://cfsjcode.github.io/CFSJ_TECH/contato.html)
-
-### Informações que aceleram o atendimento
-
-- Modelo do desktop ou workstation.
-- Processador, memória RAM, SSD/HD, placa de vídeo e fonte, se souber.
+- Modelo do equipamento.
+- Processador, memória RAM, SSD ou HD, placa de vídeo e fonte, se souber.
 - Sintoma principal e quando ocorre.
 - Peças trocadas recentemente ou manutenção anterior.
 - Fotos ou vídeos do erro, se possível.
-
-O atendimento CFSJ TECH abrange montagem, upgrade, manutenção e diagnóstico avançado de desktops e workstations.
-
-### Prepare o básico para evitar retrabalho
-
-- **Descreva o sintoma:** evite apenas “não funciona”. Informe o comportamento exato do equipamento.
-- **Informe alterações recentes:** troca de peça, queda de energia, limpeza anterior ou atualização podem mudar o diagnóstico.
-- **Proteja seus dados:** avise se há arquivos críticos antes de qualquer intervenção em armazenamento.
+Proteja seus dadosAvise se há arquivos importantes no equipamento antes de qualquer intervenção em armazenamento.
 
 ---
 
-## Informações editoriais
+Fonte: https://cfsjcode.github.io/CFSJ_TECH/privacidade.html
 
-- © 2026 CFSJ TECH. Todos os direitos reservados.
-- Projeto mantido por Cláudio Francisco / CFSJ TECH.
+Privacidade
+# Política de privacidade
+
+Como a CFSJ TECH trata dados pessoais neste site e no atendimento, de acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018). Última atualização: 25/11/2026.
+
+## 1. Quem é o controlador
+
+CFSJ TECH, R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, CEP 30620-080. Razão social: [preencher]. CNPJ: [preencher].
+
+Encarregado pelo tratamento de dados (LGPD, art. 41): [preencher nome]. Contato: WhatsApp (31) 99769-7561.
+
+## 2. O que este site coleta
+
+Este site não usa cookies, não tem ferramentas de análise de tráfego, pixels de anúncio nem cadastro, e não guarda os dados digitados no formulário de contato.
+
+O formulário de contato apenas monta uma mensagem e abre o WhatsApp no seu aparelho. Os dados só chegam à CFSJ TECH se você decidir enviar a mensagem.
+
+Como qualquer site, a hospedagem registra dados técnicos de acesso (como endereço IP, data e hora e navegador) para segurança e funcionamento. Esse registro é feito pelo provedor de hospedagem, conforme a política dele.
+
+## 3. Dados tratados no atendimento
+
+Quando você entra em contato pelo WhatsApp ou pelo Instagram, a CFSJ TECH recebe os dados que você enviar: nome, telefone ou perfil, descrição do equipamento e do problema, fotos e vídeos. Se o atendimento for presencial ou o equipamento for entregue, também podem ser tratados endereço e dados necessários ao orçamento e ao serviço.
+
+## 4. Para que os dados são usados
+
+- Responder ao seu contato e fazer o orçamento (procedimentos preliminares de contrato, art. 7º, V).
+
+- Executar o serviço contratado (execução de contrato, art. 7º, V).
+
+- Cumprir obrigações legais e fiscais (art. 7º, II).
+
+Os dados não são vendidos nem usados para publicidade de terceiros.
+
+## 5. Arquivos do seu equipamento
+
+Durante a manutenção, os arquivos do equipamento podem ficar acessíveis. A CFSJ TECH não copia, abre ou compartilha seus arquivos, exceto quando você pedir, por exemplo, para fazer backup. Fotos de serviço usadas em divulgação não mostram rostos, etiquetas, números de série ou dados de clientes.
+
+## 6. Compartilhamento
+
+As conversas passam pelos serviços que você escolheu usar (WhatsApp e Instagram, da Meta), que têm políticas próprias. Fora isso, os dados só são compartilhados quando a lei exigir.
+
+## 7. Por quanto tempo os dados ficam guardados
+
+Pelo tempo necessário ao atendimento e ao cumprimento de obrigações legais. Prazo de guarda dos registros de atendimento: [preencher]. Depois disso, os dados são excluídos.
+
+## 8. Seus direitos
+
+Você pode pedir confirmação do tratamento, acesso, correção, anonimização, portabilidade, exclusão, informação sobre compartilhamento e revogação de consentimento (LGPD, art. 18). Faça o pedido pelo WhatsApp (31) 99769-7561. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).
+
+## 9. Cookies
+
+Este site não grava cookies. Se isso mudar, por exemplo com uma ferramenta de análise de tráfego, esta política será atualizada e o seu consentimento será pedido antes de qualquer coleta não essencial.
+
+## 10. Alterações
+
+Esta política pode ser atualizada. A data no topo indica a versão em vigor.
+
+---
+
+Fonte: https://cfsjcode.github.io/CFSJ_TECH/termos-de-uso.html
+
+Termos
+# Termos de uso do site
+
+Condições para usar o site da CFSJ TECH. Última atualização: 25/11/2026.
+
+## 1. Sobre o site
+
+Este site apresenta os serviços da CFSJ TECH, de Belo Horizonte, e os canais para pedir atendimento. Razão social: [preencher]. CNPJ: [preencher].
+
+## 2. Conteúdo informativo
+
+As orientações do site, inclusive o diagnóstico guiado e as perguntas frequentes, são informativas. Um sintoma pode ter várias causas, e o diagnóstico só é fechado depois da avaliação do equipamento. O site não substitui essa avaliação.
+
+## 3. Orçamentos e serviços
+
+O site não publica preços nem prazos. Valores, prazos e condições são informados no orçamento de cada atendimento, e o serviço só é executado depois da sua aprovação.
+
+## 4. Propriedade intelectual
+
+Textos, marca, logotipo e imagens deste site pertencem à CFSJ TECH ou são usados com autorização. Não podem ser copiados para fins comerciais sem permissão. QNAP é marca de seu respectivo titular e é citada só para descrever o serviço e o curso concluído.
+
+## 5. Links externos
+
+O site tem links para WhatsApp, Instagram e mapas. Esses serviços têm termos e políticas próprios.
+
+## 6. Privacidade
+
+O tratamento de dados pessoais segue a política de privacidade.
+
+## 7. Contato e foro
+
+Dúvidas sobre estes termos: WhatsApp (31) 99769-7561. Fica eleito o foro da comarca de Belo Horizonte, MG, ressalvados os direitos do consumidor.
