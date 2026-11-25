@@ -78,6 +78,10 @@
     window.addEventListener('scroll', onScroll, { passive: true });
   }
 
+  Array.prototype.forEach.call(document.querySelectorAll('[data-print]'), function (btn) {
+    btn.addEventListener('click', function () { window.print(); });
+  });
+
   /* 2. Menu ---------------------------------------------------------------- */
   var menuButton = document.querySelector('[data-menu-button]');
   var nav = document.querySelector('[data-nav]');
