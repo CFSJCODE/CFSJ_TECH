@@ -2243,10 +2243,46 @@ Visão computacional
 
 Visão computacional e aprendizado profundo para detectar, segmentar e classificar anomalias em coberturas industriais, no âmbito da Iniciação Tecnológica da PUC Minas.
 
+Robótica e IoT
+### Prowl
+
+UGV acadêmico da classe AMR com navegação baseada em LiDAR e telemetria ambiental via MQTT. Ver detalhes.
+
 Hackathon
 ### STARASO
 
 Projeto desenvolvido na participação no NASA International Space Apps Challenge 2026, em Belo Horizonte (14 e 15 de novembro, 20 horas), hackathon internacional promovido pela NASA com organização local do Colégio Santa Maria Minas e da PUC Minas, envolvendo pesquisa científica, desenvolvimento de software e colaboração interdisciplinar.
+
+Projeto acadêmico · PUC Minas
+## Prowl: Veículo Terrestre Não Tripulado (UGV) da classe AMR
+
+Protótipo de UGV acadêmico, desenvolvido na disciplina Internet das Coisas I do curso de Engenharia de Computação da PUC Minas, que integra robótica móvel, navegação baseada em LiDAR e monitoramento ambiental com telemetria IoT.
+
+Vista em perspectiva: LiDAR LD14P na torre impressa em 3D.
+Vista lateral.
+Vista superior, sem o LiDAR.
+
+### Arquitetura de hardware
+
+- Plataforma de locomoção: chassi esteirado Rocket Tank, da Robocore Tecnologia (aproximadamente 175 × 152 mm e 405 g, segundo o desenho técnico do fabricante).
+
+- Controle: placa Robocore Vespa, baseada no microcontrolador ESP32.
+
+- Percepção: LiDAR rotativo LD14P, montado em torre projetada pelo autor e impressa em 3D (modelo em OpenSCAD), e sensor ambiental Bosch BME688 (temperatura, umidade, pressão e gases).
+
+- Energia: porta-baterias para células de íon de lítio no formato 18650.
+
+### Arquitetura de software
+
+- Firmware embarcado: sketches Arduino para ESP32 que controlam motores, leitura do BME688, leitura do LiDAR e a integração BME688 + LD14P, com uma versão do firmware do LiDAR estruturada em tarefas FreeRTOS.
+
+- Núcleo de navegação em C: parser do protocolo do LD14P, filtro de varredura, grade de ocupação, visualização em CSV e planejamento de trajetória pelo algoritmo A*, com camada de abstração de hardware para ESP32 e Linux e testes unitários de cada módulo.
+
+- Telemetria e dados: publicação das leituras do BME688 via MQTT e persistência em MySQL, com tabelas separadas para visualização, treinamento e inferência de modelos de IA.
+
+- Pipelines em Python: coleta, preparação de dados para Inteligência Artificial e exportação no formato do Bosch BME AI-Studio.
+
+O projeto segue em desenvolvimento; a descrição reflete o que está implementado no repositório. Código-fonte: github.com/CFSJCODE/Prowl.
 
 Competências
 ## Competências técnicas
