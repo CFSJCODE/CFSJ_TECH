@@ -26,7 +26,7 @@ REQUIRED = [
     "apple-touch-icon.png", "og-image.png", "robots.txt", "sitemap.xml",
     "security.txt", ".well-known/security.txt", "humans.txt",
 ]
-NOINDEX_OK = {"404.html", "500.html", "em-construcao.html", "links.html", "portfolio.html", "servicos.html", "institucional.html", "metodologia.html", "produtos.html"}
+NOINDEX_OK = {"404.html", "500.html", "em-construcao.html", "links.html", "portfolio.html", "servicos.html", "institucional.html", "metodologia.html", "produtos.html", "privacidade.html", "termos-de-uso.html"}
 # Afirmações que o acervo não comprova (regra: nada sem documento).
 FORBIDDEN = [
     r"exclusivamente desktops",
