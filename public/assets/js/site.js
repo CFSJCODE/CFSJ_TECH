@@ -19,7 +19,8 @@
 
   const revealTargets = document.querySelectorAll('.service-card, .value-card, .compact-card, .solution-card, .product-card, .portfolio-card, .timeline article, .image-card, .feature-panel, .diagnostic-card, .conversion-panel, .message-example');
   revealTargets.forEach((node) => node.setAttribute('data-reveal', ''));
-  if ('IntersectionObserver' in window) {
+  const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if ('IntersectionObserver' in window && !reduceMotion) {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {

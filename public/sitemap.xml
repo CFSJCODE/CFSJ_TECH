@@ -2,32 +2,57 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://cfsjcode.github.io/CFSJ_TECH/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://cfsjcode.github.io/CFSJ_TECH/servicos.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://cfsjcode.github.io/CFSJ_TECH/diagnostico.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://cfsjcode.github.io/CFSJ_TECH/solucoes.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cfsjcode.github.io/CFSJ_TECH/qnap-nas.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cfsjcode.github.io/CFSJ_TECH/institucional.html</loc>
-  </url>
-  <url>
-    <loc>https://cfsjcode.github.io/CFSJ_TECH/metodologia.html</loc>
-  </url>
-  <url>
-    <loc>https://cfsjcode.github.io/CFSJ_TECH/produtos.html</loc>
+    <loc>https://cfsjcode.github.io/CFSJ_TECH/perguntas-frequentes.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://cfsjcode.github.io/CFSJ_TECH/sobre.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cfsjcode.github.io/CFSJ_TECH/contato.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cfsjcode.github.io/CFSJ_TECH/metodologia.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cfsjcode.github.io/CFSJ_TECH/institucional.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cfsjcode.github.io/CFSJ_TECH/produtos.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
   </url>
 </urlset>

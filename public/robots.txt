@@ -1,4 +1,9 @@
+# CFSJ TECH — https://cfsjcode.github.io/CFSJ_TECH/
 User-agent: *
 Allow: /
+Disallow: /CFSJ_TECH/em-construcao.html
+
+# Buscadores e assistentes de IA podem ler o conteúdo público.
+# Resumo para modelos de linguagem: https://cfsjcode.github.io/CFSJ_TECH/llms.txt
 
 Sitemap: https://cfsjcode.github.io/CFSJ_TECH/sitemap.xml
