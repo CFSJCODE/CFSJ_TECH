@@ -1,40 +1,26 @@
-# CFSJ TECH — Site institucional orientado a conversão
+# CFSJ TECH — site institucional
 
-Site estático da CFSJ TECH publicado via GitHub Pages, com foco em conversão de visitantes em solicitações de atendimento técnico.
+Site estático da CFSJ TECH, assistência técnica em Belo Horizonte: PCs e workstations, NAS e backup e redes e Wi-Fi, com diagnóstico antes da troca de peças.
 
-## Posicionamento
+Endereço definido: https://cfsjtech.vercel.app (Vercel, gratuito). Até a Vercel entrar no ar, a versão antiga segue em https://cfsjcode.github.io/CFSJ_TECH/. Passos em [docs/DEPLOY_VERCEL.md](docs/DEPLOY_VERCEL.md).
 
-A CFSJ TECH atua de forma especializada em:
+## Como trabalhar
 
-- montagem de desktops;
-- upgrades de desktops;
-- manutenção preventiva e corretiva;
-- limpeza técnica;
-- troca de pasta térmica;
-- substituição de hardware;
-- reparos simples em hardware;
-- desoxidação de contatos de memória RAM, SSD e outros conectores;
-- diagnóstico avançado de hardware com ferramentas adequadas, como multímetro e osciloscópio;
-- atendimento a workstations, incluindo plataformas como HP Z230.
-
-## Estrutura
-
-```text
-public/
-├── index.html
-├── servicos.html
-├── diagnostico.html
-├── solucoes.html
-├── portfolio.html
-├── sobre.html
-├── contato.html
-└── assets/
+```bash
+python scripts/build_site.py     # gera head, menu, rodapé, trilha, JSON-LD, sitemap, robots, security.txt e llms-full.txt
+python scripts/validate_site.py  # valida páginas, links, JSON-LD e frases sem respaldo
+python -m http.server -d public  # pré-visualização local em http://localhost:8000
 ```
 
-## Deploy
+- O conteúdo de cada página fica dentro de `<main>` no HTML. O resto é gerado: não edite cabeçalho, rodapé ou `<head>` à mão; altere `scripts/build_site.py`.
+- O endereço público fica em `site.config.json`.
+- `scripts/minify_assets.py` só roda no deploy.
 
-O deploy é realizado por GitHub Actions usando `.github/workflows/pages.yml`.
+## Regras de conteúdo
 
-## Objetivo de UX
+Nada de preços, descontos, prazos, garantias, depoimentos, avaliações, certificações ou resultados sem documento. O validador bloqueia algumas dessas frases. Fotos de serviço não podem mostrar rostos, etiquetas, números de série ou dados de clientes.
 
-A interface foi organizada para o visitante identificar rapidamente o problema, entender o tipo de serviço e iniciar contato via WhatsApp com uma mensagem estruturada.
+## Documentação
+
+- [Plano e pendências](docs/PLANO_E_PENDENCIAS.md): o que foi feito, o que depende do responsável e o que não se aplica.
+- [Arquitetura](docs/ARQUITETURA.md) · [Páginas e rotas](docs/PAGINAS_E_ROTAS.md) · [Deploy na Vercel](docs/DEPLOY_VERCEL.md) · [Observabilidade](docs/OBSERVABILIDADE.md) · [Segurança](SECURITY.md)

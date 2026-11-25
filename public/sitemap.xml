@@ -1,33 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://cfsjcode.github.io/CFSJ_TECH/</loc>
+    <loc>https://cfsjtech.vercel.app/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://cfsjcode.github.io/CFSJ_TECH/servicos.html</loc>
+    <loc>https://cfsjtech.vercel.app/servicos</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cfsjcode.github.io/CFSJ_TECH/diagnostico.html</loc>
+    <loc>https://cfsjtech.vercel.app/diagnostico</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cfsjcode.github.io/CFSJ_TECH/solucoes.html</loc>
+    <loc>https://cfsjtech.vercel.app/solucoes</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://cfsjcode.github.io/CFSJ_TECH/qnap-nas.html</loc>
+    <loc>https://cfsjtech.vercel.app/qnap-nas</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cfsjcode.github.io/CFSJ_TECH/institucional.html</loc>
+    <loc>https://cfsjtech.vercel.app/perguntas-frequentes</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cfsjcode.github.io/CFSJ_TECH/metodologia.html</loc>
+    <loc>https://cfsjtech.vercel.app/sobre</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://cfsjcode.github.io/CFSJ_TECH/produtos.html</loc>
+    <loc>https://cfsjtech.vercel.app/contato</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cfsjcode.github.io/CFSJ_TECH/sobre.html</loc>
+    <loc>https://cfsjtech.vercel.app/metodologia</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://cfsjcode.github.io/CFSJ_TECH/contato.html</loc>
+    <loc>https://cfsjtech.vercel.app/institucional</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/produtos</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/privacidade</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cfsjtech.vercel.app/termos-de-uso</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
   </url>
 </urlset>

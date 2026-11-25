@@ -1,4 +1,8 @@
+# CFSJ TECH — https://cfsjtech.vercel.app/
 User-agent: *
 Allow: /
 
-Sitemap: https://cfsjcode.github.io/CFSJ_TECH/sitemap.xml
+# Buscadores e assistentes de IA podem ler o conteúdo público.
+# Resumo para modelos de linguagem: https://cfsjtech.vercel.app/llms.txt
+
+Sitemap: https://cfsjtech.vercel.app/sitemap.xml

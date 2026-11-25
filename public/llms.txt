@@ -1,25 +1,32 @@
 # CFSJ TECH
 
-> Site institucional em português do Brasil sobre montagem, upgrade, manutenção e diagnóstico de desktops, workstations e NAS QNAP.
+> Assistência técnica em Belo Horizonte (MG) com diagnóstico antes da troca de peças. Atende residências e pequenas empresas em três frentes: PCs e workstations (manutenção, limpeza, upgrade, montagem e diagnóstico de hardware), NAS e backup (instalação e configuração de NAS QNAP e rotinas de backup) e redes e Wi-Fi (avaliação de cobertura e organização da rede e do cabeamento).
 
-A CFSJ TECH apresenta serviços técnicos, orientações para identificar sintomas e canais para solicitar atendimento. O conteúdo descreve possibilidades de análise e manutenção; um diagnóstico definitivo depende da avaliação do equipamento. As páginas temporárias ou marcadas como `noindex` não fazem parte deste índice.
+Fatos verificáveis:
+- Endereço: R. João Alexandre Píres, 730, Milionários, Belo Horizonte, MG, CEP 30620-080.
+- Contato principal: WhatsApp (31) 99769-7561. Instagram: @cfsj.tech.
+- Responsável técnico: Cláudio Francisco dos Santos Júnior, que concluiu o curso Certificação Técnica QNAP (QNAP Brasil, 16/03/2025, 12 horas). É um certificado de conclusão de curso, não uma parceria ou certificação da empresa.
+- Método: sintoma, hipótese, teste, diagnóstico e correção. Peças só são trocadas depois dos testes e da aprovação do cliente.
+- O site não publica preços, prazos, garantias nem avaliações de clientes. Um diagnóstico definitivo depende da avaliação do equipamento.
 
 ## Páginas principais
 
-- [Página inicial](https://cfsjcode.github.io/CFSJ_TECH/): Visão geral dos serviços e caminhos para diagnóstico e atendimento.
-- [Serviços](https://cfsjcode.github.io/CFSJ_TECH/servicos.html): Montagem, upgrades, manutenção preventiva e corretiva e diagnóstico de hardware.
-- [Diagnóstico guiado](https://cfsjcode.github.io/CFSJ_TECH/diagnostico.html): Orientações por sintoma para desktops e workstations.
-- [Workstations e desktops](https://cfsjcode.github.io/CFSJ_TECH/solucoes.html): Soluções para computadores pessoais, equipamentos de alto desempenho e workstations.
-- [NAS QNAP](https://cfsjcode.github.io/CFSJ_TECH/qnap-nas.html): Instalação, configuração, gerenciamento, manutenção e armazenamento em rede.
-- [Contato](https://cfsjcode.github.io/CFSJ_TECH/contato.html): Formulário para estruturar uma solicitação de atendimento via WhatsApp.
+- [Página inicial](https://cfsjtech.vercel.app/): visão geral dos serviços e caminhos para pedir avaliação.
+- [Serviços](https://cfsjtech.vercel.app/servicos): montagem, upgrade, manutenção, diagnóstico, NAS e backup e redes e Wi-Fi.
+- [Diagnóstico guiado](https://cfsjtech.vercel.app/diagnostico): hipóteses por sintoma (sem vídeo, aquecimento, lentidão, workstation, Wi-Fi e backup).
+- [Workstations e desktops](https://cfsjtech.vercel.app/solucoes): desktop pessoal, alto desempenho e workstations como HP Z230.
+- [NAS e backup](https://cfsjtech.vercel.app/qnap-nas): configuração de NAS QNAP e o certificado do curso.
+- [Perguntas frequentes](https://cfsjtech.vercel.app/perguntas-frequentes): respostas diretas sobre o atendimento.
+- [Contato](https://cfsjtech.vercel.app/contato): WhatsApp, Direct do Instagram, endereço e formulário.
 
-## Informações institucionais
+## Institucional
 
-- [Institucional](https://cfsjcode.github.io/CFSJ_TECH/institucional.html): Missão, visão, valores e compromissos de atendimento.
-- [Metodologia](https://cfsjcode.github.io/CFSJ_TECH/metodologia.html): Etapas de triagem, diagnóstico, direcionamento, execução e validação.
-- [Componentes e upgrades](https://cfsjcode.github.io/CFSJ_TECH/produtos.html): Orientação sobre SSD, memória RAM, fonte, refrigeração, GPU e outros componentes.
-- [Sobre](https://cfsjcode.github.io/CFSJ_TECH/sobre.html): Posicionamento e escopo técnico da CFSJ TECH.
+- [Sobre](https://cfsjtech.vercel.app/sobre): quem atende e como verificar a empresa.
+- [Metodologia](https://cfsjtech.vercel.app/metodologia): triagem, diagnóstico, direcionamento, execução e validação.
+- [Institucional](https://cfsjtech.vercel.app/institucional): missão, visão, valores e compromissos.
+- [Componentes e upgrades](https://cfsjtech.vercel.app/produtos): orientação antes de comprar peças.
+- [Privacidade](https://cfsjtech.vercel.app/privacidade) e [Termos de uso](https://cfsjtech.vercel.app/termos-de-uso).
 
-## Conteúdo consolidado
+## Optional
 
-- [Conteúdo completo em Markdown](https://cfsjcode.github.io/CFSJ_TECH/llms-full.txt): Versão textual consolidada das páginas públicas e indexáveis do site.
+- [Conteúdo completo em texto](https://cfsjtech.vercel.app/llms-full.txt): versão consolidada das páginas públicas.

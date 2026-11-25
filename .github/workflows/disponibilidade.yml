@@ -1,0 +1,27 @@
+name: Monitor de disponibilidade
+
+# Verifica a cada 6 horas se as páginas principais respondem.
+# Se falhar, o GitHub envia e-mail ao dono do repositório.
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar páginas
+        run: |
+          base=$(python3 -c "import json;print(json.load(open('site.config.json'))['site_url'].rstrip('/'))")
+          falhas=0
+          for caminho in "" servicos.html contato.html sitemap.xml robots.txt; do
+            codigo=$(curl -s -o /dev/null -w "%{http_code}" -L --max-time 20 "$base/$caminho")
+            echo "$codigo $base/$caminho"
+            if [ "$codigo" != "200" ]; then falhas=$((falhas+1)); fi
+          done
+          test "$falhas" -eq 0

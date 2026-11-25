@@ -1,0 +1,5 @@
+{
+  "_comment": "Endereço público do site. Decisão do Cláudio (25/11/2026): Vercel gratuita, sem domínio próprio. Depois de alterar, rode python scripts/build_site.py.",
+  "site_url": "https://cfsjtech.vercel.app/",
+  "clean_urls": true
+}
