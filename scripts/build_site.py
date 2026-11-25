@@ -309,6 +309,7 @@ def founder() -> dict:
         "@id": FOUNDER_ID,
         "name": "Cláudio Francisco dos Santos Júnior",
         "jobTitle": "Responsável técnico",
+        "image": BASE + "assets/images/claudio-responsavel-tecnico-480.webp",
         "worksFor": {"@id": ORG_ID},
         "hasCredential": {
             "@type": "EducationalOccupationalCredential",
