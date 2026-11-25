@@ -16,13 +16,19 @@ Redes, servidores, backup, segurança, computadores e suporte para pequenas e m�
 Solicitar avaliação técnica
 Conhecer as soluções
 
-- Belo Horizonte e região
+Manutenção
+Redes
+Montagem
 
-- Avaliação antes da proposta
+Fotos reais de serviço · dados de clientes desfocados
 
-- Escopo claro: direto ou com parceiro habilitado
+Belo Horizonte e regiãoCom endereço para atendimento presencial
 
-Bancada: componentes conferidos antes da montagem.
+Avaliação antes da propostaOrçamento só depois do diagnóstico
+
+Escopo transparenteO que fazemos e o que é com parceiro
+
+Curso Certificação Técnica QNAPConcluído pelo responsável técnico
 
 ## Para quem é o atendimento
 
@@ -186,13 +192,14 @@ Conversar sobre minha infraestrutura
 
 - Continuidade: backup testado e nobreak para desligamento controlado.
 
-Registro de bancada. Etiquetas e números de série desfocados.
+Na prática
+## Trabalho real, registrado com cuidado
 
-Projetos e bancada
+Fotos de atendimentos publicadas com autorização, sem rostos, etiquetas, números de série ou dados de clientes. Estudos de caso com nome de cliente só entram com autorização.
 
-## Como o trabalho é feito na prática
-
-Os estudos de caso só são publicados com autorização dos clientes. Enquanto isso, mostramos o método, as ferramentas e registros de bancada, sempre sem dados de clientes.
+Diagnóstico de fonte de alimentação
+Organização de cabos em carrinho de notebooks
+Roteador Wi-Fi preparado para instalação
 
 Ver projetos e bancada
 
