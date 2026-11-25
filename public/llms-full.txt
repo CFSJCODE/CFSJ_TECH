@@ -2031,11 +2031,17 @@ Quem atende
 
 ## Cláudio Francisco dos Santos Júnior
 
-Responsável técnico da CFSJ TECH.
+Responsável técnico da CFSJ TECH
 
-Concluiu o curso Certificação Técnica QNAP, da QNAP Brasil, em 16/03/2025, com carga horária de 12 horas. O certificado está publicado na página de NAS QNAP. Trata-se de um certificado de conclusão de curso, não de uma parceria comercial com o fabricante.
+À frente da CFSJ TECH, Cláudio orienta o trabalho por um princípio simples: entender a causa antes de propor a solução. É esse método, que separa sintoma, hipótese, teste, diagnóstico e correção, que conduz cada avaliação para empresas, profissionais e residências em Belo Horizonte e região.
 
-No Instagram @cfsj.tech, a CFSJ TECH publica conteúdo técnico sobre diagnóstico, manutenção, armazenamento e redes.
+- Formação complementarCurso Certificação Técnica QNAP, QNAP Brasil, concluído em 16/03/2025 (12 horas). Ver certificado
+
+- AtuaçãoInfraestrutura de TI, redes, servidores e NAS, backup, segurança, computadores e suporte técnico.
+
+- Conteúdo técnicoPublica explicações sobre diagnóstico, manutenção, armazenamento e redes no Instagram @cfsj.tech.
+
+O certificado QNAP é de conclusão de curso, não de parceria comercial com o fabricante.
 
 Compromissos
 ## O que orienta o trabalho
