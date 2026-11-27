@@ -272,6 +272,14 @@
       data[el.name] = el.value;
     });
     track('form_submit', { form: 'contato', service: value('tipo'), profile: value('perfil') });
+    // GitHub Pages é hospedagem estática: não há /api/contato. Lá o pedido segue pelo WhatsApp.
+    if (/\.github\.io$/i.test(window.location.hostname)) {
+      track('whatsapp_click', { cta_label: 'formulario' });
+      track('contact_click', { channel: 'whatsapp', cta_label: 'formulario' });
+      showStatus('success', 'Abrimos o WhatsApp com o seu pedido. Se a janela não abriu, use o link:', true);
+      window.open(whatsappUrl(), '_blank', 'noopener,noreferrer');
+      return;
+    }
     if (submitButton) { submitButton.disabled = true; submitButton.setAttribute('aria-busy', 'true'); }
     showStatus('loading', 'Enviando...');
     fetch('api/contato', {
