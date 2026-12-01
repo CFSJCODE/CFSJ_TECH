@@ -15,7 +15,7 @@ O projeto já possui elementos essenciais:
 - estrutura de navegação consistente.
 - `sitemap.xml` com as URLs públicas indexáveis;
 - `robots.txt` com política explícita de rastreamento aberto e referência ao sitemap;
-- `favicon.svg` e `manifest.json` vinculados às páginas;
+- `favicon.svg` e `manifest.webmanifest` vinculados às páginas;
 - `llms.txt` e `llms-full.txt` com conteúdo público orientado a modelos de linguagem.
 
 ## Melhorias recomendadas
