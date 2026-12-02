@@ -151,12 +151,15 @@ address { font-style: normal; }
 
 /* 4.3 Ícones (sprite em assets/icons.svg) */
 .icon { width: 24px; height: 24px; stroke: currentColor; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; flex: none; }
-.icon-box { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: var(--r-md); background: var(--cyan-050); color: var(--cyan-700); }
+.icon-box { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: var(--r-md); background: var(--cyan-050); color: var(--cyan-700); transition: background var(--dur-2) var(--ease), transform var(--dur-2) var(--ease); }
 .surface-dark .icon-box { background: rgba(2, 199, 251, .12); color: var(--cyan-400); }
+.card-link:hover .icon-box, .card-link:focus-within .icon-box { background: var(--cyan-400); color: var(--navy-950); transform: translateY(-1px); }
+.surface-dark .card-link:hover .icon-box, .surface-dark .card-link:focus-within .icon-box { background: var(--cyan-400); color: var(--navy-950); }
 
 /* 4.4 Cabeçalho e navegação */
 .site-header { position: sticky; top: 0; z-index: 200; background: rgba(1, 10, 19, .96); border-bottom: 1px solid rgba(200, 214, 226, .14); }
 @supports (backdrop-filter: blur(8px)) { .site-header { background: rgba(1, 10, 19, .88); backdrop-filter: saturate(140%) blur(10px); } }
+@media (prefers-reduced-transparency: reduce) { .site-header { background: var(--navy-950) !important; backdrop-filter: none !important; } }
 .header-inner { display: flex; align-items: center; gap: var(--s5); min-height: var(--header-h); }
 .brand { display: inline-flex; align-items: center; gap: var(--s3); color: var(--white); text-decoration: none; flex: none; }
 .brand img { width: 40px; height: 40px; border-radius: var(--r-md); }
