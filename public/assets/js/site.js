@@ -3,6 +3,7 @@
    2. Menu principal e submenus acessíveis
    3. Revelação progressiva
    4. Formulário de contato
+   5. Abertura da home
    Documentação: docs/ANALYTICS.md e docs/DESIGN_SYSTEM.md */
 (function () {
   'use strict';
@@ -157,7 +158,38 @@
     });
   }
 
-  /* 4. Formulário de contato ---------------------------------------------- */
+  /* 4. Abertura da home -----------------------------------------------------
+     Só existe no HTML da home. Nunca atrasa nem bloqueia a navegação real:
+     a página já está montada por baixo; isto é só uma camada visual por
+     cima, removida do DOM ao final. Uma vez por sessão (aba), pulável a
+     qualquer momento (botão, clique ou tecla) e desligada com redução de
+     movimento. */
+  var abertura = document.querySelector('[data-abertura]');
+  if (abertura) {
+    var jaViu = false;
+    try { jaViu = sessionStorage.getItem('cfsj_abertura') === '1'; } catch (e) { /* storage bloqueado: trata como já visto */ jaViu = true; }
+    if (reduce || jaViu) {
+      abertura.remove();
+    } else {
+      try { sessionStorage.setItem('cfsj_abertura', '1'); } catch (e) { /* sem storage, segue mesmo assim */ }
+      var saiuDaAbertura = false;
+      var timerSaida = window.setTimeout(sairDaAbertura, 1100);
+      abertura.classList.add('is-ativa');
+      window.requestAnimationFrame(function () { abertura.classList.add('is-visivel'); });
+      var pularBtn = abertura.querySelector('[data-abertura-pular]');
+      if (pularBtn) pularBtn.addEventListener('click', sairDaAbertura);
+      document.addEventListener('keydown', sairDaAbertura, { once: true });
+    }
+  }
+  function sairDaAbertura() {
+    if (saiuDaAbertura) return;
+    saiuDaAbertura = true;
+    window.clearTimeout(timerSaida);
+    abertura.classList.add('is-saindo');
+    window.setTimeout(function () { abertura.remove(); }, 500);
+  }
+
+  /* 5. Formulário de contato ---------------------------------------------- */
   var form = document.querySelector('[data-contact-form]');
   if (!form) return;
 
