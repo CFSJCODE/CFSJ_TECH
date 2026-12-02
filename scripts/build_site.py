@@ -13,6 +13,7 @@ depoimento, avaliação, cliente ou certificação não documentados).
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import html
 import json
 import re
@@ -886,6 +887,46 @@ def build_page(name: str) -> None:
 
 
 # ---------------------------------------------------------------------------
+# Cache-busting de imagens
+# ---------------------------------------------------------------------------
+# Em vez de uma versão única por build (como site.css?v=TODAY, que muda tudo
+# a cada geração), cada imagem leva o hash do seu próprio conteúdo: uma foto
+# que não mudou mantém a mesma URL (cache longo continua valendo para quem
+# volta ao site ou navega entre páginas); só a imagem realmente trocada troca
+# de URL, sem depender de alguém lembrar de forçar refresh.
+IMAGES_DIR = PUBLIC / "assets" / "images"
+
+
+def image_fingerprints() -> dict[str, str]:
+    fingerprints: dict[str, str] = {}
+    if not IMAGES_DIR.is_dir():
+        return fingerprints
+    for path in IMAGES_DIR.iterdir():
+        if path.is_file():
+            digest = hashlib.sha256(path.read_bytes()).hexdigest()[:8]
+            fingerprints[path.name] = digest
+    return fingerprints
+
+
+def apply_image_cache_busting() -> None:
+    fingerprints = image_fingerprints()
+    if not fingerprints:
+        return
+    pattern = re.compile(
+        r'(assets/images/(' + "|".join(re.escape(n) for n in fingerprints) + r'))(\?v=[0-9a-f]{8})?'
+    )
+
+    def replace(match: re.Match[str]) -> str:
+        return f"{match.group(1)}?v={fingerprints[match.group(2)]}"
+
+    for path in PUBLIC.glob("*.html"):
+        text = path.read_text(encoding="utf-8")
+        new_text = pattern.sub(replace, text)
+        if new_text != text:
+            path.write_text(new_text, encoding="utf-8")
+
+
+# ---------------------------------------------------------------------------
 # Arquivos de texto
 # ---------------------------------------------------------------------------
 
@@ -1022,6 +1063,7 @@ def main() -> None:
     build_sitemap()
     build_text_files()
     build_llms()
+    apply_image_cache_busting()
     print(f"{len(PAGES)} páginas e {len(REDIRECTS)} redirecionamentos gerados; sitemap, robots, security e llms atualizados ({TODAY}).")
 
 
