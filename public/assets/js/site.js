@@ -163,7 +163,8 @@
      a página já está montada por baixo; isto é só uma camada visual por
      cima, removida do DOM ao final. Uma vez por sessão (aba), pulável a
      qualquer momento (botão, clique ou tecla) e desligada com redução de
-     movimento. */
+     movimento. Duração total de 1600ms (1216ms de exibição + 384ms de
+     revelação), igual à OpeningSequence do app MistakeMap. */
   var abertura = document.querySelector('[data-abertura]');
   if (abertura) {
     var jaViu = false;
@@ -173,7 +174,7 @@
     } else {
       try { sessionStorage.setItem('cfsj_abertura', '1'); } catch (e) { /* sem storage, segue mesmo assim */ }
       var saiuDaAbertura = false;
-      var timerSaida = window.setTimeout(sairDaAbertura, 1100);
+      var timerSaida = window.setTimeout(sairDaAbertura, 1216);
       abertura.classList.add('is-ativa');
       window.requestAnimationFrame(function () { abertura.classList.add('is-visivel'); });
       var pularBtn = abertura.querySelector('[data-abertura-pular]');
@@ -186,7 +187,7 @@
     saiuDaAbertura = true;
     window.clearTimeout(timerSaida);
     abertura.classList.add('is-saindo');
-    window.setTimeout(function () { abertura.remove(); }, 500);
+    window.setTimeout(function () { abertura.remove(); }, 384);
   }
 
   /* 5. Formulário de contato ---------------------------------------------- */
