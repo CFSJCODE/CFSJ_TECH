@@ -1,7 +1,7 @@
 # Canal para relatar vulnerabilidades no site da CFSJ TECH.
 # Contato confirmado pelo responsável: WhatsApp oficial da empresa.
 Contact: https://wa.me/5531997697561
-Expires: 2027-11-25T00:00:00.000Z
+Expires: 2027-12-02T00:00:00.000Z
 Preferred-Languages: pt-BR, en
 Canonical: https://cfsjtech.vercel.app/.well-known/security.txt
 Policy: https://github.com/CFSJCODE/CFSJ_TECH/blob/main/SECURITY.md

@@ -303,6 +303,7 @@ address { font-style: normal; }
 /* 4.15 Nota de transparência */
 .note { padding: var(--s4) var(--s5); border: 1px solid var(--border); border-radius: var(--r-md); background: var(--bg-alt); font-size: var(--fs-sm); }
 .note strong { display: block; margin-bottom: 4px; }
+.section-alt .note { background: var(--white); }
 
 /* 4.16 Formulário */
 .form { display: grid; gap: var(--s4); padding: clamp(20px, 3vw, 32px); border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--white); }

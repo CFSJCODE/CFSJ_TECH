@@ -1,6 +1,6 @@
 # CFSJ TECH — conteúdo completo do site
 
-> Versão em texto das páginas públicas de https://cfsjtech.vercel.app/. Gerado por scripts/build_site.py em 2026-11-25.
+> Versão em texto das páginas públicas de https://cfsjtech.vercel.app/. Gerado por scripts/build_site.py em 2026-12-02.
 > Proposta experimental (llms-full.txt). Não há preços, prazos, avaliações ou clientes publicados.
 
 ---
@@ -1941,7 +1941,7 @@ No perfil @cfsj.tech há vídeos e carrosséis com procedimentos reais de bancad
 
 Ver o Instagram @cfsj.tech
 
-Por que não há estudos de caso aqui?Porque publicar o caso de um cliente exige autorização dele e cuidado com dados, rostos, etiquetas e números de série. Os casos entram nesta página conforme forem autorizados.
+Sigilo como padrão. Cada atendimento é tratado com confidencialidade: nomes, rostos, etiquetas patrimoniais e números de série só aparecem aqui com autorização expressa do cliente — o mesmo cuidado que a sua empresa pode esperar. Novos casos entram nesta página conforme forem autorizados.
 
 Central de conhecimento
 ## Guias escritos a partir do dia a dia da bancada
@@ -2099,6 +2099,8 @@ Graduando em Engenharia de Computação pela PUC Minas, fundador e responsável 
 - Sistemas embarcados e IoT
 - Visão computacional
 - Robótica educacional
+
+Por que este perfil está aqui. A formação, a experiência e as certificações abaixo são a mesma base técnica que orienta o diagnóstico e as recomendações em cada atendimento da CFSJ TECH — não um currículo à parte. Conheça a CFSJ TECH ou solicite uma avaliação técnica.
 
 Apresentação
 

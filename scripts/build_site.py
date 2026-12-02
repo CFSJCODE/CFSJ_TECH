@@ -568,6 +568,7 @@ def footer() -> str:
           <li><a href="para-residencias.html">Residências e profissionais</a></li>
           <li><a href="projetos.html">Projetos e bancada</a></li>
           <li><a href="sobre.html">Sobre a CFSJ TECH</a></li>
+          <li><a href="claudio-francisco-dos-santos-junior.html">Responsável técnico</a></li>
           <li><a href="conhecimento.html">Central de conhecimento</a></li>
           <li><a href="perguntas-frequentes.html">Perguntas frequentes</a></li>
           <li><a href="privacidade.html">Política de privacidade</a></li>
@@ -587,7 +588,7 @@ def footer() -> str:
     </div>
     <div class="container footer-bottom">
       <span>© {year} CFSJ TECH. Todos os direitos reservados.</span>
-      <span>Responsável técnico: Cláudio Francisco dos Santos Júnior.</span>
+      <span>Responsável técnico: <a href="claudio-francisco-dos-santos-junior.html">Cláudio Francisco dos Santos Júnior</a>.</span>
     </div>
   </footer>"""
 
