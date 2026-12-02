@@ -150,11 +150,16 @@
         }
       });
     }, { rootMargin: '0px 0px -40px 0px', threshold: 0.08 });
+    // Lê a geometria de todos os nós antes de escrever no DOM: evita reflow
+    // forçado (leitura após escrita intercalada em cada iteração do laço).
+    var viewportHeight = window.innerHeight;
+    var toReveal = [];
     Array.prototype.forEach.call(targets, function (node) {
-      if (node.getBoundingClientRect().top > window.innerHeight) {
-        node.setAttribute('data-reveal', '');
-        observer.observe(node);
-      }
+      if (node.getBoundingClientRect().top > viewportHeight) toReveal.push(node);
+    });
+    toReveal.forEach(function (node) {
+      node.setAttribute('data-reveal', '');
+      observer.observe(node);
     });
   }
 
