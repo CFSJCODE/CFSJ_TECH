@@ -163,9 +163,13 @@
      a página já está montada por baixo; isto é só uma camada visual por
      cima, removida do DOM ao final. Uma vez por sessão (aba), pulável a
      qualquer momento (clique em qualquer ponto, tecla ou rolagem) e
-     desligada com redução de movimento. Duração total de 1600ms (1216ms
-     de exibição + 384ms de revelação), igual à OpeningSequence do app
-     MistakeMap. */
+     desligada com redução de movimento. Duração total de 2200ms: a marca
+     entra e se acomoda nos primeiros ~1210ms (igual antes), fica parada e
+     legível por ~390ms (tempo de uma pessoa perceber a animação sem
+     pressa) e só então a revelação final, agora mais lenta e suave
+     (600ms, era 384ms), para não parecer um corte abrupto nem uma
+     tentativa de esconder o carregamento do site — é só um efeito de
+     apresentação. */
   var abertura = document.querySelector('[data-abertura]');
   if (abertura) {
     var jaViu = false;
@@ -175,7 +179,7 @@
     } else {
       try { sessionStorage.setItem('cfsj_abertura', '1'); } catch (e) { /* sem storage, segue mesmo assim */ }
       var saiuDaAbertura = false;
-      var timerSaida = window.setTimeout(sairDaAbertura, 1216);
+      var timerSaida = window.setTimeout(sairDaAbertura, 1600);
       abertura.classList.add('is-ativa');
       window.requestAnimationFrame(function () { abertura.classList.add('is-visivel'); });
       abertura.addEventListener('click', sairDaAbertura);
@@ -188,7 +192,7 @@
     saiuDaAbertura = true;
     window.clearTimeout(timerSaida);
     abertura.classList.add('is-saindo');
-    window.setTimeout(function () { abertura.remove(); }, 384);
+    window.setTimeout(function () { abertura.remove(); }, 600);
   }
 
   /* 5. Formulário de contato ---------------------------------------------- */

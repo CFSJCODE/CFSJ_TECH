@@ -372,11 +372,13 @@ address { font-style: normal; }
 .js [data-reveal].is-visible { opacity: 1; transform: none; }
 
 /* 4.22 Abertura (vinheta da home; oculta por padrão, só o JS mostra quando pode)
-   Coreografia baseada na OpeningSequence do app MistakeMap (mesma empresa):
-   símbolo entra com leve "bounce", nome e frase em cascata, depois um anel
-   acompanha a revelação circular da página real. Duração total: 1600ms,
-   igual ao app (ver timerSaida/transição de saída em site.js). */
-.abertura { display: none; position: fixed; inset: 0; z-index: 500; grid-template-rows: 1fr; place-items: center; gap: var(--s4); background: radial-gradient(900px 520px at 50% 32%, rgba(2, 199, 251, .16), transparent 65%), var(--navy-950); cursor: pointer; clip-path: circle(150% at 50% 43%); transition: clip-path 384ms cubic-bezier(.215, .61, .355, 1), opacity 384ms cubic-bezier(.215, .61, .355, 1); }
+   Coreografia baseada na OpeningSequence do app MistakeMap (mesma empresa),
+   com a revelação final alongada a pedido do Cláudio: símbolo entra com
+   leve "bounce", nome e frase em cascata (como no app), fica parado e
+   legível por um instante e só então a revelação circular (mais lenta,
+   600ms) com o anel que a acompanha. Duração total: 2200ms (ver
+   timerSaida/transição de saída em site.js). */
+.abertura { display: none; position: fixed; inset: 0; z-index: 500; grid-template-rows: 1fr; place-items: center; gap: var(--s4); background: radial-gradient(900px 520px at 50% 32%, rgba(2, 199, 251, .16), transparent 65%), var(--navy-950); cursor: pointer; clip-path: circle(150% at 50% 43%); transition: clip-path 600ms cubic-bezier(.215, .61, .355, 1), opacity 600ms cubic-bezier(.215, .61, .355, 1); }
 .abertura.is-ativa { display: grid; }
 .abertura-marca { position: relative; display: grid; justify-items: center; gap: var(--s3); }
 .abertura-marca > * { opacity: 0; }
@@ -397,7 +399,7 @@ address { font-style: normal; }
    governa o raio do anel e do clipe de revelação no app, e o ponto de origem fica um pouco
    acima do centro geométrico da tela, não exatamente nele. */
 .abertura::after { content: ""; position: absolute; top: 43%; left: 50%; width: 0; height: 0; border-radius: 50%; border: 5px solid var(--cyan-400); opacity: 0; pointer-events: none; transform: translate(-50%, -50%); }
-.abertura.is-saindo::after { animation: abertura-anel 384ms cubic-bezier(.215, .61, .355, 1) 1; }
+.abertura.is-saindo::after { animation: abertura-anel 600ms cubic-bezier(.215, .61, .355, 1) 1; }
 @keyframes abertura-anel { 0% { width: 0; height: 0; border-width: 5px; opacity: .9; } 100% { width: 220vmax; height: 220vmax; border-width: 2px; opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .abertura { display: none !important; } }
 
