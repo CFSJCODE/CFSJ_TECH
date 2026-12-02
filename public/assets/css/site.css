@@ -293,8 +293,8 @@ address { font-style: normal; }
 .cta-band p { margin-top: var(--s3); max-width: 60ch; }
 
 /* 4.14 Figuras */
-.figure { margin: 0; border-radius: var(--r-lg); overflow: hidden; border: 1px solid var(--border); background: var(--bg-alt); }
-.figure img { width: 100%; }
+.figure { margin: 0; display: flex; flex-direction: column; border-radius: var(--r-lg); overflow: hidden; border: 1px solid var(--border); background: var(--bg-alt); }
+.figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .figure figcaption { padding: var(--s3) var(--s4); font-size: var(--fs-xs); color: var(--text-muted); }
 .proof-seal { display: inline-block; margin-top: 4px; font-size: var(--fs-xs); color: var(--text-muted); }
 
