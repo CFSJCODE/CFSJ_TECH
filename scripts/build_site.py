@@ -469,8 +469,8 @@ def head(name: str, body: str) -> str:
         '  <link rel="apple-touch-icon" href="apple-touch-icon.png">',
         '  <link rel="manifest" href="manifest.webmanifest">',
         '  <link rel="alternate" type="text/plain" href="llms.txt" title="Resumo do site para modelos de linguagem">',
-        '  <link rel="stylesheet" href="assets/css/site.css">',
-        '  <script src="assets/js/site.js" defer></script>',
+        f'  <link rel="stylesheet" href="assets/css/site.css?v={TODAY}">',
+        f'  <script src="assets/js/site.js?v={TODAY}" defer></script>',
     ]
     if not redirect and name not in ("404.html", "500.html"):
         out.append('  <script type="application/ld+json">')
@@ -867,7 +867,7 @@ def build_page(name: str) -> None:
             return
         text = path.read_text(encoding="utf-8")
     text = fill_generated(text)
-    text = re.sub(r'\s*<script src="assets/js/site.js" defer></script>\s*(?=</body>)', "\n", text)
+    text = re.sub(r'\s*<script src="assets/js/site\.js(?:\?v=[^"]*)?" defer></script>\s*(?=</body>)', "\n", text)
     text = re.sub(r'\n\s*<nav class="breadcrumbs".*?</nav>', "", text, flags=re.S)
     if cfg.get("crumb"):
         text = re.sub(r'(<main id="conteudo"[^>]*>)', lambda m: m.group(1) + "\n    " + breadcrumbs(name), text, count=1)

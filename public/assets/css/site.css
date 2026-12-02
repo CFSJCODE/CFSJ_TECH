@@ -374,10 +374,12 @@ address { font-style: normal; }
 /* 4.22 Abertura (vinheta da home; oculta por padrão, só o JS mostra quando pode)
    Coreografia baseada na OpeningSequence do app MistakeMap (mesma empresa):
    símbolo entra com leve "bounce", nome e frase em cascata (como no app),
-   fica parado e legível por um instante e então some com um fade simples
-   (sem revelação circular ou anel). Duração total: 2000ms (ver
-   timerSaida/transição de saída em site.js). */
-.abertura { display: none; position: fixed; inset: 0; z-index: 500; grid-template-rows: 1fr; place-items: center; gap: var(--s4); background: radial-gradient(900px 520px at 50% 32%, rgba(2, 199, 251, .16), transparent 65%), var(--navy-950); cursor: pointer; transition: opacity 400ms var(--ease); }
+   fica parado e bem legível por quase 1s (tempo real para notar e
+   apreciar a marca, não um instante) e então some com um fade longo e
+   suave (sem revelação circular nem anel, para não parecer um corte
+   abrupto/"piscada"). Duração total: ~2900ms (ver timerSaida/transição
+   de saída em site.js). */
+.abertura { display: none; position: fixed; inset: 0; z-index: 500; grid-template-rows: 1fr; place-items: center; gap: var(--s4); background: radial-gradient(900px 520px at 50% 32%, rgba(2, 199, 251, .16), transparent 65%), var(--navy-950); cursor: pointer; transition: opacity 700ms var(--ease); }
 .abertura.is-ativa { display: grid; }
 .abertura-marca { position: relative; display: grid; justify-items: center; gap: var(--s3); }
 .abertura-marca > * { opacity: 0; }
