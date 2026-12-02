@@ -107,18 +107,20 @@ strong { color: var(--text); }
 address { font-style: normal; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: var(--r-sm); }
 ::selection { background: var(--cyan-400); color: var(--navy-950); }
-/* Barra de rolagem com a identidade da marca, no azul ciano do site, fina e discreta
-   sobre fundo claro ou escuro. Preenchimento sólido (sem borda/background-clip, que
-   alguns navegadores renderizam errado em ::-webkit-scrollbar-thumb e deixam a cor
-   "lavada") com --cyan-700, o mesmo tom usado em links sobre fundo claro, com
-   contraste de 5,6:1 (Firefox via scrollbar-width/-color; Chromium/Edge/Safari via
+/* Barra de rolagem com a identidade da marca, no azul ciano do site. Preenchimento
+   sólido (sem borda/background-clip, que alguns navegadores renderizam errado em
+   ::-webkit-scrollbar-thumb e deixam a cor "lavada") com --cyan-700, o mesmo tom usado
+   em links sobre fundo claro (contraste 5,6:1). Trilha com um tom neutro bem sutil, para
+   a barra ter uma referência visual constante e continuar visível de longe mesmo sobre
+   fundos muito variados (claros, escuros, fotos). Largura um pouco maior (14px) para não
+   desaparecer à distância (Firefox via scrollbar-width/-color; Chromium/Edge/Safari via
    ::-webkit-scrollbar). */
-html { scrollbar-width: thin; scrollbar-color: var(--cyan-700) transparent; }
-::-webkit-scrollbar { width: 10px; height: 10px; }
-::-webkit-scrollbar-track { background: transparent; }
+html { scrollbar-width: thin; scrollbar-color: var(--cyan-700) rgba(74, 90, 106, .14); }
+::-webkit-scrollbar { width: 14px; height: 14px; }
+::-webkit-scrollbar-track { background: rgba(74, 90, 106, .14); }
 ::-webkit-scrollbar-thumb { background-color: var(--cyan-700); border-radius: 999px; }
 ::-webkit-scrollbar-thumb:hover { background-color: var(--cyan-400); }
-::-webkit-scrollbar-corner { background: transparent; }
+::-webkit-scrollbar-corner { background: rgba(74, 90, 106, .14); }
 .sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .skip-link { position: absolute; left: 12px; top: -60px; z-index: 300; padding: 10px 16px; border-radius: var(--r-md); background: var(--cyan-400); color: var(--navy-950); font-weight: 700; text-decoration: none; transition: top var(--dur-1); }
 .skip-link:focus { top: 12px; }
