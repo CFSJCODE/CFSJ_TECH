@@ -137,8 +137,12 @@ address { font-style: normal; }
 .eyebrow::before { content: ""; width: 24px; height: 2px; background: currentColor; }
 
 /* 4.2 Botões */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--s2); min-height: 48px; padding: 12px 22px; border: 1px solid transparent; border-radius: var(--r-md); font: inherit; font-size: var(--fs-sm); font-weight: 700; line-height: 1.2; text-align: center; text-decoration: none; cursor: pointer; transition: background var(--dur-1) var(--ease), border-color var(--dur-1) var(--ease), color var(--dur-1) var(--ease), transform var(--dur-1) var(--ease); }
+.btn { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: var(--s2); min-height: 48px; padding: 12px 22px; border: 1px solid transparent; border-radius: var(--r-md); font: inherit; font-size: var(--fs-sm); font-weight: 700; line-height: 1.2; text-align: center; text-decoration: none; cursor: pointer; transition: background var(--dur-1) var(--ease), border-color var(--dur-1) var(--ease), color var(--dur-1) var(--ease), transform var(--dur-1) var(--ease); }
 .btn:active { transform: translateY(1px); }
+/* Brilho líquido: reflexo que atravessa o botão no hover, só decorativo (não cobre o rótulo em contraste) */
+.btn::before { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; z-index: 1; pointer-events: none; background: linear-gradient(115deg, transparent, rgba(255, 255, 255, .55), transparent); transform: skewX(-20deg) translateX(-20%); opacity: 0; transition: opacity var(--dur-1) var(--ease); }
+.btn:hover::before, .btn:focus-visible::before { opacity: 1; animation: btn-sheen 650ms var(--ease) 1; }
+@keyframes btn-sheen { from { transform: skewX(-20deg) translateX(-20%); } to { transform: skewX(-20deg) translateX(320%); } }
 .btn-primary { background: var(--cyan-400); color: var(--navy-950); }
 .btn-primary:hover { background: #4fd8fc; }
 .btn-secondary { background: transparent; color: var(--text); border-color: var(--text); }
@@ -331,9 +335,14 @@ address { font-style: normal; }
 .channel a { font-weight: 700; }
 
 /* 4.18 Botão de WhatsApp fixo (discreto) */
-.whatsapp-fab { position: fixed; right: 16px; bottom: 16px; z-index: 150; display: inline-grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: #1e7a45; color: var(--white); box-shadow: var(--shadow-2); text-decoration: none; transition: transform var(--dur-2) var(--ease); }
+.whatsapp-fab { position: fixed; right: 16px; bottom: 16px; z-index: 150; isolation: isolate; display: inline-grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: #1e7a45; color: var(--white); box-shadow: var(--shadow-2); text-decoration: none; transition: transform var(--dur-2) var(--ease); }
 .whatsapp-fab:hover { transform: translateY(-2px); }
 .whatsapp-fab .icon { width: 28px; height: 28px; stroke-width: 1.6; }
+/* Gota de vidro: anel translúcido que se expande no hover/foco, puramente decorativo (não cobre o ícone) */
+.whatsapp-fab::after { content: ""; position: absolute; inset: -6px; z-index: -1; border-radius: 50%; background: rgba(30, 122, 69, .4); opacity: 0; transform: scale(.7); pointer-events: none; }
+@supports (backdrop-filter: blur(1px)) { .whatsapp-fab::after { backdrop-filter: blur(4px); } }
+.whatsapp-fab:hover::after, .whatsapp-fab:focus-visible::after { animation: fab-ripple 900ms var(--ease) 1; }
+@keyframes fab-ripple { 0% { opacity: .55; transform: scale(.7); } 100% { opacity: 0; transform: scale(1.6); } }
 
 /* 4.19 Rodapé */
 .site-footer { padding-top: var(--s8); padding-bottom: var(--s6); }
@@ -462,6 +471,12 @@ h2 { letter-spacing: -.022em; }
 .hero-mosaic img { width: 100%; height: 100%; object-fit: cover; transition: transform 600ms var(--ease); }
 .hero-mosaic figure:hover img { transform: scale(1.03); }
 .hero-mosaic figcaption { position: absolute; left: 10px; bottom: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(1, 10, 19, .78); color: var(--white); font-size: var(--fs-xs); font-weight: 600; }
+@supports (backdrop-filter: blur(1px)) {
+  .hero-mosaic figcaption { background: rgba(1, 10, 19, .5); backdrop-filter: saturate(160%) blur(6px); -webkit-backdrop-filter: saturate(160%) blur(6px); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .hero-mosaic figcaption { background: rgba(1, 10, 19, .78) !important; backdrop-filter: none !important; }
+}
 .mosaic-a { grid-row: 1 / span 2; aspect-ratio: 3 / 4.2; }
 .mosaic-b { aspect-ratio: 4 / 3; }
 .mosaic-c { aspect-ratio: 4 / 3.2; }
