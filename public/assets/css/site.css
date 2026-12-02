@@ -329,6 +329,16 @@ html { scrollbar-width: auto; scrollbar-color: var(--scroll-thumb) #aab7c9; }
 /* Grades de fotos de prova com proporções naturais diferentes: alinha ao topo em vez de esticar o cartão (sem recortar nem esticar a foto) */
 .proof-grid { align-items: start; }
 .proof-seal { display: inline-block; margin-top: 4px; font-size: var(--fs-xs); color: var(--text-muted); }
+/* Galeria de fotos de serviço: a mistura de retrato e paisagem deixava os cartões
+   com alturas bem diferentes e as fotos "flutuando" sem alinhamento entre si. Fixa
+   uma área de imagem de proporção única (4:3), com a foto inteira centralizada
+   dentro dela (sem cortar nem distorcer) sobre um fundo neutro, e estica os
+   cartões para a mesma altura. */
+.service-gallery { align-items: stretch; }
+.service-gallery .figure { height: 100%; background: var(--white); }
+.service-gallery .figure img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; object-position: center; background: #e6edf3; }
+.service-gallery .figure figcaption { flex: 1; padding: var(--s4); font-size: var(--fs-sm); }
+.service-gallery .proof-seal { display: block; margin-top: var(--s2); }
 
 /* 4.15 Nota de transparência */
 .note { padding: var(--s4) var(--s5); border: 1px solid var(--border); border-radius: var(--r-md); background: var(--bg-alt); font-size: var(--fs-sm); }
