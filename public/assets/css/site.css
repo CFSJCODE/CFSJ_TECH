@@ -724,3 +724,37 @@ h2 { letter-spacing: -.022em; }
   .home-page .home-about-details { padding: clamp(24px, 3vw, 40px); background: var(--bg-alt); border-left: 4px solid var(--cyan-400); border-radius: 0 var(--r-lg) var(--r-lg) 0; }
   @media (max-width: 860px) { .home-page .home-about { grid-template-columns: 1fr; gap: var(--s5); } }
 }
+
+/* Ajustes de apresentação */
+.residential-header { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(260px, .7fr); align-items: center; gap: clamp(32px, 5vw, 80px); }
+.residential-quick-links { padding: 24px; border: 1px solid rgba(255,255,255,.2); border-radius: var(--r-md); background: rgba(255,255,255,.06); }
+.residential-quick-links p { margin: 0 0 12px; color: #fff; font-weight: 700; }
+.residential-quick-links a { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px 0; border-top: 1px solid rgba(255,255,255,.18); color: #fff; text-decoration: none; }
+.residential-quick-links a:hover { color: #02c7fb; }
+.residential-quick-links a:focus-visible { outline: 3px solid #02c7fb; outline-offset: 3px; }
+@media (max-width: 860px) { .residential-header { grid-template-columns: 1fr; } }
+.business-outcomes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s4); padding: 0; margin: 0; list-style: none; }
+.business-outcomes li { padding: var(--s5); border: 1px solid var(--border); border-top: 3px solid var(--cyan-700); border-radius: var(--r-md); background: var(--white); }
+.business-outcomes h3 { margin: 0 0 var(--s3); font-size: 1.05rem; line-height: 1.35; }
+.business-outcomes p { margin: 0; line-height: 1.6; }
+.business-outcomes a:focus-visible { outline: 3px solid var(--cyan-700); outline-offset: 4px; }
+@media (max-width: 1000px) { .business-outcomes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .business-outcomes { grid-template-columns: 1fr; } }
+.project-method .split { align-items: center; }
+.project-method .section-head { margin-bottom: 0; }
+.project-method .checklist { margin: 0; padding: 0; }
+.project-method .checklist li { padding: 16px 20px 16px 48px; border: 1px solid var(--border); border-radius: var(--r-md); background: var(--bg-alt); }
+.project-method .checklist li::before { left: 18px; top: 1.55em; }
+.project-demonstrations .note { background: var(--white); }
+.positioning-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s4); }
+.positioning-grid article { padding: var(--s5); border: 1px solid var(--border); border-top: 3px solid var(--cyan-700); border-radius: var(--r-md); background: var(--bg-alt); }
+.positioning-grid h3 { margin: 0 0 var(--s3); font-size: 1.125rem; }
+.positioning-grid p { margin: 0; }
+@media (max-width: 860px) { .positioning-grid { grid-template-columns: 1fr; } }
+.about-values .card, .about-contact .card { height: 100%; border-top: 3px solid var(--cyan-700); }
+.about-contact .card a:focus-visible { outline: 3px solid var(--cyan-700); outline-offset: 3px; }
+.contact-section { background: var(--bg-alt); }
+.contact-section .form { border-top: 4px solid var(--cyan-700); box-shadow: var(--shadow-1); }
+.contact-section .contact-intro { margin: 0; color: var(--gray-600); }
+.contact-section .channel { border-left: 4px solid var(--cyan-700); }
+.contact-section .note { background: var(--white); }

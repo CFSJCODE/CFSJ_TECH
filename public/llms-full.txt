@@ -1723,25 +1723,47 @@ Na maioria das pequenas empresas, a TI cresceu aos poucos: um roteador aqui, um 
 Da tecnologia ao resultado
 ## O que cada solução entrega para a empresa
 
-Relação entre solução técnica e resultado para a empresa
-|
-| Solução | Resultado para a operação
+Conheça as soluções e como elas podem apoiar a operação no dia a dia.
 
-| Cabeamento e racks organizados | Organização, confiabilidade e manutenção mais rápida.
+-
+### Cabeamento e racks organizados
 
-| Rede planejada e segmentada | Controle de acesso, menos exposição e menos quedas.
+Organização, confiabilidade e manutenção mais rápida.
 
-| Servidor de arquivos ou NAS | Informação centralizada e disponível para quem precisa.
+-
+### Rede planejada e segmentada
 
-| Backup com teste de restauração | Capacidade de recuperar dados depois de uma falha.
+Controle de acesso, menos exposição e menos quedas.
 
-| Segurança de rede e CFTV | Acessos revisados e imagens disponíveis quando necessário.
+-
+### Servidor de arquivos ou NAS
 
-| Nobreak dimensionado | Continuidade temporária e desligamento controlado.
+Informação centralizada e disponível para quem precisa.
 
-| Manutenção preventiva | Redução da probabilidade de falhas.
+-
+### Backup com teste de restauração
 
-| Computadores dimensionados | Desempenho adequado à carga de trabalho.
+Capacidade de recuperar dados depois de uma falha.
+
+-
+### Segurança de rede e CFTV
+
+Acessos revisados e imagens disponíveis quando necessário.
+
+-
+### Nobreak dimensionado
+
+Continuidade temporária e desligamento controlado.
+
+-
+### Manutenção preventiva
+
+Redução da probabilidade de falhas.
+
+-
+### Computadores dimensionados
+
+Desempenho adequado à carga de trabalho.
 
 Como funciona
 ## Da avaliação à proposta
@@ -1819,6 +1841,12 @@ Você descreve o que está acontecendo. A CFSJ TECH investiga a causa, explica o
 
 Começar pelo sintoma
 Falar no WhatsApp
+
+Como podemos ajudar?
+Computador lento ou travando →
+Wi-Fi e conectividade →
+Proteção de fotos e arquivos →
+Tecnologia para trabalhar →
 
 Residências
 ## Qual é o sintoma?
@@ -2002,9 +2030,15 @@ Posicionamento
 
 ## Resolver a causa, não o sintoma
 
+### Avaliação do conjunto
+
 O atendimento parte de uma regra simples: avaliar o conjunto antes de qualquer procedimento. O sintoma é o que você percebe; a causa pode estar no equipamento, na rede, na energia ou na forma de uso.
 
+### Proposta clara
+
 Por isso, a proposta só vem depois da avaliação, com o que foi encontrado, as alternativas e os riscos explicados em linguagem clara. Quando um investimento não compensa, isso é dito.
+
+### Escopo transparente
 
 A CFSJ TECH também deixa claro o que executa diretamente e o que depende de parceiro legalmente habilitado, como instalações elétricas.
 
