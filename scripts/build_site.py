@@ -187,7 +187,6 @@ PAGES: dict[str, dict] = {
         "wa": "Olá, CFSJ TECH. Vi o portfólio do Cláudio e quero uma avaliação técnica.",
         "nav": "sobre.html",
         "page_type": "ProfilePage",
-        "no_breadcrumb_nav": True,
         "content": "institucional/claudio-francisco-dos-santos-junior.html",
     },
     "contato.html": {
@@ -644,18 +643,6 @@ def fab(name: str) -> str:
             f'aria-label="Conversar com a CFSJ TECH no WhatsApp" data-cta="whatsapp" data-label="flutuante">{icon("i-whatsapp")}</a>')
 
 
-def breadcrumbs(name: str) -> str:
-    items = crumb_chain(name)
-    parts = []
-    for i, (label, href) in enumerate(items):
-        if i == len(items) - 1:
-            parts.append(f'<li aria-current="page">{esc(label)}</li>')
-        else:
-            parts.append(f'<li><a href="{href}">{esc(label)}</a></li>')
-    return ('<nav class="breadcrumbs" aria-label="Trilha de navegação"><div class="container"><ol>'
-            + "".join(parts) + "</ol></div></nav>")
-
-
 # ---------------------------------------------------------------------------
 # Página de solução (gerada por completo)
 # ---------------------------------------------------------------------------
@@ -946,8 +933,6 @@ def build_page(name: str) -> None:
     text = fill_generated(text)
     text = re.sub(r'\s*<script src="assets/js/site\.js(?:\?v=[^"]*)?" defer></script>\s*(?=</body>)', "\n", text)
     text = re.sub(r'\n\s*<nav class="breadcrumbs".*?</nav>', "", text, flags=re.S)
-    if cfg.get("crumb") and not cfg.get("no_breadcrumb_nav"):
-        text = re.sub(r'(<main id="conteudo"[^>]*>)', lambda m: m.group(1) + "\n    " + breadcrumbs(name), text, count=1)
     if not cfg.get("bare"):
         text = re.sub(r'<header class="site-header[^"]*".*?</header>', lambda m: header(name), text, count=1, flags=re.S)
         text = re.sub(r'<footer class="site-footer[^"]*".*?</footer>', lambda m: footer(), text, count=1, flags=re.S)
