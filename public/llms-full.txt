@@ -2092,7 +2092,7 @@ Portfólio acadêmico e profissional
 
 # Cláudio Francisco dos Santos Júnior
 
-Graduando em Engenharia de Computação pela PUC Minas, fundador e responsável técnico da CFSJ TECH e pesquisador de Iniciação Tecnológica em Inteligência Artificial e Visão Computacional.
+Fundador e responsável técnico da CFSJ TECH, graduando em Engenharia de Computação pela PUC Minas e pesquisador de Iniciação Tecnológica em Inteligência Artificial e Visão Computacional.
 
 - Infraestrutura de TI
 - Hardware, servidores e workstations
@@ -2100,191 +2100,36 @@ Graduando em Engenharia de Computação pela PUC Minas, fundador e responsável 
 - Visão computacional
 - Robótica educacional
 
-Por que este perfil está aqui. A formação, a experiência e as certificações abaixo são a mesma base técnica que orienta o diagnóstico e as recomendações em cada atendimento da CFSJ TECH — não um currículo à parte. Conheça a CFSJ TECH ou solicite uma avaliação técnica.
+Por que este perfil está aqui. A trajetória e as competências abaixo são a mesma base técnica que orienta o diagnóstico e as recomendações em cada atendimento da CFSJ TECH. Conheça a CFSJ TECH ou solicite uma avaliação técnica.
 
 Apresentação
 
-## Perfil
+## Quem é Cláudio
 
-Cláudio Francisco dos Santos Júnior é graduando em Engenharia de Computação pela Pontifícia Universidade Católica de Minas Gerais (PUC Minas), com conclusão prevista para 2031, e fundador da CFSJ TECH, empresa de tecnologia sediada em Belo Horizonte. Atua na área de Tecnologia da Informação desde 2018, com experiência em infraestrutura de TI, hardware, suporte técnico, sistemas embarcados, Internet das Coisas e desenvolvimento de soluções computacionais.
+Cláudio Francisco dos Santos Júnior é fundador e responsável técnico da CFSJ TECH, empresa de tecnologia sediada em Belo Horizonte. Atua na área de Tecnologia da Informação desde 2018 e, na empresa, conduz pessoalmente o diagnóstico, o projeto, a montagem, a configuração e a validação de workstations, servidores e redes, além do suporte técnico e das consultorias prestadas a pessoas físicas, profissionais autônomos e pequenas e médias empresas.
 
-Sua trajetória articula prática profissional, formação acadêmica e pesquisa aplicada. Na CFSJ TECH, conduz o projeto, a montagem, a configuração e a validação de workstations e servidores, além de consultorias em redes residenciais e corporativas, organização de ativos tecnológicos e suporte a usuários e pequenas organizações. Na universidade, dedica-se à pesquisa em Inteligência Artificial e Visão Computacional aplicadas à inspeção de infraestruturas industriais.
+É graduando em Engenharia de Computação pela PUC Minas e pesquisador de Iniciação Tecnológica em Inteligência Artificial e Visão Computacional. Seus principais interesses técnicos envolvem sistemas embarcados, IoT, Inteligência Artificial, Edge AI, robótica e integração hardware-software — a mesma base que sustenta cada atendimento da CFSJ TECH.
 
-Seu primeiro contato formal com a informática remonta a 2015, com a conclusão do curso de Operador de Computador da YesBras (115 horas-aula), dedicado aos fundamentos de Windows, Word, PowerPoint, Internet e digitação. Desde então, a formação técnica foi ampliada de modo contínuo, combinando cursos, eventos e prática profissional.
+Trajetória
+## Formação e experiência, em resumo
 
-Seus principais interesses técnicos envolvem sistemas embarcados, IoT, Inteligência Artificial, Edge AI, robótica e integração hardware-software.
+### CFSJ TECH — desde 2024
 
-Formação
-## Formação acadêmica
+Fundador e responsável técnico, em Belo Horizonte. Direção técnica completa da empresa, do diagnóstico à entrega.
 
--
+### Engenharia de Computação — PUC Minas
 
-fev. 2025 – dez. 2031 (previsão)
+Graduando, com conclusão prevista para 2031. Pesquisador de Iniciação Tecnológica (PUCTEC) em IA e Visão Computacional, em parceria com a DRONECAMP.
 
-### Bacharelado em Engenharia de Computação
+### Formação técnica complementar
 
-Pontifícia Universidade Católica de Minas Gerais (PUC Minas)
+Academia do Hardware, Certificação Técnica QNAP, treinamentos de redes (CCNA, UniFi/Mikrotik), Red Hat Academy e design de placas de circuito impresso.
 
-Formação que integra computação, matemática aplicada, eletrônica, arquitetura de computadores e desenvolvimento de software, com ênfase de interesse em Inteligência Artificial, sistemas embarcados, IoT, robótica e infraestrutura de TI.
+### Experiência anterior
 
--
+SESI (2022–2024) e codeBuddy/SuperGeeks (2022–2023), em infraestrutura de TI e educação tecnológica.
 
-2023 – 2026
-
-### Formação complementar em hardware, redes, sistemas e eletrônica
-
-Cursos e treinamentos técnicos
-
-Em paralelo à graduação, aprofundou a base prática que sustenta sua atuação profissional. Concluiu a Academia do Hardware, do Instituto Alpha (200 horas, 2025), dedicada à montagem e manutenção de desktops e notebooks, à instalação de sistemas Windows e Linux e à montagem de redes cabeadas e sem fio, e o curso Kingston Maker de montagem de computadores (17 horas, 2026), voltado a compatibilidade de componentes, configuração e otimização.
-
-No campo do armazenamento e das redes, concluiu o curso Certificação Técnica QNAP (QNAP Brasil, 12 horas, 2025) e o treinamento ConnectSIX 2025, da SIXCORE (8 horas), que abordou inspeção profunda de pacotes (DPI) com UniFi e otimização de redes sem fio Mikrotik com CAPsMAN. Em redes e segurança da informação, participou do 2º Workshop CCNA, da Gustavo Kalau Treinamento (5 horas, 2023), dedicado a redes e protocolos, e da 12ª edição da BHack Conference (18 horas, 2023). Em sistemas operacionais, frequentou o treinamento "Getting Started with Linux Fundamentals (RH104)", da Red Hat Academy (2025).
-
-Na eletrônica, concluiu o treinamento de Introdução ao Design de Placas de Circuito Impresso da Plataforma Robô Lúdico, com foco em esquemáticos, layout, posicionamento de componentes e dimensionamento de trilhas.
-
--
-
-2018 – 2024
-
-### Ensino Médio com itinerário formativo BETA
-
-Escola SESI Barreiro General Onésimo Becker de Araújo
-
-Formação com ênfase técnica em Ciências Exatas e Tecnologia, voltada ao raciocínio analítico, ao pensamento computacional e à modelagem de soluções para problemas complexos.
-
-Idioma: inglês em nível intermediário, curso concluído na Seed Centro Bilíngue em 2023 (288 horas-aula).
-
-Distinções: Aluno Destaque da 2ª série BETA, pela excelência no desempenho das atividades da 2ª etapa letiva de 2023 (agosto de 2023), e Destaque pelo Desempenho na Trajetória Escolar em 2024, na 3ª série BETA, em reconhecimento às competências e habilidades humanas e sociais e à participação nas ações e projetos da escola (dezembro de 2024). Certificações nas Olimpíadas de Astronomia (2018 e 2023) e de Biotecnologia.
-
-Iniciação à pesquisa: no ecossistema de aprendizagem SESIVERSO, integrou o projeto "Métodos matemáticos para controle de incêndios florestais", sob orientação da professora Carla Renata dos Santos Sousa (agosto de 2023), aplicando modelagem matemática a um problema ambiental.
-
-Atuação profissional
-## Experiência
-
--
-
-mar. 2024 – atual · Belo Horizonte, MG
-
-### Fundador e responsável técnico
-
-CFSJ TECH
-
-Direção técnica de microempresa individual de serviços de tecnologia para pessoas físicas, profissionais autônomos e pequenas e médias empresas. O trabalho parte do diagnóstico técnico, com o objetivo de identificar a causa dos problemas antes de propor soluções seguras, eficientes e adequadas a cada cliente.
-
-- Projeto, montagem, configuração e validação de workstations e servidores, com foco em seleção de componentes, compatibilidade, gerenciamento térmico e testes de estabilidade.
-
-- Suporte técnico e infraestrutura de TI: falhas de hardware, software, sistemas operacionais, periféricos e recursos de infraestrutura.
-
-- Manutenção preventiva e corretiva de desktops, notebooks e workstations, incluindo diagnóstico, limpeza técnica, substituição de componentes e otimização de desempenho. No diagnóstico de notebooks, a prática é complementada pela participação no evento "O Segredo dos Notebooks: Do Diagnóstico ao Lucro" (João Tec Treinamentos, 10 horas, 2026).
-
-- Instalação e configuração de sistemas operacionais, programas, drivers, ferramentas de segurança, impressoras e demais recursos.
-
-- Consultoria em TI e em redes residenciais e corporativas: análise de necessidades, recomendação e dimensionamento de equipamentos e planejamento de melhorias.
-
-- Administração de NAS QNAP: usuários, permissões, volumes, RAID, compartilhamento de arquivos, rotinas de backup, acesso remoto e boas práticas de segurança.
-
--
-
-jan. 2022 – dez. 2024 · Belo Horizonte, MG
-
-### Aprendiz em Infraestrutura de TI e trainee voluntário de Tecnologias Educacionais
-
-SESI – Serviço Social da Indústria · Escola SESI General Onésimo Becker de Araújo
-
-Atuação em colaboração com as equipes de Tecnologias Educacionais e de Suporte de Informática da instituição.
-
-- Gestão de ativos e de hardware, incluindo a gestão de ciclos de carga com foco em eficiência energética e longevidade do parque computacional.
-
-- Manutenção preventiva e corretiva em ativos de hardware e software.
-
-- Suporte à integração de sistemas em laboratórios e assistência técnica à equipe de robótica Teen Wolf na FIRST LEGO League (FLL).
-
--
-
-out. 2022 – jul. 2023 · Contagem, MG
-
-### Auxiliar de tutor (estágio)
-
-codeBuddy (atual SuperGeeks)
-
-Mediação técnico-pedagógica em programa de iniciação tecnológica para jovens de 8 a 15 anos, abrangendo lógica de programação em ambiente visual (Scratch) e introdução a sistemas embarcados e microcontroladores (Arduino). Antes do estágio, concluiu o próprio curso de robótica e programação da Code Buddy, em 2022. Emprego de metodologias ativas baseadas em projetos, com adaptação da complexidade dos módulos às faixas etárias e aos níveis de proficiência dos participantes.
-
-Pesquisa e desenvolvimento
-
-## Iniciação Tecnológica em Inteligência Artificial e Visão Computacional
-
-PUC Minas · Programa de Iniciação Tecnológica (PUCTEC) · out. 2026 – atual · remoto
-
-Pesquisa e desenvolvimento em colaboração com a startup DRONECAMP, com foco em soluções de Inteligência Artificial e Visão Computacional aplicadas à inspeção de infraestruturas industriais. O projeto visa desenvolver uma solução computacional capaz de identificar, classificar e analisar não conformidades estruturais a partir de imagens obtidas por drones, contribuindo para a automação de inspeções, a manutenção preventiva e a gestão de ativos industriais.
-
-### Frentes de trabalho
-
-- Pesquisa e implementação de técnicas de Deep Learning e Visão Computacional para detecção e classificação de anomalias estruturais.
-
-- Estudo e avaliação de arquiteturas de redes neurais, incluindo YOLO e modelos baseados em Transformers.
-
-- Desenvolvimento e otimização de pipelines de treinamento, validação e inferência.
-
-- Aplicação de Transfer Learning e Fine-Tuning em conjuntos de imagens industriais.
-
-- Investigação de métodos de processamento e análise de imagens para apoiar a identificação de patologias e não conformidades.
-
-Projeto: DRONECAMP — Plataforma Inteligente de Inspeção Industrial com IA.
-
-Para fortalecer a base teórica da pesquisa, participou do evento Matemática para Machine Learning, da Sigmoidal, conduzido pelo prof. Carlos Melo (8 horas, outubro e novembro de 2026).
-
-Projetos
-## Projetos em destaque
-
-Educação e IA
-### MistakeMap
-
-Plataforma educacional com recursos de Inteligência Artificial, exemplo da conexão entre teoria e prática que orienta seus projetos.
-
-Visão computacional
-### DRONECAMP
-
-Visão computacional e aprendizado profundo para detectar, segmentar e classificar anomalias em coberturas industriais, no âmbito da Iniciação Tecnológica da PUC Minas.
-
-Robótica e IoT
-### Veículo Terrestre Não Tripulado (UGV) da classe AMR
-
-UGV acadêmico da classe AMR com navegação baseada em LiDAR e telemetria ambiental via MQTT. Ver detalhes.
-
-Hackathon
-### STARASO
-
-Projeto desenvolvido na participação no NASA International Space Apps Challenge 2026, em Belo Horizonte (14 e 15 de novembro, 20 horas), hackathon internacional promovido pela NASA com organização local do Colégio Santa Maria Minas e da PUC Minas, envolvendo pesquisa científica, desenvolvimento de software e colaboração interdisciplinar.
-
-Projeto acadêmico · PUC Minas
-## Veículo Terrestre Não Tripulado (UGV) da classe AMR (Autonomous Mobile Robot)
-
-Protótipo de UGV acadêmico, desenvolvido na disciplina Internet das Coisas I do curso de Engenharia de Computação da PUC Minas, que integra robótica móvel, navegação baseada em LiDAR e monitoramento ambiental com telemetria IoT.
-
-Vista em perspectiva: LiDAR LD14P na torre impressa em 3D.
-Vista lateral.
-Vista superior, sem o LiDAR.
-
-### Arquitetura de hardware
-
-- Plataforma de locomoção: chassi esteirado Rocket Tank, da Robocore Tecnologia (aproximadamente 175 × 152 mm e 405 g, segundo o desenho técnico do fabricante).
-
-- Controle: placa Robocore Vespa, baseada no microcontrolador ESP32.
-
-- Percepção: LiDAR rotativo LD14P, montado em torre projetada pelo autor e impressa em 3D (modelo em OpenSCAD), e sensor ambiental Bosch BME688 (temperatura, umidade, pressão e gases).
-
-- Energia: porta-baterias para células de íon de lítio no formato 18650.
-
-### Arquitetura de software
-
-- Firmware embarcado: sketches Arduino para ESP32 que controlam motores, leitura do BME688, leitura do LiDAR e a integração BME688 + LD14P, com uma versão do firmware do LiDAR estruturada em tarefas FreeRTOS.
-
-- Núcleo de navegação em C: parser do protocolo do LD14P, filtro de varredura, grade de ocupação, visualização em CSV e planejamento de trajetória pelo algoritmo A*, com camada de abstração de hardware para ESP32 e Linux e testes unitários de cada módulo.
-
-- Telemetria e dados: publicação das leituras do BME688 via MQTT e persistência em MySQL, com tabelas separadas para visualização, treinamento e inferência de modelos de IA.
-
-- Pipelines em Python: coleta, preparação de dados para Inteligência Artificial e exportação no formato do Bosch BME AI-Studio.
-
-O projeto segue em desenvolvimento; a descrição reflete o que está implementado no repositório. Código-fonte: repositório do projeto no GitHub.
+Também desenvolve projetos próprios de robótica, IoT e IA — como um veículo terrestre autônomo (UGV) e o MistakeMap — e participa de atividades de extensão e apoio à robótica educacional (CREA Jr-MG, PUC Minas, FIRST LEGO League).
 
 Competências
 ## Competências técnicas
@@ -2304,15 +2149,6 @@ Python, OpenCV, PyTorch, YOLO, FastAPI, Deep Learning, Transfer Learning e pipel
 IdiomasPortuguês (nativo) e inglês (intermediário).
 
 Em aprofundamentoFirmware para ESP32, sistemas em tempo real, fusão sensorial, LiDAR, navegação autônoma, EKF-SLAM, visão computacional e computação de alto desempenho.
-
-Extensão e liderança
-## Atividades de extensão
-
-- CREA Jr-MG, Núcleo Belo Horizonte: integrante da equipe de Projetos e Eventos.
-
-- PUC Minas: participação em projetos de extensão, como o Hub de Extensão (HUB PROEX) e o ImersãoTec.
-
-- Robótica educacional: suporte técnico à equipe Teen Wolf na FIRST LEGO League (FLL) e participação no material de formação "Primeiros Passos – UNEARTHED – Explore", da FIRST LEGO League Explore (2026), voltado à condução de atividades educacionais e ao desenvolvimento de equipes na metodologia FIRST. Participou ainda da masterclass "O Futuro é Agora", do programa Da Lousa à Robótica (RCS Educação & Tecnologia, 3 horas, 2025), sobre oportunidades e carreira docente em robótica educacional.
 
 ## Precisa de suporte técnico ou infraestrutura de TI?
 

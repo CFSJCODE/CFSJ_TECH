@@ -145,8 +145,8 @@ PAGES: dict[str, dict] = {
         "page_type": "AboutPage",
     },
     "claudio-francisco-dos-santos-junior.html": {
-        "title": "Cláudio Francisco dos Santos Júnior | Portfólio acadêmico e profissional",
-        "description": "Graduando em Engenharia de Computação pela PUC Minas, fundador da CFSJ TECH e pesquisador em IA e Visão Computacional. Formação, experiência e competências.",
+        "title": "Cláudio Francisco dos Santos Júnior | Responsável técnico da CFSJ TECH",
+        "description": "Fundador e responsável técnico da CFSJ TECH, graduando em Engenharia de Computação pela PUC Minas. Apresentação, trajetória e competências técnicas.",
         "crumb": "Cláudio Francisco dos Santos Júnior",
         "parent": "sobre.html",
         "wa": "Olá, CFSJ TECH. Vi o portfólio do Cláudio e quero uma avaliação técnica.",
