@@ -301,6 +301,9 @@ html { scrollbar-width: auto; scrollbar-color: var(--scroll-thumb) #aab7c9; }
 
 /* 4.12 FAQ */
 .faq { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s3) var(--s5); align-items: start; }
+/* Com número ímpar de perguntas, a última ficava sozinha ocupando só a metade da
+   linha, com um vão vazio do lado. Faz essa última esticar a linha toda nesse caso. */
+.faq-item:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .faq-item { border: 1px solid var(--border); border-radius: var(--r-md); background: var(--white); transition: border-color var(--dur-2) var(--ease), box-shadow var(--dur-2) var(--ease); }
 .faq-item:hover, .faq-item:focus-within { border-color: var(--cyan-700); box-shadow: var(--shadow-2); }
 .faq-item[open] { border-color: var(--cyan-700); box-shadow: var(--shadow-1); }
