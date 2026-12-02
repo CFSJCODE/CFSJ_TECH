@@ -296,7 +296,7 @@ html { scrollbar-width: auto; scrollbar-color: var(--scroll-thumb) #aab7c9; }
 .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--r-md); }
 
 /* 4.12 FAQ */
-.faq { display: grid; gap: var(--s3); }
+.faq { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s3) var(--s5); align-items: start; }
 .faq-item { border: 1px solid var(--border); border-radius: var(--r-md); background: var(--white); transition: border-color var(--dur-2) var(--ease), box-shadow var(--dur-2) var(--ease); }
 .faq-item:hover, .faq-item:focus-within { border-color: var(--cyan-700); box-shadow: var(--shadow-2); }
 .faq-item[open] { border-color: var(--cyan-700); box-shadow: var(--shadow-1); }
@@ -461,7 +461,7 @@ html { scrollbar-width: auto; scrollbar-color: var(--scroll-thumb) #aab7c9; }
 .nav-mobile-cta { display: none; }
 @media (max-width: 860px) {
   .hero-grid, .split, .split-even, .split-form, .cta-band .container { grid-template-columns: 1fr; }
-  .grid-3, .audience { grid-template-columns: 1fr; }
+  .grid-3, .audience, .faq { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr 1fr; }
   .hero-media img { aspect-ratio: 16 / 10; }
 }
