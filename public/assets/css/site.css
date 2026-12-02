@@ -688,3 +688,14 @@ h2 { letter-spacing: -.022em; }
   .cv-abnt .figure { border: 0 !important; background: none !important; }
   .cv-abnt a { text-decoration: none; }
 }
+
+/* P?gina inicial: apresenta??o e caminhos para cada p?blico. */
+@media screen {
+  .home-page .home-audience-head { margin-bottom: var(--s6); }
+  .home-page .audience .card { padding: clamp(24px, 2.5vw, 32px); }
+  .home-page .audience .card p { font-size: var(--fs-md); line-height: 1.6; }
+  .home-page .home-about { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 5vw, 64px); align-items: start; }
+  .home-page .home-about .section-head { margin-bottom: 0; }
+  .home-page .home-about-details { padding: clamp(24px, 3vw, 40px); background: var(--bg-alt); border-left: 4px solid var(--cyan-400); border-radius: 0 var(--r-lg) var(--r-lg) 0; }
+  @media (max-width: 860px) { .home-page .home-about { grid-template-columns: 1fr; gap: var(--s5); } }
+}
