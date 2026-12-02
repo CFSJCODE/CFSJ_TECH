@@ -38,6 +38,25 @@ NL = "\n"
 
 ADDRESS_LINE = ", ".join(ADDRESS_LINES)
 MAPS_URL = "https://www.google.com/maps/search/?api=1&query=" + quote(ADDRESS_LINE)
+
+_VERSION_CACHE: dict[str, str] = {}
+
+
+def file_version(rel_path: str) -> str:
+    """Hash do conteúdo atual do arquivo (não da data, como TODAY): o
+    cache-busting de site.css/site.js só muda quando o arquivo muda de
+    fato, igual ao cache-busting por hash já aplicado às imagens
+    (apply_image_cache_busting) — sem isso, duas atualizações de CSS/JS
+    no mesmo dia (já aconteceu com a vinheta de abertura) ficavam com a
+    mesma ?v=TODAY, e o navegador de quem já visitou hoje continuava
+    servindo a versão antiga do cache."""
+    if rel_path in _VERSION_CACHE:
+        return _VERSION_CACHE[rel_path]
+    digest = hashlib.sha256((PUBLIC / rel_path).read_bytes()).hexdigest()[:10]
+    _VERSION_CACHE[rel_path] = digest
+    return digest
+
+
 OG_IMAGE = BASE + "og-image.png"
 GOOGLE_VERIFICATION = "qpdubDpjluAAwqTiNbh7W0tYYKwAMb3COZQ6ntawjfA"
 CSP = (
@@ -470,8 +489,8 @@ def head(name: str, body: str) -> str:
         '  <link rel="apple-touch-icon" href="apple-touch-icon.png">',
         '  <link rel="manifest" href="manifest.webmanifest">',
         '  <link rel="alternate" type="text/plain" href="llms.txt" title="Resumo do site para modelos de linguagem">',
-        f'  <link rel="stylesheet" href="assets/css/site.css?v={TODAY}">',
-        f'  <script src="assets/js/site.js?v={TODAY}" defer></script>',
+        f'  <link rel="stylesheet" href="assets/css/site.css?v={file_version("assets/css/site.css")}">',
+        f'  <script src="assets/js/site.js?v={file_version("assets/js/site.js")}" defer></script>',
     ]
     if not redirect and name not in ("404.html", "500.html"):
         out.append('  <script type="application/ld+json">')
