@@ -479,7 +479,7 @@ html { scrollbar-width: auto; scrollbar-color: var(--scroll-thumb) #aab7c9; }
 }
 @media print {
   @page { size: A4; margin: 14mm 14mm 16mm; }
-  .site-header, .whatsapp-fab, .site-footer, .breadcrumbs, .cta-band, .no-print, .icon-sprite { display: none !important; }
+  .site-header, .whatsapp-fab, .site-footer, .breadcrumbs, .cta-band, .no-print, .icon-sprite, .hero::after, .page-header::after { display: none !important; }
   html, body { color: #000; background: #fff; font-size: 10.5pt; }
   .surface-dark, .section, .section-alt, .page-header, .hero { --bg: #fff; --bg-alt: #fff; --text: #0e1a26; --text-muted: #333; --link: #00566e; --border: #ccd5dd; background: #fff !important; color: #0e1a26 !important; }
   .section, .page-header { padding-block: 10pt !important; }
@@ -564,7 +564,13 @@ h2 { letter-spacing: -.022em; }
 .problem-list a::after { content: " →"; color: var(--cyan-700); }
 .problem-list a:hover { color: var(--cyan-700); }
 .section-head h2 { max-width: 24ch; }
-.page-header { background: radial-gradient(900px 420px at 90% -20%, rgba(2, 199, 251, .12), transparent 60%), var(--navy-950); }
+.page-header { position: relative; overflow: hidden; background: radial-gradient(900px 420px at 90% -20%, rgba(2, 199, 251, .12), transparent 60%), radial-gradient(640px 360px at 25% 130%, rgba(2, 199, 251, .07), transparent 65%), var(--navy-950); }
+/* O cabeçalho escuro das páginas internas ficava com texto só de um lado e um
+   grande vazio liso do outro. Reaproveita o mesmo padrão de grade sutil já usado
+   no herói da home (.hero::after), preenchendo esse espaço com textura de marca
+   em vez de deixá-lo vazio, sem depender de foto/conteúdo específico de cada página. */
+.page-header::after { content: ""; position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(rgba(2, 199, 251, .07) 1px, transparent 1px), linear-gradient(90deg, rgba(2, 199, 251, .07) 1px, transparent 1px); background-size: 48px 48px; mask-image: linear-gradient(90deg, transparent 38%, #000 100%); -webkit-mask-image: linear-gradient(90deg, transparent 38%, #000 100%); }
+.page-header > .container { position: relative; z-index: 1; }
 @media (max-width: 860px) {
   .trust-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .trust-grid > div:nth-child(3) { border-left: 0; }
