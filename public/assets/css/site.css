@@ -294,8 +294,10 @@ address { font-style: normal; }
 
 /* 4.14 Figuras */
 .figure { margin: 0; display: flex; flex-direction: column; border-radius: var(--r-lg); overflow: hidden; border: 1px solid var(--border); background: var(--bg-alt); }
-.figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.figure img { width: 100%; }
 .figure figcaption { padding: var(--s3) var(--s4); font-size: var(--fs-xs); color: var(--text-muted); }
+/* Grades de fotos de prova com proporções naturais diferentes: alinha ao topo em vez de esticar o cartão (sem recortar nem esticar a foto) */
+.proof-grid { align-items: start; }
 .proof-seal { display: inline-block; margin-top: 4px; font-size: var(--fs-xs); color: var(--text-muted); }
 
 /* 4.15 Nota de transparência */
