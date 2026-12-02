@@ -92,6 +92,8 @@ def main() -> int:
     descs: dict[str, str] = {}
     for html_file in sorted(PUBLIC.glob("*.html")):
         name = html_file.name
+        if re.fullmatch(r"google[0-9a-f]+\.html", name):
+            continue  # arquivo de verificação do Search Console, não é uma página real
         text = html_file.read_text(encoding="utf-8")
         p = PageParser()
         p.feed(text)

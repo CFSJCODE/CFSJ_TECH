@@ -621,21 +621,19 @@ h2 { letter-spacing: -.022em; }
 /* Currículo impresso (Ctrl+P / salvar como PDF) segundo a formatação da ABNT (NBR 14724):
    A4, margens 3 cm (superior e esquerda) e 2 cm (inferior e direita), Times New Roman 12,
    espaçamento 1,5, corpo justificado com recuo de 1,25 cm, títulos à esquerda em negrito,
-   legendas e notas em tamanho menor. A tela não muda. */
-/* Portfólio na tela, também no padrão ABNT: Times New Roman 12 pt, espaçamento 1,5,
-   texto corrido justificado com recuo de 1,25 cm e títulos em negrito. Cabeçalho e rodapé
-   do site mantêm o estilo do site. */
-.cv-abnt, .cv-abnt h1, .cv-abnt h2, .cv-abnt h3, .cv-abnt h4, .cv-abnt p, .cv-abnt li, .cv-abnt figcaption, .cv-abnt .lead, .cv-abnt .card-tag, .cv-abnt .eyebrow, .cv-abnt .timeline-date, .cv-abnt .timeline-org, .cv-abnt .btn { font-family: "Times New Roman", Times, serif; }
-.cv-abnt h1, .cv-abnt h2, .cv-abnt h3, .cv-abnt h4 { font-weight: 700; text-align: left; letter-spacing: 0; }
-.cv-abnt p, .cv-abnt li, .cv-abnt .lead, .cv-abnt .section-head p { font-size: 12pt; line-height: 1.5; }
-.cv-abnt p, .cv-abnt .lead, .cv-abnt .section-head p { text-align: justify; text-indent: 1.25cm; hyphens: auto; -webkit-hyphens: auto; }
-.cv-abnt li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
-.cv-abnt .timeline-date, .cv-abnt .timeline-org, .cv-abnt .proof-note, .cv-abnt figcaption, .cv-abnt .export-box p { text-indent: 0; text-align: left; }
-.cv-abnt figcaption, .cv-abnt .proof-note { font-size: 10pt; line-height: 1.3; }
+   legendas e notas em tamanho menor. Só na impressão/PDF: na tela, a página usa a mesma
+   fonte e tipografia do resto do site. */
 
 @page abnt { size: A4; margin: 3cm 2cm 2cm 3cm; }
 @media print {
   body:has(.cv-abnt) { page: abnt; }
+  .cv-abnt, .cv-abnt h1, .cv-abnt h2, .cv-abnt h3, .cv-abnt h4, .cv-abnt p, .cv-abnt li, .cv-abnt figcaption, .cv-abnt .lead, .cv-abnt .card-tag, .cv-abnt .eyebrow, .cv-abnt .timeline-date, .cv-abnt .timeline-org, .cv-abnt .btn { font-family: "Times New Roman", Times, serif; }
+  .cv-abnt h1, .cv-abnt h2, .cv-abnt h3, .cv-abnt h4 { font-weight: 700; text-align: left; letter-spacing: 0; }
+  .cv-abnt p, .cv-abnt li, .cv-abnt .lead, .cv-abnt .section-head p { font-size: 12pt; line-height: 1.5; }
+  .cv-abnt p, .cv-abnt .lead, .cv-abnt .section-head p { text-align: justify; text-indent: 1.25cm; hyphens: auto; -webkit-hyphens: auto; }
+  .cv-abnt li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  .cv-abnt .timeline-date, .cv-abnt .timeline-org, .cv-abnt .proof-note, .cv-abnt figcaption, .cv-abnt .export-box p { text-indent: 0; text-align: left; }
+  .cv-abnt figcaption, .cv-abnt .proof-note { font-size: 10pt; line-height: 1.3; }
   .cv-abnt .profile-tags li { opacity: 1 !important; }
   .cv-abnt .founder-photo { border: 0 !important; box-shadow: none !important; }
   .cv-abnt, .cv-abnt * { font-family: "Times New Roman", Times, serif !important; color: #000 !important; }
