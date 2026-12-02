@@ -18,6 +18,10 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+      - name: Verificar que public/ corresponde a content/
+        run: |
+          python scripts/build_site.py
+          git diff --exit-code -- public || (echo "::error::public/ está dessincronizado de content/ — rode 'python scripts/build_site.py' e commite o resultado." && exit 1)
       - name: Validar páginas, JSON-LD e afirmações proibidas
         run: python scripts/validate_site.py
       - name: Testar a função do formulário

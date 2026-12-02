@@ -29,6 +29,7 @@ from site_data import (  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
+CONTENT = ROOT / "content"
 CONFIG = json.loads((ROOT / "site.config.json").read_text(encoding="utf-8"))
 BASE = CONFIG["site_url"].rstrip("/") + "/"
 CLEAN_URLS = bool(CONFIG.get("clean_urls"))
@@ -94,6 +95,8 @@ PAGES: dict[str, dict] = {
         "crumb": None,
         "wa": "Olá, CFSJ TECH. Quero solicitar uma avaliação técnica.",
         "nav": "index.html",
+        "content": "home/index.html",
+        "intro": True,
     },
     "solucoes.html": {
         "title": "Soluções de TI para empresas e residências em BH | CFSJ TECH",
@@ -102,6 +105,7 @@ PAGES: dict[str, dict] = {
         "wa": "Olá, CFSJ TECH. Quero saber qual solução atende o meu caso.",
         "nav": "solucoes",
         "page_type": "CollectionPage",
+        "content": "solucoes/solucoes.html",
     },
     "para-empresas.html": {
         "title": "TI para pequenas e médias empresas em Belo Horizonte | CFSJ TECH",
@@ -109,6 +113,7 @@ PAGES: dict[str, dict] = {
         "crumb": "Para empresas",
         "wa": "Olá, CFSJ TECH. Quero conversar sobre a TI da minha empresa.",
         "nav": "para-empresas.html",
+        "content": "publico/para-empresas.html",
     },
     "para-residencias.html": {
         "title": "Suporte técnico para residências e profissionais em BH | CFSJ TECH",
@@ -116,6 +121,7 @@ PAGES: dict[str, dict] = {
         "crumb": "Residências e profissionais",
         "wa": "Olá, CFSJ TECH. Preciso de ajuda com meu computador ou minha rede.",
         "nav": "para-residencias.html",
+        "content": "publico/para-residencias.html",
     },
     "projetos.html": {
         "title": "Projetos e bancada: como trabalhamos na prática | CFSJ TECH",
@@ -123,6 +129,7 @@ PAGES: dict[str, dict] = {
         "crumb": "Projetos e bancada",
         "wa": "Olá, CFSJ TECH. Vi a página de projetos e quero uma avaliação.",
         "nav": "projetos.html",
+        "content": "projetos/projetos.html",
     },
     "conhecimento.html": {
         "title": "Central de conhecimento em TI | CFSJ TECH",
@@ -131,6 +138,7 @@ PAGES: dict[str, dict] = {
         "wa": "Olá, CFSJ TECH. Tenho uma dúvida técnica.",
         "nav": "conhecimento",
         "page_type": "CollectionPage",
+        "content": "conhecimento/conhecimento.html",
     },
     "diagnostico.html": {
         "title": "Diagnóstico guiado: PC sem vídeo, aquecendo ou lento | CFSJ TECH",
@@ -139,6 +147,7 @@ PAGES: dict[str, dict] = {
         "parent": "conhecimento.html",
         "wa": "Olá, CFSJ TECH. Meu equipamento está com um problema e quero uma avaliação.",
         "nav": "conhecimento",
+        "content": "conhecimento/diagnostico.html",
     },
     "perguntas-frequentes.html": {
         "title": "Perguntas frequentes sobre o atendimento | CFSJ TECH",
@@ -148,6 +157,7 @@ PAGES: dict[str, dict] = {
         "wa": "Olá, CFSJ TECH. Tenho uma dúvida sobre o atendimento.",
         "nav": "conhecimento",
         "faq": True,
+        "content": "conhecimento/perguntas-frequentes.html",
     },
     "qnap-nas.html": {
         "title": "Configuração de NAS QNAP em Belo Horizonte | CFSJ TECH",
@@ -158,6 +168,7 @@ PAGES: dict[str, dict] = {
         "wa": "Olá, CFSJ TECH. Quero atendimento para NAS QNAP.",
         "nav": "solucoes",
         "service": ("Instalação e configuração de NAS QNAP", "Configuração de armazenamento em rede (NAS)"),
+        "content": "projetos/qnap-nas.html",
     },
     "sobre.html": {
         "title": "Sobre a CFSJ TECH: método, responsável e como verificar",
@@ -166,6 +177,7 @@ PAGES: dict[str, dict] = {
         "wa": "Olá, CFSJ TECH. Quero conhecer melhor o atendimento.",
         "nav": "sobre.html",
         "page_type": "AboutPage",
+        "content": "institucional/sobre.html",
     },
     "claudio-francisco-dos-santos-junior.html": {
         "title": "Cláudio Francisco dos Santos Júnior | Responsável técnico da CFSJ TECH",
@@ -175,6 +187,7 @@ PAGES: dict[str, dict] = {
         "wa": "Olá, CFSJ TECH. Vi o portfólio do Cláudio e quero uma avaliação técnica.",
         "nav": "sobre.html",
         "page_type": "ProfilePage",
+        "content": "institucional/claudio-francisco-dos-santos-junior.html",
     },
     "contato.html": {
         "title": "Solicitar avaliação técnica | CFSJ TECH",
@@ -184,6 +197,7 @@ PAGES: dict[str, dict] = {
         "nav": "contato.html",
         "page_type": "ContactPage",
         "no_fab": True,
+        "content": "institucional/contato.html",
     },
     "privacidade.html": {
         "title": "Política de privacidade | CFSJ TECH",
@@ -191,6 +205,7 @@ PAGES: dict[str, dict] = {
         "crumb": "Privacidade",
         "wa": "Olá, CFSJ TECH. Tenho uma dúvida sobre meus dados pessoais.",
             "robots": "noindex, follow",  # rascunho até o preenchimento dos dados e revisão jurídica
+        "content": "legal/privacidade.html",
     },
     "termos-de-uso.html": {
         "title": "Termos de uso do site | CFSJ TECH",
@@ -198,6 +213,7 @@ PAGES: dict[str, dict] = {
         "crumb": "Termos de uso",
         "wa": "Olá, CFSJ TECH. Tenho uma dúvida sobre os termos do site.",
             "robots": "noindex, follow",  # rascunho até o preenchimento dos dados e revisão jurídica
+        "content": "legal/termos-de-uso.html",
     },
     "links.html": {
         "title": "CFSJ TECH | Links do Instagram",
@@ -206,6 +222,8 @@ PAGES: dict[str, dict] = {
         "robots": "noindex, follow",
         "wa": "Olá, CFSJ TECH. Vim pelo Instagram e quero uma avaliação técnica.",
         "bare": True,
+        "body_class": "surface-dark",
+        "content": "sistema/links.html",
     },
     "404.html": {
         "title": "Página não encontrada | CFSJ TECH",
@@ -214,6 +232,7 @@ PAGES: dict[str, dict] = {
         "robots": "noindex, nofollow",
         "base": True,
         "wa": "Olá, CFSJ TECH. Quero solicitar uma avaliação técnica.",
+        "content": "sistema/404.html",
     },
     "500.html": {
         "title": "Erro temporário | CFSJ TECH",
@@ -222,6 +241,7 @@ PAGES: dict[str, dict] = {
         "robots": "noindex, nofollow",
         "base": True,
         "wa": "Olá, CFSJ TECH. Quero solicitar uma avaliação técnica.",
+        "content": "sistema/500.html",
     },
 }
 
@@ -257,6 +277,7 @@ for _a in ARTICLES:
         "nav": "conhecimento",
         "article": _a,
         "og_type": "article",
+        "content": f"conhecimento/{_a['slug']}.html",
     }
 
 
@@ -810,6 +831,28 @@ MAIN
 </html>
 """
 
+BARE_SKELETON = """<!doctype html>
+<html lang="pt-BR">
+<head>
+</head>
+<body>
+MAIN
+</body>
+</html>
+"""
+
+
+def abertura() -> str:
+    return """  <div class="abertura" data-abertura aria-hidden="true">
+    <div class="abertura-marca">
+      <img src="assets/images/logo-96.webp" alt="" width="64" height="64">
+      <strong>CFSJ TECH</strong>
+      <span class="abertura-tagline">Infraestrutura e suporte em TI</span>
+    </div>
+    <button class="abertura-pular" type="button" data-abertura-pular tabindex="-1">Pular abertura</button>
+  </div>
+"""
+
 
 def redirect_page(target: str) -> str:
     return f"""<!doctype html>
@@ -881,10 +924,19 @@ def build_page(name: str) -> None:
         path.write_text(text, encoding="utf-8")
         return
     cfg = PAGES[name]
+    skeleton = BARE_SKELETON if cfg.get("bare") else SKELETON
     if cfg.get("solution"):
         main = solution_main(SOLUTION_BY_SLUG[cfg["solution"]])
-        text = path.read_text(encoding="utf-8") if path.exists() else SKELETON.replace("MAIN", main)
-        text = re.sub(r"  <main[^>]*>.*?</main>", lambda m: main, text, count=1, flags=re.S)
+        text = skeleton.replace("MAIN", main)
+    elif cfg.get("content"):
+        content_path = CONTENT / cfg["content"]
+        if not content_path.exists():
+            print(f"Aviso: {content_path} não existe")
+            return
+        main = "  " + content_path.read_text(encoding="utf-8").rstrip("\n")
+        text = skeleton.replace("MAIN", main)
+        if cfg.get("body_class"):
+            text = text.replace("<body>", f'<body class="{cfg["body_class"]}">', 1)
     else:
         if not path.exists():
             print(f"Aviso: {name} não existe")
@@ -904,6 +956,8 @@ def build_page(name: str) -> None:
             text = re.sub(r'<a class="whatsapp-fab".*?</a>', lambda m: fab(name), text, count=1, flags=re.S)
     text = re.sub(r'href="assets/icons\.svg#', 'href="#', text)
     text = inject_sprite(text)
+    if cfg.get("intro"):
+        text = re.sub(r'(\n)(\s*<a class="skip-link")', lambda m: m.group(1) + abertura() + m.group(2), text, count=1)
     body = text
     text = re.sub(r"<head>.*?</head>", lambda m: head(name, body), text, count=1, flags=re.S)
     path.write_text(text, encoding="utf-8")

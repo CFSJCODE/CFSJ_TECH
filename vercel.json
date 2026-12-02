@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "python3 scripts/minify_assets.py",
+  "buildCommand": "python3 scripts/build_site.py && python3 scripts/minify_assets.py",
   "outputDirectory": "public",
   "installCommand": "",
   "framework": null,
