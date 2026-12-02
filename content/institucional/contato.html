@@ -1,0 +1,83 @@
+<main id="conteudo">
+<section class="page-header surface-dark">
+  <div class="container">
+    <span class="eyebrow">Contato</span>
+    <h1>Solicitar avaliação técnica</h1>
+    <p class="lead">Conte o que precisa ser resolvido. A CFSJ TECH responde pelo contato que você informar e combina a avaliação. O orçamento vem antes de qualquer serviço.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split split-form">
+    <form class="form" data-contact-form novalidate aria-labelledby="form-titulo" aria-describedby="form-nota">
+      <h2 id="form-titulo" class="h3">Seu pedido</h2>
+      <fieldset class="field choice-group" data-field="perfil">
+        <legend>Você é</legend>
+        <label class="choice"><input type="radio" name="perfil" value="Empresa" required><span>Empresa</span></label>
+        <label class="choice"><input type="radio" name="perfil" value="Residência"><span>Residência</span></label>
+        <label class="choice"><input type="radio" name="perfil" value="Profissional"><span>Profissional</span></label>
+        <p class="field-error" id="erro-perfil" data-error-for="perfil"></p>
+      </fieldset>
+      <div class="field">
+        <label for="f-nome">Nome</label>
+        <input id="f-nome" type="text" name="nome" autocomplete="name" maxlength="80" required aria-describedby="erro-nome">
+        <p class="field-error" id="erro-nome" data-error-for="nome"></p>
+      </div>
+      <div class="field">
+        <label for="f-contato">WhatsApp ou e-mail para retorno</label>
+        <input id="f-contato" type="text" name="contato" autocomplete="tel" maxlength="120" required aria-describedby="dica-contato erro-contato">
+        <p class="hint" id="dica-contato">Ex.: (31) 9xxxx-xxxx ou seu@email.com</p>
+        <p class="field-error" id="erro-contato" data-error-for="contato"></p>
+      </div>
+      <div class="field">
+        <label for="f-tipo">Assunto</label>
+        <select id="f-tipo" name="tipo" required aria-describedby="erro-tipo">
+          <option value="">Selecione</option>
+          <option>Infraestrutura e cabeamento</option>
+          <option>Redes e Wi-Fi</option>
+          <option>Servidores e NAS</option>
+          <option>Backup e proteção de dados</option>
+          <option>Segurança de rede e CFTV</option>
+          <option>Computadores e workstations</option>
+          <option>Suporte e manutenção</option>
+          <option>Energia e nobreak</option>
+          <option>Ainda não sei</option>
+        </select>
+        <p class="field-error" id="erro-tipo" data-error-for="tipo"></p>
+      </div>
+      <div class="field">
+        <label for="f-msg">O que está acontecendo ou o que você precisa</label>
+        <textarea id="f-msg" name="mensagem" rows="5" maxlength="2000" required aria-describedby="dica-msg erro-msg"></textarea>
+        <p class="hint" id="dica-msg">Equipamento, sintoma e desde quando. Para empresas, também o tamanho da equipe.</p>
+        <p class="field-error" id="erro-msg" data-error-for="mensagem"></p>
+      </div>
+      <div class="form-honeypot" aria-hidden="true"><label for="f-site">Não preencha este campo</label><input id="f-site" type="text" name="site" tabindex="-1" autocomplete="off"></div>
+      <div class="actions">
+        <button class="btn btn-primary" type="submit" data-submit>Enviar pedido</button>
+        <button class="btn btn-secondary" type="button" data-whatsapp-send>Prefiro enviar pelo WhatsApp</button>
+      </div>
+      <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+      <p class="form-note" id="form-nota">"Enviar pedido" manda os dados por e-mail para a CFSJ TECH. "Prefiro enviar pelo WhatsApp" abre a conversa com a mensagem pronta. Os dados são usados só para responder ao seu pedido. Veja a <a href="privacidade.html">política de privacidade</a>.</p>
+    </form>
+
+    <div class="stack-lg">
+      <div class="channel">
+        <h2>WhatsApp</h2>
+        <p>Canal principal de atendimento.</p>
+        <a href="https://wa.me/5531997697561?text=Ol%C3%A1%2C%20CFSJ%20TECH.%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica." target="_blank" rel="noopener noreferrer" data-cta="whatsapp" data-label="contato">(31) 99769-7561</a>
+      </div>
+      <div class="channel">
+        <h2>Instagram</h2>
+        <p>Mensagem pelo Direct do perfil.</p>
+        <a href="https://ig.me/m/cfsj.tech" target="_blank" rel="noopener noreferrer" data-cta="instagram" data-label="direct-contato">Enviar Direct para @cfsj.tech</a>
+      </div>
+      <div class="channel">
+        <h2>Atendimento presencial</h2>
+        <address>R. João Alexandre Píres, 730<br>Milionários, Belo Horizonte, MG<br>CEP 30620-080</address>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Jo%C3%A3o%20Alexandre%20P%C3%ADres%2C%20730%2C%20Milion%C3%A1rios%2C%20Belo%20Horizonte%2C%20MG%2C%20CEP%2030620-080" target="_blank" rel="noopener noreferrer" data-cta="mapa" data-label="contato">Abrir no mapa</a>
+      </div>
+      <div class="note"><strong>O que acontece depois</strong>A CFSJ TECH responde pelo contato informado, tira dúvidas e combina a avaliação técnica. A proposta com o orçamento vem antes de qualquer execução.</div>
+    </div>
+  </div>
+</section>
+  </main>

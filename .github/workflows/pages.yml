@@ -33,6 +33,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Build site from content/
+        run: python scripts/build_site.py
+
       - name: Validate site
         run: python scripts/validate_site.py
 

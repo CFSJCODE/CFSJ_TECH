@@ -5,10 +5,11 @@ Este projeto é institucional e contém marca, textos e fotografias da CFSJ TECH
 ## Fluxo recomendado
 
 1. Crie uma branch a partir de `main`.
-2. Faça alterações pequenas, coesas e revisáveis.
-3. Valide localmente com:
+2. Faça alterações pequenas, coesas e revisáveis. O conteúdo de cada página hand-authored vive em `content/<categoria>/<pagina>.html`; **não edite `public/*.html` diretamente** — é saída gerada e qualquer edição manual se perde na próxima build.
+3. Depois de editar `content/`, gere e valide localmente com:
 
 ```bash
+python scripts/build_site.py     # regenera public/ a partir de content/
 python scripts/validate_site.py
 ```
 
@@ -37,6 +38,7 @@ chore: atualiza arquivos auxiliares do repositório
 
 - Não adicionar credenciais, tokens, chaves de API ou dados sensíveis.
 - Não quebrar rotas locais entre páginas.
+- Comitar `content/` e o `public/` resultante da build juntos; o CI de qualidade falha se estiverem dessincronizados.
 - Manter `title` e `meta description` em páginas novas.
 - Usar textos alternativos em imagens relevantes.
 - Evitar dependências externas desnecessárias.

@@ -43,9 +43,10 @@ python -m http.server -d public  # pré-visualização local em http://localhost
 ```
 
 - O conteúdo das 8 páginas de soluções e os dados da empresa ficam em `scripts/site_data.py`.
-- O conteúdo das demais páginas fica dentro de `<main>` no HTML. O resto é gerado: não edite cabeçalho, rodapé ou `<head>` à mão; altere `scripts/build_site.py`.
+- O conteúdo das demais páginas fica em `content/<categoria>/<pagina>.html` (só o fragmento `<main>`). **Edite ali, nunca em `public/*.html`** — `public/` é saída gerada e qualquer edição direta se perde na próxima build. O resto (cabeçalho, rodapé, `<head>`) é gerado: para mudar, altere `scripts/build_site.py`.
 - O endereço público fica em `site.config.json`.
 - `scripts/minify_assets.py` só roda no deploy.
+- O CI de qualidade falha se `public/` estiver dessincronizado de `content/`; sempre rode `build_site.py` e comite o resultado em `public/` junto com a mudança em `content/`.
 
 ## Regras de conteúdo
 
