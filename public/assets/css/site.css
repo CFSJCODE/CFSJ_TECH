@@ -375,11 +375,11 @@ address { font-style: normal; }
    Coreografia baseada na OpeningSequence do app MistakeMap (mesma empresa):
    símbolo entra com leve "bounce", nome e frase em cascata (como no app),
    fica parado e bem legível por quase 1s (tempo real para notar e
-   apreciar a marca, não um instante) e então some com um fade longo e
-   suave (sem revelação circular nem anel, para não parecer um corte
-   abrupto/"piscada"). Duração total: ~2900ms (ver timerSaida/transição
-   de saída em site.js). */
-.abertura { display: none; position: fixed; inset: 0; z-index: 500; grid-template-rows: 1fr; place-items: center; gap: var(--s4); background: radial-gradient(900px 520px at 50% 32%, rgba(2, 199, 251, .16), transparent 65%), var(--navy-950); cursor: pointer; transition: opacity 700ms var(--ease); }
+   apreciar a marca, não um instante) e então se dissolve devagar (fade
+   + leve "respiro" de escala, sem revelação circular nem anel, para não
+   parecer um corte abrupto/"piscada"). Duração total: ~3100ms (ver
+   timerSaida/transição de saída em site.js). */
+.abertura { display: none; position: fixed; inset: 0; z-index: 500; grid-template-rows: 1fr; place-items: center; gap: var(--s4); background: radial-gradient(900px 520px at 50% 32%, rgba(2, 199, 251, .16), transparent 65%), var(--navy-950); cursor: pointer; transition: opacity 900ms cubic-bezier(.4, 0, .2, 1), transform 900ms cubic-bezier(.4, 0, .2, 1); }
 .abertura.is-ativa { display: grid; }
 .abertura-marca { position: relative; display: grid; justify-items: center; gap: var(--s3); }
 .abertura-marca > * { opacity: 0; }
@@ -393,7 +393,7 @@ address { font-style: normal; }
 .abertura-tagline { font-size: var(--fs-sm); color: var(--gray-300); }
 .abertura-pular { position: absolute; right: var(--s4); bottom: var(--s4); min-height: 44px; padding: 8px 16px; border: 1px solid rgba(200, 214, 226, .35); border-radius: var(--r-md); background: transparent; color: var(--gray-300); font: inherit; font-size: var(--fs-sm); cursor: pointer; transition: border-color var(--dur-1) var(--ease), color var(--dur-1) var(--ease); }
 .abertura-pular:hover, .abertura-pular:focus-visible { border-color: var(--cyan-400); color: var(--cyan-400); }
-.abertura.is-saindo { opacity: 0; }
+.abertura.is-saindo { opacity: 0; transform: scale(1.04); }
 @media (prefers-reduced-motion: reduce) { .abertura { display: none !important; } }
 
 /* 5. Páginas -------------------------------------------------------------- */

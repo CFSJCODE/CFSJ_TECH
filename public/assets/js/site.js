@@ -163,13 +163,14 @@
      a página já está montada por baixo; isto é só uma camada visual por
      cima, removida do DOM ao final. Uma vez por sessão (aba), pulável a
      qualquer momento (clique em qualquer ponto, tecla ou rolagem) e
-     desligada com redução de movimento. Duração total de ~2900ms: a marca
+     desligada com redução de movimento. Duração total de ~3100ms: a marca
      entra e se acomoda nos primeiros ~1210ms, fica parada e bem legível
      por quase 1s (~990ms, tempo real de perceber e apreciar a marca,
-     não um instante) e então some com um fade longo e suave (700ms, sem
-     revelação circular nem anel — efeito removido a pedido do Cláudio),
-     para não parecer uma "piscada" abrupta nem uma tentativa de esconder
-     o carregamento do site — é só um efeito de apresentação. */
+     não um instante) e então se dissolve bem devagar (900ms de fade +
+     leve escala, sem revelação circular nem anel — efeito removido a
+     pedido do Cláudio), para não parecer uma "piscada" abrupta nem uma
+     tentativa de esconder o carregamento do site — é só um efeito de
+     apresentação. */
   var abertura = document.querySelector('[data-abertura]');
   if (abertura) {
     var jaViu = false;
@@ -192,7 +193,7 @@
     saiuDaAbertura = true;
     window.clearTimeout(timerSaida);
     abertura.classList.add('is-saindo');
-    window.setTimeout(function () { abertura.remove(); }, 700);
+    window.setTimeout(function () { abertura.remove(); }, 900);
   }
 
   /* 5. Formulário de contato ---------------------------------------------- */
