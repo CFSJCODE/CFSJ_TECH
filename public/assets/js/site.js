@@ -228,6 +228,7 @@
     tipo: 'Escolha o assunto.',
     mensagem: 'Descreva o que está acontecendo ou o que você precisa.'
   };
+  var touched = {};
   function value(name) {
     var el = form.elements[name];
     if (!el) return '';
@@ -238,16 +239,32 @@
     var holder = form.querySelector('[data-error-for="' + name + '"]');
     if (holder) holder.textContent = text || '';
     var el = form.elements[name];
-    if (el && !(el instanceof RadioNodeList)) {
-      if (text) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid');
+    if (el) {
+      var controls = el instanceof RadioNodeList ? el : [el];
+      Array.prototype.forEach.call(controls, function (control) {
+        if (text) control.setAttribute('aria-invalid', 'true');
+        else control.removeAttribute('aria-invalid');
+      });
     }
+  }
+  function validateField(name) {
+    var input = value(name);
+    var message = '';
+    if (!input) message = messages[name];
+    else if (name === 'contato') {
+      var email = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input);
+      var digits = input.replace(/\D/g, '');
+      if (!email && !/^\+?[\d\s().-]+$/.test(input)) message = 'Informe um e-mail válido ou um WhatsApp com DDD.';
+      else if (!email && (digits.length < 10 || digits.length > 13)) message = 'Informe um WhatsApp com DDD ou um e-mail válido.';
+    }
+    setError(name, message);
+    return !message;
   }
   function validate() {
     var firstInvalid = null;
     Object.keys(messages).forEach(function (name) {
-      var ok = value(name).length > 0;
-      if (name === 'contato' && ok) ok = /@|\d{8,}/.test(value(name).replace(/\D(?=\d)/g, ''));
-      setError(name, ok ? '' : messages[name]);
+      touched[name] = true;
+      var ok = validateField(name);
       if (!ok && !firstInvalid) firstInvalid = name;
     });
     if (firstInvalid) {
@@ -284,7 +301,21 @@
   form.addEventListener('input', function (event) {
     if (!started) { started = true; track('form_start', { form: 'contato' }); }
     var name = event.target.name;
-    if (name && messages[name] && value(name)) setError(name, '');
+    if (name && touched[name] && messages[name]) validateField(name);
+  });
+  form.addEventListener('focusout', function (event) {
+    var name = event.target.name;
+    if (name && messages[name] && name !== 'perfil' && name !== 'tipo') {
+      touched[name] = true;
+      validateField(name);
+    }
+  });
+  form.addEventListener('change', function (event) {
+    var name = event.target.name;
+    if (name && messages[name]) {
+      touched[name] = true;
+      validateField(name);
+    }
   });
   if (form.tipo) {
     form.tipo.addEventListener('change', function () { track('service_select', { service: form.tipo.value, source: 'formulario' }); });
@@ -293,8 +324,8 @@
   var whatsappButton = form.querySelector('[data-whatsapp-send]');
   if (whatsappButton) {
     whatsappButton.addEventListener('click', function () {
-      if (!value('nome') || !value('mensagem')) {
-        validate();
+      if (!validate()) {
+        showStatus('error', 'Confira os campos destacados.');
         return;
       }
       track('whatsapp_click', { cta_label: 'formulario' });
@@ -334,6 +365,7 @@
       return response.json().catch(function () { return {}; }).then(function (result) {
         if (response.ok && result.ok) {
           form.reset();
+          Object.keys(messages).forEach(function (name) { touched[name] = false; setError(name, ''); });
           track('generate_lead', { form: 'contato', service: data.tipo || '', profile: data.perfil || '' });
           showStatus('success', 'Pedido enviado. A CFSJ TECH vai responder pelo contato que você informou.');
         } else {
