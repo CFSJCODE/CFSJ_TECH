@@ -250,6 +250,8 @@ Soluções
 
 Da rede ao computador, do backup à energia. Cada solução tem uma página com o problema, a forma de resolver, o escopo (o que a CFSJ TECH executa e o que depende de parceiro habilitado) e as perguntas mais comuns.
 
+Solicitar avaliação técnica
+
 ## Todas as soluções
 
 ### Infraestrutura e cabeamento
@@ -1912,6 +1914,8 @@ Projetos e bancada
 
 Fotos reais de atendimentos, método e ferramentas. Estudos de caso com nome de cliente só são publicados com autorização, e as fotos nunca mostram dados de clientes.
 
+Solicitar avaliação técnica
+
 Registros de bancada
 ## Antes de montar, conferir
 
@@ -1991,6 +1995,8 @@ Sobre a CFSJ TECH
 # Uma empresa de tecnologia que começa pelo diagnóstico.
 
 A CFSJ TECH é uma empresa de tecnologia de Belo Horizonte que atende empresas, profissionais e residências com infraestrutura de TI, redes, servidores e armazenamento, backup, segurança, computadores, suporte e energia.
+
+Solicitar avaliação técnica
 
 Posicionamento
 
@@ -2175,6 +2181,8 @@ Perguntas frequentes
 
 Quem é a CFSJ TECH, onde atende, como funciona a avaliação, orçamento, atendimento a empresas, manutenção, escopo e parceiros.
 
+Solicitar avaliação técnica
+
 ## Sobre a CFSJ TECH
 
 ### Quem é a CFSJ TECH?
@@ -2246,6 +2254,8 @@ Diagnóstico guiado
 # Comece pelo sintoma.
 
 Escolha a situação mais parecida com a sua. Cada uma traz hipóteses comuns e o que informar no pedido para acelerar a avaliação.
+
+Solicitar avaliação técnica
 
 Importante
 Um sintoma pode ter mais de uma causa. As orientações abaixo são hipóteses; o diagnóstico só é fechado depois dos testes no equipamento.
@@ -2337,6 +2347,8 @@ Central de conhecimento
 # Guias para entender o problema antes de gastar.
 
 Explicações sem jargão, escritas a partir do dia a dia da bancada. Elas ajudam a levantar hipóteses; o diagnóstico definitivo depende da avaliação do equipamento.
+
+Começar pelo sintoma
 
 ## Guias
 
