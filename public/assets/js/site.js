@@ -162,9 +162,10 @@
      Só existe no HTML da home. Nunca atrasa nem bloqueia a navegação real:
      a página já está montada por baixo; isto é só uma camada visual por
      cima, removida do DOM ao final. Uma vez por sessão (aba), pulável a
-     qualquer momento (botão, clique ou tecla) e desligada com redução de
-     movimento. Duração total de 1600ms (1216ms de exibição + 384ms de
-     revelação), igual à OpeningSequence do app MistakeMap. */
+     qualquer momento (clique em qualquer ponto, tecla ou rolagem) e
+     desligada com redução de movimento. Duração total de 1600ms (1216ms
+     de exibição + 384ms de revelação), igual à OpeningSequence do app
+     MistakeMap. */
   var abertura = document.querySelector('[data-abertura]');
   if (abertura) {
     var jaViu = false;
@@ -177,9 +178,9 @@
       var timerSaida = window.setTimeout(sairDaAbertura, 1216);
       abertura.classList.add('is-ativa');
       window.requestAnimationFrame(function () { abertura.classList.add('is-visivel'); });
-      var pularBtn = abertura.querySelector('[data-abertura-pular]');
-      if (pularBtn) pularBtn.addEventListener('click', sairDaAbertura);
+      abertura.addEventListener('click', sairDaAbertura);
       document.addEventListener('keydown', sairDaAbertura, { once: true });
+      window.addEventListener('scroll', sairDaAbertura, { once: true, passive: true });
     }
   }
   function sairDaAbertura() {

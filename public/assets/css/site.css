@@ -375,7 +375,7 @@ address { font-style: normal; }
    símbolo entra com leve "bounce", nome e frase em cascata, depois um anel
    acompanha a revelação circular da página real. Duração total: 1600ms,
    igual ao app (ver timerSaida/transição de saída em site.js). */
-.abertura { display: none; position: fixed; inset: 0; z-index: 500; grid-template-rows: 1fr; place-items: center; gap: var(--s4); background: radial-gradient(900px 520px at 50% 32%, rgba(2, 199, 251, .16), transparent 65%), var(--navy-950); clip-path: circle(150% at 50% 50%); transition: clip-path 384ms var(--ease), opacity 384ms var(--ease); }
+.abertura { display: none; position: fixed; inset: 0; z-index: 500; grid-template-rows: 1fr; place-items: center; gap: var(--s4); background: radial-gradient(900px 520px at 50% 32%, rgba(2, 199, 251, .16), transparent 65%), var(--navy-950); cursor: pointer; clip-path: circle(150% at 50% 50%); transition: clip-path 384ms var(--ease), opacity 384ms var(--ease); }
 .abertura.is-ativa { display: grid; }
 .abertura-marca { position: relative; display: grid; justify-items: center; gap: var(--s3); }
 .abertura-marca > * { opacity: 0; }
