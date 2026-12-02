@@ -371,16 +371,22 @@ address { font-style: normal; }
 .js [data-reveal].is-visible { opacity: 1; transform: none; }
 
 /* 4.22 Abertura (vinheta da home; oculta por padrão, só o JS mostra quando pode) */
-.abertura { display: none; position: fixed; inset: 0; z-index: 500; grid-template-rows: 1fr; place-items: center; gap: var(--s4); background: var(--navy-950); clip-path: circle(150% at 50% 50%); transition: clip-path 480ms var(--ease), opacity 480ms var(--ease); }
+.abertura { display: none; position: fixed; inset: 0; z-index: 500; grid-template-rows: 1fr; place-items: center; gap: var(--s4); background: radial-gradient(900px 520px at 50% 32%, rgba(2, 199, 251, .16), transparent 65%), var(--navy-950); clip-path: circle(150% at 50% 50%); transition: clip-path 480ms var(--ease), opacity 480ms var(--ease); }
 .abertura.is-ativa { display: grid; }
-.abertura-marca { display: grid; justify-items: center; gap: var(--s3); opacity: 0; transform: scale(.94); transition: opacity 380ms var(--ease), transform 380ms var(--ease); }
+.abertura-marca { position: relative; display: grid; justify-items: center; gap: var(--s3); opacity: 0; transform: scale(.94); transition: opacity 380ms var(--ease), transform 380ms var(--ease); }
 .abertura.is-visivel .abertura-marca { opacity: 1; transform: none; }
-.abertura-marca img { border-radius: var(--r-md); }
+.abertura-marca img { position: relative; z-index: 1; border-radius: var(--r-md); }
 .abertura-marca strong { font-size: var(--fs-lg); color: var(--white); letter-spacing: .02em; }
+/* Gota de vidro pulsando atrás da marca, mesma linguagem do realce dos botões e do FAB do WhatsApp */
+.abertura-marca::before { content: ""; position: absolute; top: 0; left: 50%; width: 64px; height: 64px; margin-left: -32px; border-radius: var(--r-md); background: rgba(2, 199, 251, .4); opacity: 0; pointer-events: none; }
+@supports (backdrop-filter: blur(1px)) { .abertura-marca::before { backdrop-filter: blur(8px); } }
+.abertura.is-visivel .abertura-marca::before { animation: abertura-pulso 950ms var(--ease) 1; }
+@keyframes abertura-pulso { 0% { opacity: .55; transform: scale(.7); } 100% { opacity: 0; transform: scale(2.2); } }
 .abertura-pular { position: absolute; right: var(--s4); bottom: var(--s4); min-height: 44px; padding: 8px 16px; border: 1px solid rgba(200, 214, 226, .35); border-radius: var(--r-md); background: transparent; color: var(--gray-300); font: inherit; font-size: var(--fs-sm); cursor: pointer; transition: border-color var(--dur-1) var(--ease), color var(--dur-1) var(--ease); }
 .abertura-pular:hover, .abertura-pular:focus-visible { border-color: var(--cyan-400); color: var(--cyan-400); }
 .abertura.is-saindo { clip-path: circle(0% at 50% 50%); opacity: 0; }
 @media (prefers-reduced-motion: reduce) { .abertura { display: none !important; } }
+@media (prefers-reduced-transparency: reduce) { .abertura-marca::before { backdrop-filter: none !important; } }
 
 /* 5. Páginas -------------------------------------------------------------- */
 .audience { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s5); }
