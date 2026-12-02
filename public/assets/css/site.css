@@ -210,6 +210,15 @@ address { font-style: normal; }
 .hero-media { border-radius: var(--r-lg); overflow: hidden; border: 1px solid rgba(200, 214, 226, .18); background: var(--navy-900); }
 .hero-media img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 .hero-media figcaption { padding: var(--s3) var(--s4); font-size: var(--fs-xs); color: var(--gray-400); }
+
+/* Entrada da tela inicial: só o texto do hero, nunca a foto (preserva o LCP); pílulas e botões ficam clicáveis durante a animação */
+@keyframes hero-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.hero-copy > * { animation: hero-in 560ms var(--ease) both; }
+.hero-copy > *:nth-child(1) { animation-delay: 40ms; }
+.hero-copy > *:nth-child(2) { animation-delay: 110ms; }
+.hero-copy > *:nth-child(3) { animation-delay: 180ms; }
+.hero-copy > *:nth-child(4) { animation-delay: 250ms; }
+
 .page-header { padding-block: clamp(48px, 6vw, 80px); }
 .page-header h1 { max-width: 22ch; }
 .page-header .lead { margin-top: var(--s4); max-width: 68ch; font-size: var(--fs-lg); }
