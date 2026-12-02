@@ -58,7 +58,10 @@ def file_version(rel_path: str) -> str:
 
 
 OG_IMAGE = BASE + "og-image.png"
-GOOGLE_VERIFICATION = "qpdubDpjluAAwqTiNbh7W0tYYKwAMb3COZQ6ntawjfA"
+GOOGLE_VERIFICATION = [
+    "qpdubDpjluAAwqTiNbh7W0tYYKwAMb3COZQ6ntawjfA",  # propriedade GitHub Pages
+    "vznRZbvFPqg6EWNb1BFSSlDP-oe5jL5FPEi9uiy55Iw",  # propriedade Vercel
+]
 CSP = (
     "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; "
     "font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; "
@@ -466,7 +469,8 @@ def head(name: str, body: str) -> str:
     if name not in ("404.html", "500.html"):
         out.append(f'  <link rel="canonical" href="{canonical}">')
     if name == "index.html":
-        out.append(f'  <meta name="google-site-verification" content="{GOOGLE_VERIFICATION}">')
+        for code in GOOGLE_VERIFICATION:
+            out.append(f'  <meta name="google-site-verification" content="{code}">')
     out += [
         '  <meta name="theme-color" content="#010a13">',
         '  <meta name="author" content="CFSJ TECH">',
